@@ -1,0 +1,21 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Engine property tests on save",
+      "description": "Runs the fast-check property suites when an engine, shared time, or Worker schedule file is saved.",
+      "trigger": "PostFileSave",
+      "matcher": "src/(engine|shared)/.+\\.ts$|worker/src/(schedule|cron)\\.ts$",
+      "action": { "type": "command", "command": "npm run test:props --silent" },
+      "timeout": 180
+    },
+    {
+      "name": "Engine property tests on create",
+      "description": "Runs the fast-check property suites when an engine, shared time, or Worker schedule file is created.",
+      "trigger": "PostFileCreate",
+      "matcher": "src/(engine|shared)/.+\\.ts$|worker/src/(schedule|cron)\\.ts$",
+      "action": { "type": "command", "command": "npm run test:props --silent" },
+      "timeout": 180
+    }
+  ]
+}
