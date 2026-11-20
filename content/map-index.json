@@ -1,0 +1,1418 @@
+[
+ {
+  "id": "004",
+  "name": "Afghanistan",
+  "centroid": [
+   66,
+   33.84
+  ]
+ },
+ {
+  "id": "008",
+  "name": "Albania",
+  "centroid": [
+   20.03,
+   41.13
+  ]
+ },
+ {
+  "id": "010",
+  "name": "Antarctica",
+  "centroid": [
+   82.51,
+   -84.97
+  ]
+ },
+ {
+  "id": "012",
+  "name": "Algeria",
+  "centroid": [
+   2.61,
+   28.09
+  ]
+ },
+ {
+  "id": "024",
+  "name": "Angola",
+  "centroid": [
+   17.47,
+   -12.23
+  ]
+ },
+ {
+  "id": "031",
+  "name": "Azerbaijan",
+  "centroid": [
+   47.56,
+   40.22
+  ]
+ },
+ {
+  "id": "032",
+  "name": "Argentina",
+  "centroid": [
+   -64.75,
+   -34.74
+  ]
+ },
+ {
+  "id": "036",
+  "name": "Australia",
+  "centroid": [
+   134.31,
+   -25.76
+  ]
+ },
+ {
+  "id": "040",
+  "name": "Austria",
+  "centroid": [
+   14.06,
+   47.62
+  ]
+ },
+ {
+  "id": "044",
+  "name": "Bahamas",
+  "centroid": [
+   -77.93,
+   25.51
+  ]
+ },
+ {
+  "id": "050",
+  "name": "Bangladesh",
+  "centroid": [
+   90.28,
+   23.83
+  ]
+ },
+ {
+  "id": "051",
+  "name": "Armenia",
+  "centroid": [
+   45.01,
+   40.21
+  ]
+ },
+ {
+  "id": "056",
+  "name": "Belgium",
+  "centroid": [
+   4.59,
+   50.65
+  ]
+ },
+ {
+  "id": "064",
+  "name": "Bhutan",
+  "centroid": [
+   90.47,
+   27.43
+  ]
+ },
+ {
+  "id": "068",
+  "name": "Bolivia",
+  "centroid": [
+   -64.65,
+   -16.7
+  ]
+ },
+ {
+  "id": "070",
+  "name": "Bosnia and Herz.",
+  "centroid": [
+   17.82,
+   44.18
+  ]
+ },
+ {
+  "id": "072",
+  "name": "Botswana",
+  "centroid": [
+   23.78,
+   -22.08
+  ]
+ },
+ {
+  "id": "076",
+  "name": "Brazil",
+  "centroid": [
+   -53.17,
+   -10.66
+  ]
+ },
+ {
+  "id": "084",
+  "name": "Belize",
+  "centroid": [
+   -88.7,
+   17.19
+  ]
+ },
+ {
+  "id": "090",
+  "name": "Solomon Is.",
+  "centroid": [
+   159.96,
+   -8.85
+  ]
+ },
+ {
+  "id": "096",
+  "name": "Brunei",
+  "centroid": [
+   114.92,
+   4.69
+  ]
+ },
+ {
+  "id": "100",
+  "name": "Bulgaria",
+  "centroid": [
+   25.19,
+   42.76
+  ]
+ },
+ {
+  "id": "104",
+  "name": "Myanmar",
+  "centroid": [
+   96.51,
+   20.94
+  ]
+ },
+ {
+  "id": "108",
+  "name": "Burundi",
+  "centroid": [
+   29.91,
+   -3.38
+  ]
+ },
+ {
+  "id": "112",
+  "name": "Belarus",
+  "centroid": [
+   27.96,
+   53.5
+  ]
+ },
+ {
+  "id": "116",
+  "name": "Cambodia",
+  "centroid": [
+   104.87,
+   12.68
+  ]
+ },
+ {
+  "id": "120",
+  "name": "Cameroon",
+  "centroid": [
+   12.61,
+   5.65
+  ]
+ },
+ {
+  "id": "124",
+  "name": "Canada",
+  "centroid": [
+   -96.4,
+   60.48
+  ]
+ },
+ {
+  "id": "140",
+  "name": "Central African Rep.",
+  "centroid": [
+   20.37,
+   6.55
+  ]
+ },
+ {
+  "id": "144",
+  "name": "Sri Lanka",
+  "centroid": [
+   80.67,
+   7.7
+  ]
+ },
+ {
+  "id": "148",
+  "name": "Chad",
+  "centroid": [
+   18.57,
+   15.28
+  ]
+ },
+ {
+  "id": "152",
+  "name": "Chile",
+  "centroid": [
+   -71.18,
+   -37.31
+  ]
+ },
+ {
+  "id": "156",
+  "name": "China",
+  "centroid": [
+   103.45,
+   36.68
+  ]
+ },
+ {
+  "id": "158",
+  "name": "Taiwan",
+  "centroid": [
+   120.97,
+   23.74
+  ]
+ },
+ {
+  "id": "170",
+  "name": "Colombia",
+  "centroid": [
+   -73.07,
+   3.92
+  ]
+ },
+ {
+  "id": "178",
+  "name": "Congo",
+  "centroid": [
+   15.14,
+   -0.84
+  ]
+ },
+ {
+  "id": "180",
+  "name": "Dem. Rep. Congo",
+  "centroid": [
+   23.58,
+   -2.84
+  ]
+ },
+ {
+  "id": "188",
+  "name": "Costa Rica",
+  "centroid": [
+   -84.17,
+   9.97
+  ]
+ },
+ {
+  "id": "191",
+  "name": "Croatia",
+  "centroid": [
+   16.57,
+   45.01
+  ]
+ },
+ {
+  "id": "192",
+  "name": "Cuba",
+  "centroid": [
+   -78.93,
+   21.65
+  ]
+ },
+ {
+  "id": "196",
+  "name": "Cyprus",
+  "centroid": [
+   33.04,
+   34.91
+  ]
+ },
+ {
+  "id": "203",
+  "name": "Czechia",
+  "centroid": [
+   15.34,
+   49.78
+  ]
+ },
+ {
+  "id": "204",
+  "name": "Benin",
+  "centroid": [
+   2.34,
+   9.64
+  ]
+ },
+ {
+  "id": "208",
+  "name": "Denmark",
+  "centroid": [
+   9.89,
+   56.06
+  ]
+ },
+ {
+  "id": "214",
+  "name": "Dominican Rep.",
+  "centroid": [
+   -70.46,
+   18.89
+  ]
+ },
+ {
+  "id": "218",
+  "name": "Ecuador",
+  "centroid": [
+   -78.38,
+   -1.45
+  ]
+ },
+ {
+  "id": "222",
+  "name": "El Salvador",
+  "centroid": [
+   -88.87,
+   13.73
+  ]
+ },
+ {
+  "id": "226",
+  "name": "Eq. Guinea",
+  "centroid": [
+   10.37,
+   1.65
+  ]
+ },
+ {
+  "id": "231",
+  "name": "Ethiopia",
+  "centroid": [
+   39.56,
+   8.65
+  ]
+ },
+ {
+  "id": "232",
+  "name": "Eritrea",
+  "centroid": [
+   38.69,
+   15.43
+  ]
+ },
+ {
+  "id": "233",
+  "name": "Estonia",
+  "centroid": [
+   25.83,
+   58.64
+  ]
+ },
+ {
+  "id": "238",
+  "name": "Falkland Is.",
+  "centroid": [
+   -59.42,
+   -51.72
+  ]
+ },
+ {
+  "id": "242",
+  "name": "Fiji",
+  "centroid": [
+   178.57,
+   -17.32
+  ]
+ },
+ {
+  "id": "246",
+  "name": "Finland",
+  "centroid": [
+   26.14,
+   64.26
+  ]
+ },
+ {
+  "id": "250",
+  "name": "France",
+  "centroid": [
+   -6.8,
+   43.14
+  ]
+ },
+ {
+  "id": "260",
+  "name": "Fr. S. Antarctic Lands",
+  "centroid": [
+   69.53,
+   -49.31
+  ]
+ },
+ {
+  "id": "262",
+  "name": "Djibouti",
+  "centroid": [
+   42.5,
+   11.77
+  ]
+ },
+ {
+  "id": "266",
+  "name": "Gabon",
+  "centroid": [
+   11.69,
+   -0.65
+  ]
+ },
+ {
+  "id": "268",
+  "name": "Georgia",
+  "centroid": [
+   43.5,
+   42.17
+  ]
+ },
+ {
+  "id": "270",
+  "name": "Gambia",
+  "centroid": [
+   -15.43,
+   13.48
+  ]
+ },
+ {
+  "id": "275",
+  "name": "Palestine",
+  "centroid": [
+   35.27,
+   31.94
+  ]
+ },
+ {
+  "id": "276",
+  "name": "Germany",
+  "centroid": [
+   10.27,
+   51.08
+  ]
+ },
+ {
+  "id": "288",
+  "name": "Ghana",
+  "centroid": [
+   -1.24,
+   7.92
+  ]
+ },
+ {
+  "id": "300",
+  "name": "Greece",
+  "centroid": [
+   22.72,
+   39.04
+  ]
+ },
+ {
+  "id": "304",
+  "name": "Greenland",
+  "centroid": [
+   -41.96,
+   73.15
+  ]
+ },
+ {
+  "id": "320",
+  "name": "Guatemala",
+  "centroid": [
+   -90.37,
+   15.7
+  ]
+ },
+ {
+  "id": "324",
+  "name": "Guinea",
+  "centroid": [
+   -11.06,
+   10.45
+  ]
+ },
+ {
+  "id": "328",
+  "name": "Guyana",
+  "centroid": [
+   -58.97,
+   4.79
+  ]
+ },
+ {
+  "id": "332",
+  "name": "Haiti",
+  "centroid": [
+   -72.66,
+   18.9
+  ]
+ },
+ {
+  "id": "340",
+  "name": "Honduras",
+  "centroid": [
+   -86.59,
+   14.83
+  ]
+ },
+ {
+  "id": "348",
+  "name": "Hungary",
+  "centroid": [
+   19.34,
+   47.2
+  ]
+ },
+ {
+  "id": "352",
+  "name": "Iceland",
+  "centroid": [
+   -18.77,
+   65.08
+  ]
+ },
+ {
+  "id": "356",
+  "name": "India",
+  "centroid": [
+   79.54,
+   22.82
+  ]
+ },
+ {
+  "id": "360",
+  "name": "Indonesia",
+  "centroid": [
+   117.36,
+   -2.27
+  ]
+ },
+ {
+  "id": "364",
+  "name": "Iran",
+  "centroid": [
+   54.45,
+   32.47
+  ]
+ },
+ {
+  "id": "368",
+  "name": "Iraq",
+  "centroid": [
+   43.79,
+   33.01
+  ]
+ },
+ {
+  "id": "372",
+  "name": "Ireland",
+  "centroid": [
+   -8.02,
+   53.17
+  ]
+ },
+ {
+  "id": "376",
+  "name": "Israel",
+  "centroid": [
+   35,
+   31.48
+  ]
+ },
+ {
+  "id": "380",
+  "name": "Italy",
+  "centroid": [
+   12.27,
+   42.67
+  ]
+ },
+ {
+  "id": "384",
+  "name": "Côte d'Ivoire",
+  "centroid": [
+   -5.61,
+   7.55
+  ]
+ },
+ {
+  "id": "388",
+  "name": "Jamaica",
+  "centroid": [
+   -77.32,
+   18.14
+  ]
+ },
+ {
+  "id": "392",
+  "name": "Japan",
+  "centroid": [
+   137.71,
+   37.54
+  ]
+ },
+ {
+  "id": "398",
+  "name": "Kazakhstan",
+  "centroid": [
+   67.24,
+   48.41
+  ]
+ },
+ {
+  "id": "400",
+  "name": "Jordan",
+  "centroid": [
+   36.77,
+   31.24
+  ]
+ },
+ {
+  "id": "404",
+  "name": "Kenya",
+  "centroid": [
+   37.79,
+   0.6
+  ]
+ },
+ {
+  "id": "408",
+  "name": "North Korea",
+  "centroid": [
+   127.13,
+   40.13
+  ]
+ },
+ {
+  "id": "410",
+  "name": "South Korea",
+  "centroid": [
+   127.82,
+   36.42
+  ]
+ },
+ {
+  "id": "414",
+  "name": "Kuwait",
+  "centroid": [
+   47.6,
+   29.31
+  ]
+ },
+ {
+  "id": "417",
+  "name": "Kyrgyzstan",
+  "centroid": [
+   74.59,
+   41.52
+  ]
+ },
+ {
+  "id": "418",
+  "name": "Laos",
+  "centroid": [
+   103.79,
+   18.43
+  ]
+ },
+ {
+  "id": "422",
+  "name": "Lebanon",
+  "centroid": [
+   35.87,
+   33.91
+  ]
+ },
+ {
+  "id": "426",
+  "name": "Lesotho",
+  "centroid": [
+   28.17,
+   -29.62
+  ]
+ },
+ {
+  "id": "428",
+  "name": "Latvia",
+  "centroid": [
+   24.84,
+   56.82
+  ]
+ },
+ {
+  "id": "430",
+  "name": "Liberia",
+  "centroid": [
+   -9.41,
+   6.43
+  ]
+ },
+ {
+  "id": "434",
+  "name": "Libya",
+  "centroid": [
+   18.03,
+   26.99
+  ]
+ },
+ {
+  "id": "440",
+  "name": "Lithuania",
+  "centroid": [
+   23.89,
+   55.28
+  ]
+ },
+ {
+  "id": "442",
+  "name": "Luxembourg",
+  "centroid": [
+   5.97,
+   49.76
+  ]
+ },
+ {
+  "id": "450",
+  "name": "Madagascar",
+  "centroid": [
+   46.73,
+   -19.3
+  ]
+ },
+ {
+  "id": "454",
+  "name": "Malawi",
+  "centroid": [
+   34.19,
+   -13.16
+  ]
+ },
+ {
+  "id": "458",
+  "name": "Malaysia",
+  "centroid": [
+   109.7,
+   3.75
+  ]
+ },
+ {
+  "id": "466",
+  "name": "Mali",
+  "centroid": [
+   -3.59,
+   17.24
+  ]
+ },
+ {
+  "id": "478",
+  "name": "Mauritania",
+  "centroid": [
+   -10.35,
+   20.18
+  ]
+ },
+ {
+  "id": "484",
+  "name": "Mexico",
+  "centroid": [
+   -102.22,
+   23.91
+  ]
+ },
+ {
+  "id": "496",
+  "name": "Mongolia",
+  "centroid": [
+   103.02,
+   46.95
+  ]
+ },
+ {
+  "id": "498",
+  "name": "Moldova",
+  "centroid": [
+   28.42,
+   47.2
+  ]
+ },
+ {
+  "id": "499",
+  "name": "Montenegro",
+  "centroid": [
+   19.29,
+   42.79
+  ]
+ },
+ {
+  "id": "504",
+  "name": "Morocco",
+  "centroid": [
+   -8.69,
+   29.82
+  ]
+ },
+ {
+  "id": "508",
+  "name": "Mozambique",
+  "centroid": [
+   35.54,
+   -17.15
+  ]
+ },
+ {
+  "id": "512",
+  "name": "Oman",
+  "centroid": [
+   56.07,
+   20.59
+  ]
+ },
+ {
+  "id": "516",
+  "name": "Namibia",
+  "centroid": [
+   17.14,
+   -22.04
+  ]
+ },
+ {
+  "id": "524",
+  "name": "Nepal",
+  "centroid": [
+   84.04,
+   28.25
+  ]
+ },
+ {
+  "id": "528",
+  "name": "Netherlands",
+  "centroid": [
+   5.5,
+   52.29
+  ]
+ },
+ {
+  "id": "540",
+  "name": "New Caledonia",
+  "centroid": [
+   165.53,
+   -21.26
+  ]
+ },
+ {
+  "id": "548",
+  "name": "Vanuatu",
+  "centroid": [
+   167.07,
+   -15.54
+  ]
+ },
+ {
+  "id": "554",
+  "name": "New Zealand",
+  "centroid": [
+   172.95,
+   -41.55
+  ]
+ },
+ {
+  "id": "558",
+  "name": "Nicaragua",
+  "centroid": [
+   -85.02,
+   12.85
+  ]
+ },
+ {
+  "id": "562",
+  "name": "Niger",
+  "centroid": [
+   9.27,
+   17.34
+  ]
+ },
+ {
+  "id": "566",
+  "name": "Nigeria",
+  "centroid": [
+   7.99,
+   9.54
+  ]
+ },
+ {
+  "id": "578",
+  "name": "Norway",
+  "centroid": [
+   12.83,
+   66.65
+  ]
+ },
+ {
+  "id": "586",
+  "name": "Pakistan",
+  "centroid": [
+   69.23,
+   29.91
+  ]
+ },
+ {
+  "id": "591",
+  "name": "Panama",
+  "centroid": [
+   -80.11,
+   8.53
+  ]
+ },
+ {
+  "id": "598",
+  "name": "Papua New Guinea",
+  "centroid": [
+   145.31,
+   -6.46
+  ]
+ },
+ {
+  "id": "600",
+  "name": "Paraguay",
+  "centroid": [
+   -58.43,
+   -23.23
+  ]
+ },
+ {
+  "id": "604",
+  "name": "Peru",
+  "centroid": [
+   -74.43,
+   -9.15
+  ]
+ },
+ {
+  "id": "608",
+  "name": "Philippines",
+  "centroid": [
+   122.94,
+   11.72
+  ]
+ },
+ {
+  "id": "616",
+  "name": "Poland",
+  "centroid": [
+   19.34,
+   52.13
+  ]
+ },
+ {
+  "id": "620",
+  "name": "Portugal",
+  "centroid": [
+   -8.06,
+   39.61
+  ]
+ },
+ {
+  "id": "624",
+  "name": "Guinea-Bissau",
+  "centroid": [
+   -15.11,
+   12.02
+  ]
+ },
+ {
+  "id": "626",
+  "name": "Timor-Leste",
+  "centroid": [
+   125.97,
+   -8.77
+  ]
+ },
+ {
+  "id": "630",
+  "name": "Puerto Rico",
+  "centroid": [
+   -66.48,
+   18.24
+  ]
+ },
+ {
+  "id": "634",
+  "name": "Qatar",
+  "centroid": [
+   51.18,
+   25.32
+  ]
+ },
+ {
+  "id": "642",
+  "name": "Romania",
+  "centroid": [
+   24.95,
+   45.85
+  ]
+ },
+ {
+  "id": "643",
+  "name": "Russia",
+  "centroid": [
+   95.79,
+   66.07
+  ]
+ },
+ {
+  "id": "646",
+  "name": "Rwanda",
+  "centroid": [
+   29.92,
+   -2.01
+  ]
+ },
+ {
+  "id": "682",
+  "name": "Saudi Arabia",
+  "centroid": [
+   44.64,
+   24.09
+  ]
+ },
+ {
+  "id": "686",
+  "name": "Senegal",
+  "centroid": [
+   -14.51,
+   14.35
+  ]
+ },
+ {
+  "id": "688",
+  "name": "Serbia",
+  "centroid": [
+   20.84,
+   44.22
+  ]
+ },
+ {
+  "id": "694",
+  "name": "Sierra Leone",
+  "centroid": [
+   -11.8,
+   8.53
+  ]
+ },
+ {
+  "id": "703",
+  "name": "Slovakia",
+  "centroid": [
+   19.5,
+   48.73
+  ]
+ },
+ {
+  "id": "704",
+  "name": "Vietnam",
+  "centroid": [
+   106.33,
+   16.56
+  ]
+ },
+ {
+  "id": "705",
+  "name": "Slovenia",
+  "centroid": [
+   14.93,
+   46.13
+  ]
+ },
+ {
+  "id": "706",
+  "name": "Somalia",
+  "centroid": [
+   45.7,
+   4.74
+  ]
+ },
+ {
+  "id": "710",
+  "name": "South Africa",
+  "centroid": [
+   25.16,
+   -28.92
+  ]
+ },
+ {
+  "id": "716",
+  "name": "Zimbabwe",
+  "centroid": [
+   29.79,
+   -18.9
+  ]
+ },
+ {
+  "id": "724",
+  "name": "Spain",
+  "centroid": [
+   -3.62,
+   40.32
+  ]
+ },
+ {
+  "id": "728",
+  "name": "S. Sudan",
+  "centroid": [
+   30.2,
+   7.29
+  ]
+ },
+ {
+  "id": "729",
+  "name": "Sudan",
+  "centroid": [
+   29.83,
+   15.97
+  ]
+ },
+ {
+  "id": "732",
+  "name": "W. Sahara",
+  "centroid": [
+   -12.19,
+   24.28
+  ]
+ },
+ {
+  "id": "740",
+  "name": "Suriname",
+  "centroid": [
+   -55.91,
+   4.12
+  ]
+ },
+ {
+  "id": "748",
+  "name": "eSwatini",
+  "centroid": [
+   31.4,
+   -26.49
+  ]
+ },
+ {
+  "id": "752",
+  "name": "Sweden",
+  "centroid": [
+   16.11,
+   62.42
+  ]
+ },
+ {
+  "id": "756",
+  "name": "Switzerland",
+  "centroid": [
+   8.12,
+   46.79
+  ]
+ },
+ {
+  "id": "760",
+  "name": "Syria",
+  "centroid": [
+   38.52,
+   35.01
+  ]
+ },
+ {
+  "id": "762",
+  "name": "Tajikistan",
+  "centroid": [
+   71.05,
+   38.59
+  ]
+ },
+ {
+  "id": "764",
+  "name": "Thailand",
+  "centroid": [
+   101,
+   14.98
+  ]
+ },
+ {
+  "id": "768",
+  "name": "Togo",
+  "centroid": [
+   1,
+   8.43
+  ]
+ },
+ {
+  "id": "780",
+  "name": "Trinidad and Tobago",
+  "centroid": [
+   -61.33,
+   10.43
+  ]
+ },
+ {
+  "id": "784",
+  "name": "United Arab Emirates",
+  "centroid": [
+   54.2,
+   23.87
+  ]
+ },
+ {
+  "id": "788",
+  "name": "Tunisia",
+  "centroid": [
+   9.54,
+   34.14
+  ]
+ },
+ {
+  "id": "792",
+  "name": "Turkey",
+  "centroid": [
+   35.12,
+   39.15
+  ]
+ },
+ {
+  "id": "795",
+  "name": "Turkmenistan",
+  "centroid": [
+   59.35,
+   39.1
+  ]
+ },
+ {
+  "id": "800",
+  "name": "Uganda",
+  "centroid": [
+   32.36,
+   1.3
+  ]
+ },
+ {
+  "id": "804",
+  "name": "Ukraine",
+  "centroid": [
+   31.29,
+   49.19
+  ]
+ },
+ {
+  "id": "807",
+  "name": "Macedonia",
+  "centroid": [
+   21.7,
+   41.61
+  ]
+ },
+ {
+  "id": "818",
+  "name": "Egypt",
+  "centroid": [
+   29.86,
+   26.47
+  ]
+ },
+ {
+  "id": "826",
+  "name": "United Kingdom",
+  "centroid": [
+   -2.76,
+   53.81
+  ]
+ },
+ {
+  "id": "834",
+  "name": "Tanzania",
+  "centroid": [
+   34.74,
+   -6.25
+  ]
+ },
+ {
+  "id": "840",
+  "name": "United States of America",
+  "centroid": [
+   -103.57,
+   44.76
+  ]
+ },
+ {
+  "id": "854",
+  "name": "Burkina Faso",
+  "centroid": [
+   -1.78,
+   12.31
+  ]
+ },
+ {
+  "id": "858",
+  "name": "Uruguay",
+  "centroid": [
+   -56.01,
+   -32.77
+  ]
+ },
+ {
+  "id": "860",
+  "name": "Uzbekistan",
+  "centroid": [
+   63.37,
+   41.77
+  ]
+ },
+ {
+  "id": "862",
+  "name": "Venezuela",
+  "centroid": [
+   -66.15,
+   7.16
+  ]
+ },
+ {
+  "id": "887",
+  "name": "Yemen",
+  "centroid": [
+   47.52,
+   15.92
+  ]
+ },
+ {
+  "id": "894",
+  "name": "Zambia",
+  "centroid": [
+   27.76,
+   -13.39
+  ]
+ },
+ {
+  "id": "x-kosovo",
+  "name": "Kosovo",
+  "centroid": [
+   20.9,
+   42.58
+  ]
+ },
+ {
+  "id": "x-n-cyprus",
+  "name": "N. Cyprus",
+  "centroid": [
+   33.56,
+   35.27
+  ]
+ },
+ {
+  "id": "x-somaliland",
+  "name": "Somaliland",
+  "centroid": [
+   46.23,
+   9.76
+  ]
+ }
+]

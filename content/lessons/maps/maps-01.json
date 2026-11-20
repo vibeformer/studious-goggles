@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "maps-01",
+  "chapterId": "maps",
+  "order": 1,
+  "title": "Seven continents, one planet",
+  "reviewed": false,
+  "interests": ["geography"],
+  "host": {
+    "intro": "Good day! Volume one, freshly dusted. Well, dusted by a ghost, so mostly just rearranged.",
+    "outro": "Page one, complete. I'd shake your hand, but mine goes straight through."
+  },
+  "teaser": { "question": "Which continent is the largest by area?", "claimId": "maps-01-c2" },
+  "learn": [
+    {
+      "text": "A continent is one of several large regions of land. There is no strict rule for drawing them: continents are mostly a matter of convention, so different models count anywhere from four to seven.",
+      "claimIds": ["maps-01-c4", "maps-01-c5"]
+    },
+    {
+      "text": "Most English-speaking countries count seven. From largest to smallest by area, they are Asia, Africa, North America, South America, Antarctica, Europe, and Australia, which is sometimes called Oceania or Australasia.",
+      "claimIds": ["maps-01-c1", "maps-01-c2"]
+    },
+    {
+      "text": "Models with fewer continents merge some of them. Asia and Europe become Eurasia, and North America and South America become the Americas.",
+      "claimIds": ["maps-01-c3"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "Because continents are set by convention rather than strict criteria, the number you learned depends on the model you were taught. Two people who count them differently can both be using a recognized model.",
+    "claimIds": ["maps-01-c4", "maps-01-c5"]
+  },
+  "useIt": {
+    "text": "Most English-speaking countries count seven continents, but other models merge some of them, so the count can be as low as four.",
+    "claimIds": ["maps-01-c1", "maps-01-c5"]
+  },
+  "play": {
+    "type": "recall",
+    "prompt": "Five quick questions about the continents.",
+    "factIds": ["maps-01-f1", "maps-01-f2", "maps-01-f3", "maps-01-f4", "maps-01-f5"]
+  },
+  "facts": [
+    {
+      "id": "maps-01-f1",
+      "claimIds": ["maps-01-c2", "maps-01-c3"],
+      "recall": {
+        "question": "Which continent is the largest by area?",
+        "answer": "Asia",
+        "options": ["Asia", "Africa", "North America", "Antarctica"]
+      },
+      "connection": { "group": "Eurasia", "item": "Asia" }
+    },
+    {
+      "id": "maps-01-f2",
+      "claimIds": ["maps-01-c3"],
+      "recall": {
+        "question": "Which continent is merged with Asia to form Eurasia?",
+        "answer": "Europe",
+        "options": ["Europe", "Africa", "Australia", "Antarctica"]
+      },
+      "connection": { "group": "Eurasia", "item": "Europe" }
+    },
+    {
+      "id": "maps-01-f3",
+      "claimIds": ["maps-01-c3"],
+      "recall": {
+        "question": "Models with fewer continents merge North America and South America into what?",
+        "answer": "The Americas",
+        "options": ["The Americas", "Eurasia", "Afro-Eurasia", "Oceania"]
+      },
+      "connection": { "group": "The Americas", "item": "North America" }
+    },
+    {
+      "id": "maps-01-f4",
+      "claimIds": ["maps-01-c2", "maps-01-c3"],
+      "recall": {
+        "question": "Which continent ranks fourth by area, after Asia, Africa, and North America?",
+        "answer": "South America",
+        "options": ["South America", "Antarctica", "Europe", "Australia"]
+      },
+      "connection": { "group": "The Americas", "item": "South America" }
+    },
+    {
+      "id": "maps-01-f5",
+      "claimIds": ["maps-01-c2"],
+      "recall": {
+        "question": "Which is the smallest of the seven continents by area?",
+        "answer": "Australia",
+        "options": ["Australia", "Europe", "Antarctica", "South America"]
+      },
+      "map": {
+        "prompt": "Find Australia, the smallest of the seven continents.",
+        "featureId": "036",
+        "candidates": ["036", "360", "554", "598"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "maps-01-c1",
+      "text": "Most English-speaking countries recognize seven continents.",
+      "citation": {
+        "article": "Continent",
+        "oldid": 1384970577,
+        "url": "https://en.wikipedia.org/w/index.php?title=Continent&oldid=1384970577",
+        "quote": "Most English-speaking countries recognize seven continents."
+      }
+    },
+    {
+      "id": "maps-01-c2",
+      "text": "From largest to smallest by area, the seven continents are Asia, Africa, North America, South America, Antarctica, Europe, and Australia.",
+      "citation": {
+        "article": "Continent",
+        "oldid": 1384970577,
+        "url": "https://en.wikipedia.org/w/index.php?title=Continent&oldid=1384970577",
+        "quote": "In order from largest to smallest in area, these seven are Asia, Africa, North America, South America, Antarctica, Europe, and Australia (or Oceania or Australasia)."
+      }
+    },
+    {
+      "id": "maps-01-c3",
+      "text": "Models with fewer continents merge Asia and Europe into Eurasia, and North America and South America into the Americas.",
+      "citation": {
+        "article": "Continent",
+        "oldid": 1384970577,
+        "url": "https://en.wikipedia.org/w/index.php?title=Continent&oldid=1384970577",
+        "quote": "examples of this are merging Asia and Europe into Eurasia, North America and South America into the Americas (or simply America)"
+      }
+    },
+    {
+      "id": "maps-01-c4",
+      "text": "Continents are identified by convention rather than strict criteria.",
+      "citation": {
+        "article": "Continent",
+        "oldid": 1384970577,
+        "url": "https://en.wikipedia.org/w/index.php?title=Continent&oldid=1384970577",
+        "quote": "Continents are generally identified by convention rather than any strict criteria."
+      }
+    },
+    {
+      "id": "maps-01-c5",
+      "text": "Depending on the definition, there are as few as four or as many as seven continents.",
+      "citation": {
+        "article": "Continent",
+        "oldid": 1384970577,
+        "url": "https://en.wikipedia.org/w/index.php?title=Continent&oldid=1384970577",
+        "quote": "Due to these varying definitions, the number of continents varies, up to seven or as few as four."
+      }
+    }
+  ]
+}

@@ -8,13 +8,19 @@
     "node": ">=22.12"
   },
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "npm run content:build && vite",
+    "build": "npm run content:build && vite build",
+    "build:e2e": "npm run content:build && vite build --mode e2e",
     "preview": "vite preview --port 4173 --strictPort",
     "typecheck": "tsc -p tsconfig.app.json && tsc -p tsconfig.sw.json && tsc -p tsconfig.node.json && tsc -p worker/tsconfig.json",
     "lint": "eslint .",
     "test": "vitest run",
-    "test:props": "vitest run .prop.test"
+    "test:props": "vitest run .prop.test",
+    "factcheck": "tsx scripts/content/factcheck.ts",
+    "content:fetch": "tsx scripts/content/fetch-sources.ts",
+    "content:build": "tsx scripts/content/build-packs.ts",
+    "content:image": "tsx scripts/content/fetch-image.ts",
+    "map:build": "tsx scripts/build-map.ts"
   },
   "dependencies": {
     "@block65/webcrypto-web-push": "^2.0.0",

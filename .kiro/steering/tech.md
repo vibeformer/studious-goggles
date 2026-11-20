@@ -42,6 +42,7 @@ Only `worker/src/index.ts` may use Cloudflare-specific types.
 | `npm run factcheck` | Offline quote fact-check of all lessons (added in FEAT-002) |
 | `npm run content:fetch -- "Title" ...` | Fetch and cache pinned Wikipedia revisions (added in FEAT-002) |
 | `npm run content:build` | Validate content and write `public/packs/` (added in FEAT-002) |
+| `npm run content:image -- "File:Name.jpg"` | Self-host a public-domain/CC0 Commons artwork in `public/art/commons/` and record it in `content/sources/commons.json` (added in FEAT-002) |
 | `npm run map:build` | Generate `src/generated/world-map.json` + `content/map-index.json` (added in FEAT-002) |
 | `npm run icons:build` | Render `public/icons/*.png` from `public/art/host.svg` (added in FEAT-003) |
 | `npm run worker:build` | `wrangler deploy --dry-run --outdir worker/dist` (no login needed) (added in FEAT-005) |

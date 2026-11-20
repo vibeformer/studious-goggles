@@ -13,3 +13,12 @@ fileMatchPattern: "content/**"
 - Run `npm run factcheck` after every edit. It is offline and must exit 0. Never weaken a fact-check rule to make content pass.
 - Lesson text and cached sources are CC BY-SA 4.0. The app shows per-lesson attribution ("Text adapted from Wikipedia ... (CC BY-SA 4.0)").
 - Set `reviewed: false` until a human has read the lesson against its sources.
+
+## Works, people, and images
+- Spoiler-free: never state endings, twists, or the fate of main characters. Describe a plot only up to its premise.
+- Living people: cite only their public work and career facts, never their personal life.
+- No film stills, posters, clips, lyrics, book covers, or long quotes from the works themselves. Titles are fine.
+- Spread rulers and artists across regions and eras. Describe rulers with cited facts only, with no praise or condemnation.
+- Optional `teaser` (`question` of at most 120 characters ending in "?", `claimId`): the daily knock asks it, so it must not contain its answer, and a fact must cite the same claim.
+- Optional `recommend` (`kind` film | book | poem | play | painting, `title`, `prompt` of at most 160 characters ending in "?", `claimIds`): a spoiler-free question to keep in mind while watching, reading, or looking. A cited quote must name the title.
+- Images (optional `image` on a learn block) are public-domain or CC0 paintings, drawings, and prints from Wikimedia Commons only. Add them with `npm run content:image -- "File:<name>"`, which refuses other licenses, self-hosts a resized copy in `public/art/commons/`, and records the metadata in `content/sources/commons.json`. Copy `license` and `commonsUrl` from that record, fill every credit field, and write meaningful alt text. Never photographs of living people.

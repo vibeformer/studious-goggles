@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "id": "maps-05",
+  "chapterId": "maps",
+  "order": 5,
+  "title": "The biggest countries",
+  "reviewed": false,
+  "interests": ["geography"],
+  "host": {
+    "intro": "Today we talk big. Big countries, big maps, and my big, slightly see-through briefcase.",
+    "outro": "That's the whole first volume! I'd throw confetti, but it falls right through me."
+  },
+  "teaser": { "question": "Which country is second-largest by total area but only fourth by land alone?", "claimId": "maps-05-c2" },
+  "learn": [
+    {
+      "text": "Russia is the largest country in the world. It spans eleven time zones and shares land borders with fourteen countries.",
+      "claimIds": ["maps-05-c1"]
+    },
+    {
+      "text": "Canada is second by total area, which counts its waters. By land alone it ranks fourth, because it has the world's largest area of freshwater lakes. China is second by land area after Russia, and third or fourth by total area.",
+      "claimIds": ["maps-05-c2", "maps-05-c3"]
+    },
+    {
+      "text": "Brazil is the largest country in South America and the fifth-largest in the world. Australia comes sixth by total area, and its mainland is the world's smallest continent.",
+      "claimIds": ["maps-05-c4", "maps-05-c5"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "Size rankings depend on what you count. Including or leaving out lakes and other waters can move a country up or down the list, which is why sources rank China third or fourth.",
+    "claimIds": ["maps-05-c2", "maps-05-c3"]
+  },
+  "useIt": {
+    "text": "Canada is the second-largest country by total area, but only fourth by land alone, because so much of it is lakes.",
+    "claimIds": ["maps-05-c2"]
+  },
+  "play": {
+    "type": "map",
+    "prompt": "Find each of the biggest countries on the map.",
+    "factIds": ["maps-05-f1", "maps-05-f2", "maps-05-f3", "maps-05-f4", "maps-05-f5"]
+  },
+  "facts": [
+    {
+      "id": "maps-05-f1",
+      "claimIds": ["maps-05-c1"],
+      "recall": {
+        "question": "Which is the largest country in the world?",
+        "answer": "Russia",
+        "options": ["Russia", "Canada", "China", "Brazil"]
+      },
+      "map": {
+        "prompt": "Find the largest country in the world.",
+        "featureId": "643",
+        "candidates": ["643", "124", "156", "398"]
+      }
+    },
+    {
+      "id": "maps-05-f2",
+      "claimIds": ["maps-05-c2"],
+      "recall": {
+        "question": "Which country is second-largest by total area, but only fourth by land area because of its many lakes?",
+        "answer": "Canada",
+        "options": ["Canada", "China", "Brazil", "Australia"]
+      },
+      "map": {
+        "prompt": "Find the second-largest country by total area, waters included.",
+        "featureId": "124",
+        "candidates": ["124", "840", "304", "643"]
+      }
+    },
+    {
+      "id": "maps-05-f3",
+      "claimIds": ["maps-05-c3"],
+      "recall": {
+        "question": "Which country is the second-largest by land area, after Russia?",
+        "answer": "China",
+        "options": ["China", "Canada", "Brazil", "Australia"]
+      },
+      "map": {
+        "prompt": "Find the second-largest country by land area alone.",
+        "featureId": "156",
+        "candidates": ["156", "356", "496", "398"]
+      }
+    },
+    {
+      "id": "maps-05-f4",
+      "claimIds": ["maps-05-c4"],
+      "recall": {
+        "question": "Which is the largest country in South America?",
+        "answer": "Brazil",
+        "options": ["Brazil", "Argentina", "Peru", "Colombia"]
+      },
+      "map": {
+        "prompt": "Find the largest country in South America.",
+        "featureId": "076",
+        "candidates": ["076", "032", "604", "170"]
+      }
+    },
+    {
+      "id": "maps-05-f5",
+      "claimIds": ["maps-05-c5"],
+      "recall": {
+        "question": "Which country's mainland is the world's smallest continent?",
+        "answer": "Australia",
+        "options": ["Australia", "New Zealand", "Indonesia", "Papua New Guinea"]
+      },
+      "map": {
+        "prompt": "Find the sixth-largest country, whose mainland is the smallest continent.",
+        "featureId": "036",
+        "candidates": ["036", "360", "554", "598"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "maps-05-c1",
+      "text": "Russia is the largest country in the world, spanning eleven time zones and bordering fourteen countries.",
+      "citation": {
+        "article": "Russia",
+        "oldid": 1385581049,
+        "url": "https://en.wikipedia.org/w/index.php?title=Russia&oldid=1385581049",
+        "quote": "It is the largest country in the world, spanning eleven time zones and sharing land borders with fourteen countries."
+      }
+    },
+    {
+      "id": "maps-05-c2",
+      "text": "Canada is second-largest by total area but fourth by land area, because of its large area of freshwater lakes.",
+      "citation": {
+        "article": "Canada",
+        "oldid": 1386656446,
+        "url": "https://en.wikipedia.org/w/index.php?title=Canada&oldid=1386656446",
+        "quote": "By total area (including its waters), Canada is the second-largest country. By land area alone, Canada ranks fourth, due to having the world's largest area of fresh water lakes."
+      }
+    },
+    {
+      "id": "maps-05-c3",
+      "text": "China is second-largest by land area after Russia, and third or fourth by total area.",
+      "citation": {
+        "article": "China",
+        "oldid": 1386537725,
+        "url": "https://en.wikipedia.org/w/index.php?title=China&oldid=1386537725",
+        "quote": "China is the second-largest country by land area after Russia, and the third or fourth largest by total area."
+      }
+    },
+    {
+      "id": "maps-05-c4",
+      "text": "Brazil is the largest country in South America and the fifth-largest in the world by area.",
+      "citation": {
+        "article": "Brazil",
+        "oldid": 1386665687,
+        "url": "https://en.wikipedia.org/w/index.php?title=Brazil&oldid=1386665687",
+        "quote": "is the largest country in South America, the world's fifth-largest country by area"
+      }
+    },
+    {
+      "id": "maps-05-c5",
+      "text": "Australia's mainland is the smallest continent, and the country is sixth-largest by total area.",
+      "citation": {
+        "article": "Australia",
+        "oldid": 1386655370,
+        "url": "https://en.wikipedia.org/w/index.php?title=Australia&oldid=1386655370",
+        "quote": "The mainland is the world's smallest continent and the country is the sixth-largest by total area."
+      }
+    }
+  ]
+}

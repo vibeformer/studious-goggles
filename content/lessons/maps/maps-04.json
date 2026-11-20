@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": "maps-04",
+  "chapterId": "maps",
+  "order": 4,
+  "title": "Countries and their continents",
+  "reviewed": false,
+  "interests": ["geography"],
+  "host": {
+    "intro": "Six countries, three continents, and one ghost with a very full briefcase. Shall we sort them?",
+    "outro": "All sorted! My briefcase hasn't been this tidy since I was alive."
+  },
+  "teaser": { "question": "Which country is the southernmost in the world?", "claimId": "maps-04-c4" },
+  "learn": [
+    {
+      "text": "Nigeria is in West Africa, between the Sahel to the north and the Gulf of Guinea to the south. Kenya is in East Africa.",
+      "claimIds": ["maps-04-c1", "maps-04-c2"]
+    },
+    {
+      "text": "Peru and Chile are both in South America. Peru is in the west, bordered by Ecuador and Colombia to the north. Chile is the southernmost country in the world and the closest to Antarctica.",
+      "claimIds": ["maps-04-c3", "maps-04-c4"]
+    },
+    {
+      "text": "Vietnam sits at the eastern edge of Mainland Southeast Asia. Nepal is a landlocked country in South Asia, mostly in the Himalayas, and holds eight of the world's ten highest mountains, Mount Everest among them.",
+      "claimIds": ["maps-04-c5", "maps-04-c6", "maps-04-c7"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "Each continent holds very different regions. Saying a country is in West Africa or Southeast Asia, rather than just Africa or Asia, places it far more precisely.",
+    "claimIds": ["maps-04-c1", "maps-04-c5"]
+  },
+  "useIt": {
+    "text": "Nepal is a landlocked country in South Asia, yet it holds eight of the world's ten highest mountains, Everest included.",
+    "claimIds": ["maps-04-c6", "maps-04-c7"]
+  },
+  "play": {
+    "type": "connections",
+    "prompt": "Sort each country into its continent.",
+    "factIds": ["maps-04-f1", "maps-04-f2", "maps-04-f3", "maps-04-f4", "maps-04-f5", "maps-04-f6"]
+  },
+  "facts": [
+    {
+      "id": "maps-04-f1",
+      "claimIds": ["maps-04-c1"],
+      "recall": {
+        "question": "Nigeria lies between the Sahel to the north and which body of water to the south?",
+        "answer": "The Gulf of Guinea",
+        "options": ["The Gulf of Guinea", "The Red Sea", "The Mediterranean Sea", "The Arabian Sea"]
+      },
+      "connection": { "group": "Africa", "item": "Nigeria" }
+    },
+    {
+      "id": "maps-04-f2",
+      "claimIds": ["maps-04-c2"],
+      "recall": {
+        "question": "In which part of Africa is Kenya?",
+        "answer": "East Africa",
+        "options": ["East Africa", "West Africa", "North Africa", "Southern Africa"]
+      },
+      "connection": { "group": "Africa", "item": "Kenya" }
+    },
+    {
+      "id": "maps-04-f3",
+      "claimIds": ["maps-04-c3"],
+      "recall": {
+        "question": "Which two countries border Peru to the north?",
+        "answer": "Ecuador and Colombia",
+        "options": ["Ecuador and Colombia", "Chile and Bolivia", "Brazil and Bolivia", "Venezuela and Guyana"]
+      },
+      "connection": { "group": "South America", "item": "Peru" }
+    },
+    {
+      "id": "maps-04-f4",
+      "claimIds": ["maps-04-c4"],
+      "recall": {
+        "question": "Which country is the southernmost in the world and the closest to Antarctica?",
+        "answer": "Chile",
+        "options": ["Chile", "Argentina", "Peru", "New Zealand"]
+      },
+      "connection": { "group": "South America", "item": "Chile" }
+    },
+    {
+      "id": "maps-04-f5",
+      "claimIds": ["maps-04-c5"],
+      "recall": {
+        "question": "Vietnam sits at the eastern edge of which region?",
+        "answer": "Mainland Southeast Asia",
+        "options": ["Mainland Southeast Asia", "South Asia", "Central Asia", "East Africa"]
+      },
+      "connection": { "group": "Asia", "item": "Vietnam" }
+    },
+    {
+      "id": "maps-04-f6",
+      "claimIds": ["maps-04-c6", "maps-04-c7"],
+      "recall": {
+        "question": "Nepal holds eight of the world's ten highest mountains. Which is the highest of all?",
+        "answer": "Mount Everest",
+        "options": ["Mount Everest", "Mount Kenya", "Kilimanjaro", "Aconcagua"]
+      },
+      "connection": { "group": "Asia", "item": "Nepal" }
+    }
+  ],
+  "claims": [
+    {
+      "id": "maps-04-c1",
+      "text": "Nigeria is a country in West Africa, between the Sahel and the Gulf of Guinea.",
+      "citation": {
+        "article": "Nigeria",
+        "oldid": 1385888850,
+        "url": "https://en.wikipedia.org/w/index.php?title=Nigeria&oldid=1385888850",
+        "quote": "is a country in West Africa between the Sahel to the north and the Gulf of Guinea in the Atlantic Ocean to the south."
+      }
+    },
+    {
+      "id": "maps-04-c2",
+      "text": "Kenya is a country in East Africa.",
+      "citation": {
+        "article": "Kenya",
+        "oldid": 1386733570,
+        "url": "https://en.wikipedia.org/w/index.php?title=Kenya&oldid=1386733570",
+        "quote": "Kenya, officially the Republic of Kenya, is a country located in East Africa."
+      }
+    },
+    {
+      "id": "maps-04-c3",
+      "text": "Peru is in western South America, bordered to the north by Ecuador and Colombia.",
+      "citation": {
+        "article": "Peru",
+        "oldid": 1386521306,
+        "url": "https://en.wikipedia.org/w/index.php?title=Peru&oldid=1386521306",
+        "quote": "is a country in western South America. It is bordered to the north by Ecuador and Colombia, to the east by Brazil, to the southeast by Bolivia, to the south by Chile, and to the south and west by the Pacific Ocean."
+      }
+    },
+    {
+      "id": "maps-04-c4",
+      "text": "Chile, in South America, is the southernmost country in the world and the closest to Antarctica.",
+      "citation": {
+        "article": "Chile",
+        "oldid": 1386516788,
+        "url": "https://en.wikipedia.org/w/index.php?title=Chile&oldid=1386516788",
+        "quote": "is a country in the Southern Cone of southwestern South America. It is the southernmost country in the world and the closest to Antarctica"
+      }
+    },
+    {
+      "id": "maps-04-c5",
+      "text": "Vietnam is at the eastern edge of Mainland Southeast Asia.",
+      "citation": {
+        "article": "Vietnam",
+        "oldid": 1386550848,
+        "url": "https://en.wikipedia.org/w/index.php?title=Vietnam&oldid=1386550848",
+        "quote": "officially the Socialist Republic of Viet Nam (SRV), is a country at the eastern edge of Mainland Southeast Asia"
+      }
+    },
+    {
+      "id": "maps-04-c6",
+      "text": "Nepal is a landlocked country in South Asia, mainly in the Himalayas.",
+      "citation": {
+        "article": "Nepal",
+        "oldid": 1386579234,
+        "url": "https://en.wikipedia.org/w/index.php?title=Nepal&oldid=1386579234",
+        "quote": "Nepal is a landlocked country in South Asia. It is mainly situated in the Himalayas"
+      }
+    },
+    {
+      "id": "maps-04-c7",
+      "text": "Nepal has eight of the world's ten highest mountains, including Mount Everest.",
+      "citation": {
+        "article": "Nepal",
+        "oldid": 1386579234,
+        "url": "https://en.wikipedia.org/w/index.php?title=Nepal&oldid=1386579234",
+        "quote": "eight of the world's ten highest mountains, including Mount Everest, the highest point above mean sea level on Earth."
+      }
+    }
+  ]
+}

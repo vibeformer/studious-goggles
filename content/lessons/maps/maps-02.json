@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "id": "maps-02",
+  "chapterId": "maps",
+  "order": 2,
+  "title": "The line around the middle",
+  "reviewed": false,
+  "interests": ["geography"],
+  "host": {
+    "intro": "Step right up! Today's page comes with a belt. A very long belt. One size fits all, no obligation.",
+    "outro": "Splendid. I'll leave the map open on the doormat for you."
+  },
+  "teaser": { "question": "Which country straddles the longest stretch of the equator?", "claimId": "maps-02-c4" },
+  "learn": [
+    {
+      "text": "The equator is an imaginary line at 0 degrees latitude, halfway between the North and South Poles. It divides Earth into the Northern and Southern Hemispheres and is about 40,075 kilometres around.",
+      "claimIds": ["maps-02-c1", "maps-02-c2"]
+    },
+    {
+      "text": "Most of the equator runs over sea, about 78 percent, but it crosses the land of eleven countries. Indonesia straddles the longest stretch of it, counting both land and sea.",
+      "claimIds": ["maps-02-c3", "maps-02-c4"]
+    },
+    {
+      "text": "In Kenya the line runs through Mount Kenya, the country's highest mountain. Brazil is the only country crossed by both the equator and the Tropic of Capricorn. Peru comes close but misses: its northern tip stops about 3.3 km south of the line.",
+      "claimIds": ["maps-02-c5", "maps-02-c6", "maps-02-c7"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "On and near the equator, the noon Sun is almost directly overhead every day of the year. So daytime temperatures stay fairly steady, and the length of daylight barely changes from season to season.",
+    "claimIds": ["maps-02-c8", "maps-02-c9"]
+  },
+  "useIt": {
+    "text": "The equator crosses the land of eleven countries, and Indonesia straddles the longest stretch of it.",
+    "claimIds": ["maps-02-c3", "maps-02-c4"]
+  },
+  "play": {
+    "type": "map",
+    "prompt": "Find each country on the map.",
+    "factIds": ["maps-02-f1", "maps-02-f2", "maps-02-f3", "maps-02-f4"]
+  },
+  "facts": [
+    {
+      "id": "maps-02-f1",
+      "claimIds": ["maps-02-c4"],
+      "recall": {
+        "question": "Which country straddles the greatest length of the equator, across land and sea?",
+        "answer": "Indonesia",
+        "options": ["Indonesia", "Brazil", "Kenya", "Malaysia"]
+      },
+      "map": {
+        "prompt": "Find the country that straddles the longest stretch of the equator.",
+        "featureId": "360",
+        "candidates": ["360", "036", "458", "608"]
+      }
+    },
+    {
+      "id": "maps-02-f2",
+      "claimIds": ["maps-02-c5"],
+      "recall": {
+        "question": "The equator passes through the highest mountain of which country?",
+        "answer": "Kenya",
+        "options": ["Kenya", "Tanzania", "Ethiopia", "Peru"]
+      },
+      "map": {
+        "prompt": "The equator runs through this country's highest mountain. Find it.",
+        "featureId": "404",
+        "candidates": ["404", "231", "834", "728"]
+      }
+    },
+    {
+      "id": "maps-02-f3",
+      "claimIds": ["maps-02-c6"],
+      "recall": {
+        "question": "Which is the only country crossed by both the equator and the Tropic of Capricorn?",
+        "answer": "Brazil",
+        "options": ["Brazil", "Peru", "Kenya", "Indonesia"]
+      },
+      "map": {
+        "prompt": "Find the only country crossed by both the equator and the Tropic of Capricorn.",
+        "featureId": "076",
+        "candidates": ["076", "032", "068", "604"]
+      }
+    },
+    {
+      "id": "maps-02-f4",
+      "claimIds": ["maps-02-c7"],
+      "recall": {
+        "question": "Which country lies wholly south of the equator, its northern tip only about 3.3 km away?",
+        "answer": "Peru",
+        "options": ["Peru", "Ecuador", "Colombia", "Brazil"]
+      },
+      "map": {
+        "prompt": "Find the country whose northern tip stops about 3.3 km short of the equator.",
+        "featureId": "604",
+        "candidates": ["604", "218", "170", "068"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "maps-02-c1",
+      "text": "The equator divides Earth into the Northern and Southern Hemispheres.",
+      "citation": {
+        "article": "Equator",
+        "oldid": 1386299504,
+        "url": "https://en.wikipedia.org/w/index.php?title=Equator&oldid=1386299504",
+        "quote": "The equator is the circle of latitude that divides Earth into the Northern and Southern Hemispheres."
+      }
+    },
+    {
+      "id": "maps-02-c2",
+      "text": "The equator is an imaginary line at 0 degrees latitude, about 40,075 km around, halfway between the poles.",
+      "citation": {
+        "article": "Equator",
+        "oldid": 1386299504,
+        "url": "https://en.wikipedia.org/w/index.php?title=Equator&oldid=1386299504",
+        "quote": "It is an imaginary line located at 0 degrees latitude, about 21,639 nautical miles (40,075 kilometres; 24,902 miles) in circumference, located halfway between the North and South Poles."
+      }
+    },
+    {
+      "id": "maps-02-c3",
+      "text": "About 78 percent of the equator runs over sea, and it crosses the land of eleven sovereign states.",
+      "citation": {
+        "article": "Equator",
+        "oldid": 1386299504,
+        "url": "https://en.wikipedia.org/w/index.php?title=Equator&oldid=1386299504",
+        "quote": "The equator passes over approximately 8714 km of land (21.7%) and 31,361 km of sea (78.3%). It passes through the land of eleven sovereign states."
+      }
+    },
+    {
+      "id": "maps-02-c4",
+      "text": "Indonesia straddles the greatest length of the equator.",
+      "citation": {
+        "article": "Equator",
+        "oldid": 1386299504,
+        "url": "https://en.wikipedia.org/w/index.php?title=Equator&oldid=1386299504",
+        "quote": "Indonesia is the country straddling the greatest length of the equatorial line across both land and sea."
+      }
+    },
+    {
+      "id": "maps-02-c5",
+      "text": "The equator passes through Mount Kenya, Kenya's highest mountain.",
+      "citation": {
+        "article": "Equator",
+        "oldid": 1386299504,
+        "url": "https://en.wikipedia.org/w/index.php?title=Equator&oldid=1386299504",
+        "quote": "Passes through the highest mountain in Kenya i.e. Mount Kenya"
+      }
+    },
+    {
+      "id": "maps-02-c6",
+      "text": "Brazil is the only country crossed by both the equator and the Tropic of Capricorn.",
+      "citation": {
+        "article": "Brazil",
+        "oldid": 1386665687,
+        "url": "https://en.wikipedia.org/w/index.php?title=Brazil&oldid=1386665687",
+        "quote": "Brazil is the only country in the world that has the equator and the Tropic of Capricorn running through it."
+      }
+    },
+    {
+      "id": "maps-02-c7",
+      "text": "Peru lies wholly in the Southern Hemisphere; its northernmost point is about 3.3 km south of the equator.",
+      "citation": {
+        "article": "Peru",
+        "oldid": 1386521306,
+        "url": "https://en.wikipedia.org/w/index.php?title=Peru&oldid=1386521306",
+        "quote": "It lies wholly in the Southern Hemisphere, its northernmost extreme reaching to 1.8 minutes of latitude or about 3.3 km (2.1 mi) south of the equator"
+      }
+    },
+    {
+      "id": "maps-02-c8",
+      "text": "Near the equator the noon Sun is almost overhead all year, so daytime temperatures are fairly stable.",
+      "citation": {
+        "article": "Equator",
+        "oldid": 1386299504,
+        "url": "https://en.wikipedia.org/w/index.php?title=Equator&oldid=1386299504",
+        "quote": "noontime sunlight appears almost directly overhead (no more than about 23° from the zenith) every day, year-round. Consequently, the equator has a rather stable daytime temperature throughout the year."
+      }
+    },
+    {
+      "id": "maps-02-c9",
+      "text": "On the equator, the length of daylight is almost constant through the year.",
+      "citation": {
+        "article": "Equator",
+        "oldid": 1386299504,
+        "url": "https://en.wikipedia.org/w/index.php?title=Equator&oldid=1386299504",
+        "quote": "The length of daylight (sunrise to sunset) is almost constant throughout the year"
+      }
+    }
+  ]
+}

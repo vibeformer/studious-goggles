@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "id": "maps-03",
+  "chapterId": "maps",
+  "order": 3,
+  "title": "Flattening the globe",
+  "reviewed": false,
+  "interests": ["geography", "history"],
+  "host": {
+    "intro": "Ever tried to flatten an orange peel without tearing it? Neither have I. Ghosts tear nothing. Let's turn the page.",
+    "outro": "Lovely work. Every map has a story, and you've just put them in order."
+  },
+  "teaser": { "question": "Greenland can look as big as Africa on a world map. Whose 1569 projection does that?", "claimId": "maps-03-c3" },
+  "learn": [
+    {
+      "text": "A map projection is a method for drawing the curved surface of a globe on a flat plane. Every projection distorts the surface in some way, so mapmakers choose which properties to keep.",
+      "claimIds": ["maps-03-c1", "maps-03-c2"]
+    },
+    {
+      "text": "Gerardus Mercator presented his projection in 1569. It became the standard for navigation because sailing routes called rhumb lines come out straight. On world maps, though, it inflates lands far from the equator: Greenland looks as big as Africa, which is really 14 times larger.",
+      "claimIds": ["maps-03-c3", "maps-03-c4", "maps-03-c5"]
+    },
+    {
+      "text": "James Gall described an equal-area projection in 1855, and Arno Peters brought it wide attention in 1973. Like every equal-area map, it keeps relative sizes but distorts most shapes.",
+      "claimIds": ["maps-03-c6", "maps-03-c7", "maps-03-c8"]
+    },
+    {
+      "text": "Arthur H. Robinson devised his projection in 1963 as a compromise for showing the whole globe at once. Equal Earth, invented in 2018, was inspired by it but keeps the relative size of areas.",
+      "claimIds": ["maps-03-c9", "maps-03-c10", "maps-03-c11", "maps-03-c12"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "Because every flat map distorts something, the same world can look quite different from one map to the next. On a Mercator world map, lands far from the equator look much larger than they really are.",
+    "claimIds": ["maps-03-c2", "maps-03-c4"]
+  },
+  "useIt": {
+    "text": "Every flat map distorts something, which is why Greenland can look as big as Africa on a Mercator map even though Africa is 14 times larger.",
+    "claimIds": ["maps-03-c2", "maps-03-c5"]
+  },
+  "play": {
+    "type": "timeline",
+    "prompt": "Put these map projections in order, oldest first.",
+    "factIds": ["maps-03-f1", "maps-03-f2", "maps-03-f3", "maps-03-f4", "maps-03-f5"]
+  },
+  "facts": [
+    {
+      "id": "maps-03-f1",
+      "claimIds": ["maps-03-c3"],
+      "recall": {
+        "question": "Who presented, in 1569, the projection that became the standard for navigation?",
+        "answer": "Gerardus Mercator",
+        "options": ["Gerardus Mercator", "James Gall", "Arthur H. Robinson", "Arno Peters"]
+      },
+      "timeline": { "event": "Gerardus Mercator presents his navigation projection", "year": 1569 }
+    },
+    {
+      "id": "maps-03-f2",
+      "claimIds": ["maps-03-c6"],
+      "recall": {
+        "question": "Which Scottish clergyman first described an equal-area projection in 1855?",
+        "answer": "James Gall",
+        "options": ["James Gall", "Gerardus Mercator", "Arthur H. Robinson", "Tom Patterson"]
+      },
+      "timeline": { "event": "James Gall describes an equal-area projection", "year": 1855 }
+    },
+    {
+      "id": "maps-03-f3",
+      "claimIds": ["maps-03-c9"],
+      "recall": {
+        "question": "In what year did Arthur H. Robinson devise his projection?",
+        "answer": "1963",
+        "options": ["1963", "1855", "1973", "2018"]
+      },
+      "timeline": { "event": "Arthur H. Robinson devises the Robinson projection", "year": 1963 }
+    },
+    {
+      "id": "maps-03-f4",
+      "claimIds": ["maps-03-c7"],
+      "recall": {
+        "question": "Who reintroduced Gall's equal-area projection in 1973 and brought it wide attention?",
+        "answer": "Arno Peters",
+        "options": ["Arno Peters", "James Gall", "Gerardus Mercator", "Arthur H. Robinson"]
+      },
+      "timeline": { "event": "Arno Peters reintroduces Gall's projection", "year": 1973 }
+    },
+    {
+      "id": "maps-03-f5",
+      "claimIds": ["maps-03-c11", "maps-03-c12"],
+      "recall": {
+        "question": "Which projection, invented in 2018, keeps the relative size of areas?",
+        "answer": "Equal Earth",
+        "options": ["Equal Earth", "Mercator", "Gall–Peters", "Robinson"]
+      },
+      "timeline": { "event": "The Equal Earth projection is invented", "year": 2018 }
+    }
+  ],
+  "claims": [
+    {
+      "id": "maps-03-c1",
+      "text": "A map projection represents the curved surface of a globe on a plane.",
+      "citation": {
+        "article": "Map projection",
+        "oldid": 1381161890,
+        "url": "https://en.wikipedia.org/w/index.php?title=Map_projection&oldid=1381161890",
+        "quote": "In cartography, a map projection is any of a broad set of transformations employed to represent the curved two-dimensional surface of a globe on a plane."
+      }
+    },
+    {
+      "id": "maps-03-c2",
+      "text": "Every projection of a sphere onto a plane distorts the surface in some way.",
+      "citation": {
+        "article": "Map projection",
+        "oldid": 1381161890,
+        "url": "https://en.wikipedia.org/w/index.php?title=Map_projection&oldid=1381161890",
+        "quote": "All projections of a sphere to a plane necessarily distort the surface in some way."
+      }
+    },
+    {
+      "id": "maps-03-c3",
+      "text": "Gerardus Mercator presented his projection in 1569; it became the standard for navigation because rhumb lines are straight.",
+      "citation": {
+        "article": "Mercator projection",
+        "oldid": 1382928340,
+        "url": "https://en.wikipedia.org/w/index.php?title=Mercator_projection&oldid=1382928340",
+        "quote": "first presented by Flemish geographer and mapmaker Gerardus Mercator in 1569. In the 18th century, it became the standard map projection for navigation due to its property of representing rhumb lines as straight lines."
+      }
+    },
+    {
+      "id": "maps-03-c4",
+      "text": "On world maps, the Mercator projection inflates lands the farther they are from the equator.",
+      "citation": {
+        "article": "Mercator projection",
+        "oldid": 1382928340,
+        "url": "https://en.wikipedia.org/w/index.php?title=Mercator_projection&oldid=1382928340",
+        "quote": "When applied to world maps, the Mercator projection inflates the size of lands the farther they are from the equator."
+      }
+    },
+    {
+      "id": "maps-03-c5",
+      "text": "On a Mercator map Greenland looks as big as Africa, which is really 14 times larger.",
+      "citation": {
+        "article": "Mercator projection",
+        "oldid": 1382928340,
+        "url": "https://en.wikipedia.org/w/index.php?title=Mercator_projection&oldid=1382928340",
+        "quote": "Greenland appears the same size as Africa, when in reality Africa's area is 14 times as large."
+      }
+    },
+    {
+      "id": "maps-03-c6",
+      "text": "James Gall first described the projection in 1855.",
+      "citation": {
+        "article": "Gall–Peters projection",
+        "oldid": 1374369656,
+        "url": "https://en.wikipedia.org/w/index.php?title=Gall%E2%80%93Peters_projection&oldid=1374369656",
+        "quote": "The Gall–Peters projection was first described in 1855 by the Scottish clergyman James Gall"
+      }
+    },
+    {
+      "id": "maps-03-c7",
+      "text": "Arno Peters reintroduced the projection in 1973, bringing it wider attention.",
+      "citation": {
+        "article": "Gall–Peters projection",
+        "oldid": 1374369656,
+        "url": "https://en.wikipedia.org/w/index.php?title=Gall%E2%80%93Peters_projection&oldid=1374369656",
+        "quote": "It achieved more widespread attention after Arno Peters reintroduced it in 1973."
+      }
+    },
+    {
+      "id": "maps-03-c8",
+      "text": "Like all equal-area projections, the Gall–Peters projection distorts most shapes.",
+      "citation": {
+        "article": "Gall–Peters projection",
+        "oldid": 1374369656,
+        "url": "https://en.wikipedia.org/w/index.php?title=Gall%E2%80%93Peters_projection&oldid=1374369656",
+        "quote": "Like all equal-area projections, it distorts most shapes."
+      }
+    },
+    {
+      "id": "maps-03-c9",
+      "text": "Arthur H. Robinson devised the Robinson projection in 1963.",
+      "citation": {
+        "article": "Robinson projection",
+        "oldid": 1386544484,
+        "url": "https://en.wikipedia.org/w/index.php?title=Robinson_projection&oldid=1386544484",
+        "quote": "The Robinson projection was devised by Arthur H. Robinson in 1963"
+      }
+    },
+    {
+      "id": "maps-03-c10",
+      "text": "The Robinson projection was a compromise for showing the whole globe as a flat image.",
+      "citation": {
+        "article": "Robinson projection",
+        "oldid": 1386544484,
+        "url": "https://en.wikipedia.org/w/index.php?title=Robinson_projection&oldid=1386544484",
+        "quote": "It was created in an attempt to find a good compromise to the problem of readily showing the whole globe as a flat image"
+      }
+    },
+    {
+      "id": "maps-03-c11",
+      "text": "The Equal Earth projection was invented in 2018.",
+      "citation": {
+        "article": "Equal Earth projection",
+        "oldid": 1383234626,
+        "url": "https://en.wikipedia.org/w/index.php?title=Equal_Earth_projection&oldid=1383234626",
+        "quote": "The Equal Earth map projection is an equal-area pseudocylindrical global map projection invented by Bojan Šavrič, Bernhard Jenny, and Tom Patterson in 2018."
+      }
+    },
+    {
+      "id": "maps-03-c12",
+      "text": "Equal Earth was inspired by the Robinson projection but keeps the relative size of areas.",
+      "citation": {
+        "article": "Equal Earth projection",
+        "oldid": 1383234626,
+        "url": "https://en.wikipedia.org/w/index.php?title=Equal_Earth_projection&oldid=1383234626",
+        "quote": "It is inspired by the widely used Robinson projection, but unlike the Robinson projection, it retains the relative size of areas"
+      }
+    }
+  ]
+}

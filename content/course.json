@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "id": "world-foundations",
+  "title": "{{courseName}}",
+  "chapters": [
+    {
+      "id": "maps",
+      "order": 1,
+      "title": "Reading a World Map",
+      "spineTitle": "Maps",
+      "interests": ["geography"],
+      "stretch": false,
+      "levels": [
+        { "id": "maps-01", "order": 1, "title": "Seven continents, one planet", "gameType": "recall", "suggestedArticles": ["Continent"] },
+        { "id": "maps-02", "order": 2, "title": "The line around the middle", "gameType": "map", "suggestedArticles": ["Equator"] },
+        {
+          "id": "maps-03",
+          "order": 3,
+          "title": "Flattening the globe",
+          "gameType": "timeline",
+          "suggestedArticles": ["Map projection", "Mercator projection", "Gall–Peters projection", "Robinson projection", "Equal Earth projection"]
+        },
+        {
+          "id": "maps-04",
+          "order": 4,
+          "title": "Countries and their continents",
+          "gameType": "connections",
+          "suggestedArticles": ["Nigeria", "Kenya", "Peru", "Chile", "Vietnam", "Nepal"]
+        },
+        {
+          "id": "maps-05",
+          "order": 5,
+          "title": "The biggest countries",
+          "gameType": "map",
+          "suggestedArticles": ["Russia", "Canada", "China", "Brazil", "Australia"]
+        }
+      ]
+    },
+    {
+      "id": "rulers",
+      "order": 2,
+      "title": "Kings, Queens and Empires",
+      "spineTitle": "Rulers",
+      "interests": ["history"],
+      "stretch": false,
+      "levels": [
+        {
+          "id": "rulers-01",
+          "order": 1,
+          "title": "Rulers who made their names",
+          "gameType": "recall",
+          "suggestedArticles": ["Cleopatra", "Elizabeth I", "Catherine the Great", "Wu Zetian"]
+        },
+        {
+          "id": "rulers-02",
+          "order": 2,
+          "title": "Empires on the map",
+          "gameType": "map",
+          "suggestedArticles": ["Mughal Empire", "Mongol Empire", "Ottoman Empire", "Inca Empire"]
+        },
+        {
+          "id": "rulers-03",
+          "order": 3,
+          "title": "Four thousand years of rulers",
+          "gameType": "timeline",
+          "suggestedArticles": ["Hammurabi", "Ashoka", "Charlemagne", "Louis XIV", "Queen Victoria"]
+        },
+        {
+          "id": "rulers-04",
+          "order": 4,
+          "title": "Rulers and their realms",
+          "gameType": "connections",
+          "suggestedArticles": ["Akbar", "Mansa Musa", "Suleiman the Magnificent", "Kangxi Emperor"]
+        },
+        { "id": "rulers-05", "order": 5, "title": "Crowns with constitutions", "gameType": "recall", "suggestedArticles": ["Constitutional monarchy"] }
+      ]
+    },
+    {
+      "id": "films",
+      "order": 3,
+      "title": "Classic Films Worth Watching",
+      "spineTitle": "Films",
+      "interests": ["culture"],
+      "stretch": false,
+      "levels": [
+        { "id": "films-01", "order": 1, "title": "A road trip on screen", "gameType": "recall", "suggestedArticles": ["Thelma & Louise"] },
+        {
+          "id": "films-02",
+          "order": 2,
+          "title": "From silent shorts to the space age",
+          "gameType": "timeline",
+          "suggestedArticles": ["A Trip to the Moon", "The Jazz Singer", "Casablanca (film)", "2001: A Space Odyssey", "Thelma & Louise"]
+        },
+        {
+          "id": "films-03",
+          "order": 3,
+          "title": "Directors and their films",
+          "gameType": "connections",
+          "suggestedArticles": ["Alfred Hitchcock", "Akira Kurosawa", "Satyajit Ray", "Stanley Kubrick"]
+        },
+        {
+          "id": "films-04",
+          "order": 4,
+          "title": "Where the classics were made",
+          "gameType": "map",
+          "suggestedArticles": ["Seven Samurai", "Pather Panchali", "Bicycle Thieves", "Metropolis (1927 film)"]
+        },
+        { "id": "films-05", "order": 5, "title": "Awards and silent screens", "gameType": "recall", "suggestedArticles": ["Academy Awards", "Silent film"] }
+      ]
+    },
+    {
+      "id": "writers",
+      "order": 4,
+      "title": "Writers and Poets",
+      "spineTitle": "Writers",
+      "interests": ["culture"],
+      "stretch": false,
+      "levels": [
+        {
+          "id": "writers-01",
+          "order": 1,
+          "title": "Poets across the centuries",
+          "gameType": "recall",
+          "suggestedArticles": ["Rumi", "Emily Dickinson", "Rabindranath Tagore"]
+        },
+        {
+          "id": "writers-02",
+          "order": 2,
+          "title": "A thousand years of novels",
+          "gameType": "timeline",
+          "suggestedArticles": ["The Tale of Genji", "Don Quixote", "Pride and Prejudice", "War and Peace", "One Hundred Years of Solitude"]
+        },
+        {
+          "id": "writers-03",
+          "order": 3,
+          "title": "Writers and their worlds",
+          "gameType": "connections",
+          "suggestedArticles": ["William Shakespeare", "Jane Austen", "Leo Tolstoy", "Chinua Achebe"]
+        },
+        {
+          "id": "writers-04",
+          "order": 4,
+          "title": "Where the writers lived",
+          "gameType": "map",
+          "suggestedArticles": ["Gabriel García Márquez", "Murasaki Shikibu", "Leo Tolstoy", "Chinua Achebe"]
+        },
+        { "id": "writers-05", "order": 5, "title": "Two plays on every stage", "gameType": "recall", "suggestedArticles": ["Hamlet", "Romeo and Juliet"] }
+      ]
+    },
+    {
+      "id": "painters",
+      "order": 5,
+      "title": "Painters and Masterpieces",
+      "spineTitle": "Painters",
+      "interests": ["culture"],
+      "stretch": false,
+      "levels": [
+        { "id": "painters-01", "order": 1, "title": "Paintings everyone mentions", "gameType": "recall", "suggestedArticles": ["Mona Lisa", "The Starry Night"] },
+        {
+          "id": "painters-02",
+          "order": 2,
+          "title": "Art movements in order",
+          "gameType": "timeline",
+          "suggestedArticles": ["Renaissance", "Baroque", "Impressionism", "Cubism"]
+        },
+        {
+          "id": "painters-03",
+          "order": 3,
+          "title": "Painters and their styles",
+          "gameType": "connections",
+          "suggestedArticles": ["Frida Kahlo", "Claude Monet", "Pablo Picasso", "Hokusai"]
+        },
+        {
+          "id": "painters-04",
+          "order": 4,
+          "title": "Where the masterpieces were made",
+          "gameType": "map",
+          "suggestedArticles": ["The Great Wave off Kanagawa", "Girl with a Pearl Earring", "Mona Lisa", "Frida Kahlo"]
+        },
+        {
+          "id": "painters-05",
+          "order": 5,
+          "title": "A ceiling in the Vatican",
+          "gameType": "recall",
+          "suggestedArticles": ["Sistine Chapel ceiling", "Michelangelo"]
+        }
+      ]
+    },
+    {
+      "id": "internet",
+      "order": 6,
+      "title": "How the Internet Works",
+      "spineTitle": "Internet",
+      "interests": ["technology"],
+      "stretch": true,
+      "levels": [
+        {
+          "id": "internet-01",
+          "order": 1,
+          "title": "Packets, not pipes",
+          "gameType": "recall",
+          "suggestedArticles": ["Packet switching", "Internet protocol suite"]
+        },
+        {
+          "id": "internet-02",
+          "order": 2,
+          "title": "From ARPANET to the web",
+          "gameType": "timeline",
+          "suggestedArticles": ["ARPANET", "Internet", "World Wide Web"]
+        },
+        {
+          "id": "internet-03",
+          "order": 3,
+          "title": "Names and numbers",
+          "gameType": "connections",
+          "suggestedArticles": ["Domain Name System", "IP address"]
+        },
+        { "id": "internet-04", "order": 4, "title": "Cables under the sea", "gameType": "map", "suggestedArticles": ["Submarine communications cable"] },
+        {
+          "id": "internet-05",
+          "order": 5,
+          "title": "The web is not the internet",
+          "gameType": "recall",
+          "suggestedArticles": ["World Wide Web", "Web browser"]
+        }
+      ]
+    }
+  ]
+}

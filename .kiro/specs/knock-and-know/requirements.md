@@ -29,7 +29,7 @@ Acceptance criteria use EARS form: "WHEN/WHILE/IF ... THE SYSTEM SHALL ...".
 
 **User story:** As a learner, I want a structured path through useful world knowledge so that I make visible progress.
 
-1. THE SYSTEM SHALL ship at least 4 complete chapters of 5 levels each, all passing the fact-check.
+1. THE SYSTEM SHALL ship at least 5 complete chapters of 5 levels each (maps, rulers, films, writers, painters), all passing the fact-check.
 2. THE SYSTEM SHALL order chapters by how well they match the user's interests, then by course order, and offer the first incomplete level next.
 3. IF a chapter does not have all its levels authored, THEN THE SYSTEM SHALL leave it out of the built packs.
 

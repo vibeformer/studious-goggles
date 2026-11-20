@@ -1,0 +1,128 @@
+{
+  "Australia": {
+    "oldid": 1386655370,
+    "url": "https://en.wikipedia.org/w/index.php?title=Australia&oldid=1386655370",
+    "fetchedAt": "2026-11-20T14:53:34.112Z",
+    "chars": 87178,
+    "license": "CC BY-SA 4.0"
+  },
+  "Brazil": {
+    "oldid": 1386665687,
+    "url": "https://en.wikipedia.org/w/index.php?title=Brazil&oldid=1386665687",
+    "fetchedAt": "2026-11-20T14:53:30.314Z",
+    "chars": 112550,
+    "license": "CC BY-SA 4.0"
+  },
+  "Canada": {
+    "oldid": 1386656446,
+    "url": "https://en.wikipedia.org/w/index.php?title=Canada&oldid=1386656446",
+    "fetchedAt": "2026-11-20T14:53:23.812Z",
+    "chars": 83697,
+    "license": "CC BY-SA 4.0"
+  },
+  "Chile": {
+    "oldid": 1386516788,
+    "url": "https://en.wikipedia.org/w/index.php?title=Chile&oldid=1386516788",
+    "fetchedAt": "2026-11-20T14:53:09.923Z",
+    "chars": 107242,
+    "license": "CC BY-SA 4.0"
+  },
+  "China": {
+    "oldid": 1386537725,
+    "url": "https://en.wikipedia.org/w/index.php?title=China&oldid=1386537725",
+    "fetchedAt": "2026-11-20T14:53:27.194Z",
+    "chars": 112998,
+    "license": "CC BY-SA 4.0"
+  },
+  "Continent": {
+    "oldid": 1384970577,
+    "url": "https://en.wikipedia.org/w/index.php?title=Continent&oldid=1384970577",
+    "fetchedAt": "2026-11-20T14:52:39.255Z",
+    "chars": 41457,
+    "license": "CC BY-SA 4.0"
+  },
+  "Equal Earth projection": {
+    "oldid": 1383234626,
+    "url": "https://en.wikipedia.org/w/index.php?title=Equal_Earth_projection&oldid=1383234626",
+    "fetchedAt": "2026-11-20T14:52:56.333Z",
+    "chars": 12927,
+    "license": "CC BY-SA 4.0"
+  },
+  "Equator": {
+    "oldid": 1386299504,
+    "url": "https://en.wikipedia.org/w/index.php?title=Equator&oldid=1386299504",
+    "fetchedAt": "2026-11-20T14:52:41.632Z",
+    "chars": 22172,
+    "license": "CC BY-SA 4.0"
+  },
+  "Gall–Peters projection": {
+    "oldid": 1374369656,
+    "url": "https://en.wikipedia.org/w/index.php?title=Gall%E2%80%93Peters_projection&oldid=1374369656",
+    "fetchedAt": "2026-11-20T14:52:50.295Z",
+    "chars": 12022,
+    "license": "CC BY-SA 4.0"
+  },
+  "Kenya": {
+    "oldid": 1386733570,
+    "url": "https://en.wikipedia.org/w/index.php?title=Kenya&oldid=1386733570",
+    "fetchedAt": "2026-11-20T14:53:03.545Z",
+    "chars": 106613,
+    "license": "CC BY-SA 4.0"
+  },
+  "Map projection": {
+    "oldid": 1381161890,
+    "url": "https://en.wikipedia.org/w/index.php?title=Map_projection&oldid=1381161890",
+    "fetchedAt": "2026-11-20T14:52:44.881Z",
+    "chars": 41300,
+    "license": "CC BY-SA 4.0"
+  },
+  "Mercator projection": {
+    "oldid": 1382928340,
+    "url": "https://en.wikipedia.org/w/index.php?title=Mercator_projection&oldid=1382928340",
+    "fetchedAt": "2026-11-20T14:52:47.970Z",
+    "chars": 42017,
+    "license": "CC BY-SA 4.0"
+  },
+  "Nepal": {
+    "oldid": 1386579234,
+    "url": "https://en.wikipedia.org/w/index.php?title=Nepal&oldid=1386579234",
+    "fetchedAt": "2026-11-20T14:53:16.455Z",
+    "chars": 101396,
+    "license": "CC BY-SA 4.0"
+  },
+  "Nigeria": {
+    "oldid": 1385888850,
+    "url": "https://en.wikipedia.org/w/index.php?title=Nigeria&oldid=1385888850",
+    "fetchedAt": "2026-11-20T14:53:00.209Z",
+    "chars": 117726,
+    "license": "CC BY-SA 4.0"
+  },
+  "Peru": {
+    "oldid": 1386521306,
+    "url": "https://en.wikipedia.org/w/index.php?title=Peru&oldid=1386521306",
+    "fetchedAt": "2026-11-20T14:53:06.712Z",
+    "chars": 109719,
+    "license": "CC BY-SA 4.0"
+  },
+  "Robinson projection": {
+    "oldid": 1386544484,
+    "url": "https://en.wikipedia.org/w/index.php?title=Robinson_projection&oldid=1386544484",
+    "fetchedAt": "2026-11-20T14:52:53.148Z",
+    "chars": 7197,
+    "license": "CC BY-SA 4.0"
+  },
+  "Russia": {
+    "oldid": 1385581049,
+    "url": "https://en.wikipedia.org/w/index.php?title=Russia&oldid=1385581049",
+    "fetchedAt": "2026-11-20T14:53:20.400Z",
+    "chars": 127969,
+    "license": "CC BY-SA 4.0"
+  },
+  "Vietnam": {
+    "oldid": 1386550848,
+    "url": "https://en.wikipedia.org/w/index.php?title=Vietnam&oldid=1386550848",
+    "fetchedAt": "2026-11-20T14:53:13.385Z",
+    "chars": 176701,
+    "license": "CC BY-SA 4.0"
+  }
+}

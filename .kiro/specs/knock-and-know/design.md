@@ -48,7 +48,7 @@ Four tsconfigs (app, sw, node, worker), each with every option explicit. Flat ES
 
 ## D6. Fact-check
 
-Pure `validateCourse(input) → Issue[]` in `src/content/factcheck.ts`, wrapped by an offline CLI. Errors include schema, duplicate ids, game-type mismatch, uncited blocks, unknown claims, missing sources, bad URLs, quote not found in the normalized cached revision, answer not in options, duplicate options, every fact needing an alternate representation, timeline and connections minimums, map features, play coverage and counts, banned words, and IP terms. Incomplete chapters are a warning and are skipped by the pack builder.
+Pure `validateCourse(input) → Issue[]` in `src/content/factcheck.ts`, wrapped by an offline CLI. Errors include schema, duplicate ids, game-type mismatch, uncited blocks, unknown claims, missing sources, bad URLs, quote not found in the normalized cached revision, answer not in options, duplicate options, every fact needing an alternate representation, timeline and connections minimums, map features, play coverage and counts, banned words, and IP terms. Optional lesson fields are checked too: `teaser` (the daily knock question; ends with "?", never contains its answer, answered by a fact), `recommend` (a spoiler-free watch/read/see question whose title a cited quote names), and `image` on a learn block (a self-hosted public-domain or CC0 Commons file recorded in `content/sources/commons.json` by `npm run content:image`, with alt text and full credit). Incomplete chapters are a warning and are skipped by the pack builder.
 
 ## D7. Engines (pure, property-tested)
 

@@ -41,6 +41,26 @@ export type TextBlock = z.infer<typeof TextBlockSchema>;
 
 export const UseItSchema = TextBlockSchema.extend({ text: text.max(200) });
 
+/**
+ * A self-hosted public-domain or CC0 artwork from Wikimedia Commons, shown with a learn block.
+ * `file` is a name under public/art/commons/. Empty alt or credit fields are fact-check errors.
+ */
+export const ImageSchema = z.strictObject({
+  file: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*\.(jpg|webp)$/, 'must be a slug file name ending .jpg or .webp'),
+  alt: z.string(),
+  credit: z.strictObject({
+    title: z.string(),
+    artist: z.string(),
+    date: z.string(),
+    license: z.string(),
+    commonsUrl: z.string(),
+  }),
+});
+export type Image = z.infer<typeof ImageSchema>;
+
+export const LearnBlockSchema = TextBlockSchema.extend({ image: ImageSchema.optional() });
+export type LearnBlock = z.infer<typeof LearnBlockSchema>;
+
 export const RecallSchema = z.strictObject({
   question: text,
   answer: text,
@@ -78,6 +98,25 @@ export const FactSchema = z.strictObject({
 });
 export type Fact = z.infer<typeof FactSchema>;
 
+/** A question for the daily knock; the lesson answers it through the facts citing `claimId`. */
+export const TeaserSchema = z.strictObject({
+  question: text.max(120),
+  claimId: SlugSchema,
+});
+export type Teaser = z.infer<typeof TeaserSchema>;
+
+export const RECOMMEND_KINDS = ['film', 'book', 'poem', 'play', 'painting'] as const;
+export type RecommendKind = (typeof RECOMMEND_KINDS)[number];
+
+/** A "watch it / read it / see it" prompt: a spoiler-free question to keep in mind. */
+export const RecommendSchema = z.strictObject({
+  kind: z.enum(RECOMMEND_KINDS),
+  title: text,
+  prompt: text.max(160),
+  claimIds: z.array(SlugSchema).min(1),
+});
+export type Recommend = z.infer<typeof RecommendSchema>;
+
 export const LessonSchema = z.strictObject({
   schemaVersion: z.literal(1),
   id: SlugSchema,
@@ -88,12 +127,14 @@ export const LessonSchema = z.strictObject({
   interests: z.array(InterestSchema),
   /** Salesman patter only; no factual claims. */
   host: z.strictObject({ intro: text, outro: text }),
-  learn: z.array(TextBlockSchema).min(1).max(4),
+  learn: z.array(LearnBlockSchema).min(1).max(4),
   whyItMatters: TextBlockSchema,
   useIt: UseItSchema,
   play: z.strictObject({ type: GameTypeSchema, prompt: text, factIds: z.array(text) }),
   facts: z.array(FactSchema).min(3).max(8),
   claims: z.array(ClaimSchema),
+  teaser: TeaserSchema.optional(),
+  recommend: RecommendSchema.optional(),
 });
 export type Lesson = z.infer<typeof LessonSchema>;
 
@@ -124,6 +165,12 @@ export const CourseSchema = z.strictObject({
   chapters: z.array(ChapterSchema),
 });
 export type Course = z.infer<typeof CourseSchema>;
+
+/** The Wikimedia Commons file page for a title such as "File:Mona Lisa.jpg". */
+export function commonsFileUrl(fileTitle: string): string {
+  const name = fileTitle.replace(/^File:/, '').replaceAll(' ', '_');
+  return `https://commons.wikimedia.org/wiki/File:${encodeURIComponent(name)}`;
+}
 
 /** The citation URL for a pinned Wikipedia revision. */
 export function citationUrl(article: string, oldid: number): string {

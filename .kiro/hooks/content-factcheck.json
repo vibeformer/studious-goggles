@@ -1,0 +1,21 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Content fact-check on save",
+      "description": "Runs the offline fact-check when a lesson, a cached source, or the course outline is saved.",
+      "trigger": "PostFileSave",
+      "matcher": "content/(lessons|sources)/.+\\.(json|txt)$|content/course\\.json$",
+      "action": { "type": "command", "command": "npm run factcheck --silent" },
+      "timeout": 120
+    },
+    {
+      "name": "Content fact-check on create",
+      "description": "Runs the offline fact-check when a lesson, a cached source, or the course outline is created.",
+      "trigger": "PostFileCreate",
+      "matcher": "content/(lessons|sources)/.+\\.(json|txt)$|content/course\\.json$",
+      "action": { "type": "command", "command": "npm run factcheck --silent" },
+      "timeout": 120
+    }
+  ]
+}

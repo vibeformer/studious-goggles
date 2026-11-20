@@ -1,0 +1,230 @@
+Equal-area pseudocylindrical global map projection
+Equal Earth projection. 15° graticule. Imagery is a derivative of NASA's Blue Marble summer month composite.
+The Equal Earth map projection is an equal-area pseudocylindrical global map projection invented by Bojan Šavrič, Bernhard Jenny, and Tom Patterson in 2018. It is inspired by the widely used Robinson projection, but unlike the Robinson projection, it retains the relative size of areas, and the projection equations are designed to be simple to implement and fast to evaluate. As with other equal-area projections, the Equal Earth projection distorts shapes.
+Following a public campaign called "Correct the Map" to promote the Equal Earth projection, and a resolution by the African Union to officially adopt the projection, the United Nations General Assembly approved a resolution addressing the projection in September 2026. The resolution discouraged use of the Mercator projection for most uses other than navigation, while encouraging the use of equal-area projections instead, and favorably mentioning Equal Earth as an option.
+Contents
+1 Design motivation
+2 Formulation
+2.1 Distortion
+3 Use
+3.1 Software support
+3.2 Correct The Map campaign
+3.3 United Nations resolution
+3.3.1 Positions of member states
+4 Alternatives
+5 See also
+6 Footnotes
+7 References
+8 External links
+Design motivation
+Some map projections distort the relative size of different regions on the map, with non-equatorial regions depicted larger than equatorial regions of the same area. For example, on the Mercator projection, Greenland appears to be larger than the whole of Africa, when in reality it is only 7% as big. An equal-area projection solves this problem by depicting regions in proportion to their original area, at the expense of shape distortion.
+Mercator projection (left) and Equal Earth projection (right)
+Visual comparison of Equal Earth (blue) and Robinson (red) projections. The west edge of Europe is aligned for ease of comparison; see the difference in relative size of Africa and Greenland.
+In March 2017, Boston Public Schools adopted the equal-area Gall–Peters projection for world maps, to accurately show the relative sizes of equatorial and non-equatorial regions. The decision generated controversy in the world of cartography due to that projection's extreme shape distortion in the polar regions. Šavrič, Jenny, and Patterson examined alternative equal-area projections of the world, but could not find any that met their aesthetic criteria, so decided to create a new projection which they considered more visually appealing.
+According to Šavrič, Jenny, and Patterson, equal-area projections are not an ideal solution to every mapping problem, as continental shapes are distorted. Equal Earth is only intended for situations calling for an equal-area map.
+Formulation
+As with the earlier Natural Earth projection (2012) introduced by Patterson, a visual method was used to choose the parameters of the projection. A combination of Putniņš P4ʹ and Eckert IV projections was used as the basis. Mathematical formulas for the projection were derived from a polynomial used to define the spacing of parallels. The projection is formulated as the equations:
+x=233λ⋅cos⁡θ9A4θ8+7A3θ6+3A2θ2+A1,y=A4θ9+A3θ7+A2θ3+A1θ,
+where φ is the latitude and λ is the longitude, ⁠θ⁠ is a function of latitude defined by
+sin⁡θ=32sin⁡φ,
+and the polynomial coefficients are
+A1=1.340264,A2=−0.081106,A3=0.000893,A4=−0.003796,
+with all angles expressed in radians.
+The resulting map has an aspect ratio of 2.05458:1, a value chosen for aesthetic reasons and very close to the "natural ratio" of a sphere (180°/90°).
+Distortion
+Equal Earth projection distortion, using the Tissot indicatrix at 30° intervals
+Since the surface of a sphere cannot be mapped onto a plane without distortion, all (planar) maps distort shapes in one way or another. The distortion can be visualized using an index called "Tissot's Indicatrix", which shows how the size and shape of an infinitesimal circular area is projected onto the map.
+In the Equal Earth projection, a small area on the surface of the Earth shows its accurate shape on the central meridian (0°) at a latitude of 40.4° North or South. At locations closer to the equator than this, shapes are elongated in the north-south direction and compressed in the east-west direction, reaching a maximum shape distortion of 1.35. At locations poleward of 40.4°, shapes are elongated E-W and compressed N-S, with an elongation ratio approaching infinity at the pole (mapping the pole itself to a horizontal line rather than a point.) East and west of the central meridian of 0°, at locations away from the equator the ellipses become tilted, with the north-south axis of the ellipse pointed toward the central meridian.
+Use
+Political map with an Equal Earth projection, by Tom Patterson, 2018
+An Equal Earth Political Wall Map by Tom Patterson, designed for schools and organisations, is labelled using United States Central Intelligence Agency map data. Countries are mostly the same as US government maps; however, Patterson made changes in the depiction of Myanmar (and Naypyidaw), Taiwan (and Taipei), Western Sahara (Western Sahara conflict), depiction of Crimea, a border between Kenya and South Sudan, and boundaries between China, India, and Pakistan.
+Thematic map using the Equal Earth projection to show global temperature anomaly, 2018
+One of the first known thematic maps published using the Equal Earth projection is a map of the global mean temperature anomaly for July 2018, produced by NASA's Goddard Institute for Space Studies.
+Software support
+OpenStreetMap-based maps can be created using Equal Earth projections. Mapbox supports the equalearth projection. Esri tools support Equal Earth projection. The open-source PROJ library has included the projection since version 5.2.0, released in September 2018, which makes it available in software built on top of PROJ, such as QGIS. The website equal.bbox.earth provides software for producing Equal Earth vector tiles which are compatible with map display tools designed for the Web Mercator projection.
+By default, the Equal Earth projection is centered on the prime meridian passing through London, but various software tools support creation of Equal Earth maps centered elsewhere. Esri ArcGIS Pro 3.7 has False Easting, False Northing and Central Meridian as available parameters. PROJ based software such as QGIS can use any central meridian through the lon_0 parameter, and the EPSG registry defines three variants, centred on Greenwich (EPSG:8857), 90°W (EPSG:8858) and 150°E (EPSG:8859). However, as of September 2026, Mapbox only supports Equal Earth maps centered on the prime meridian.
+Correct The Map campaign
+The Correct the Map campaign calls for adopting the Equal Earth projection for world maps, instead of the widely used Mercator projection. The campaign was started by two nonprofit organizations, Africa No Filter and Speak Up Africa, and later gained the support of the African Union and the Caribbean Community. For the African Union, a change in map projection was a change to influence how people "view, talk about and value Africa". The campaign calls on the United Nations, World Bank, and BBC to "adopt the Equal Earth projection in their data, reports, and materials that include world maps".
+United Nations resolution
+Example of an interrupted Equal Earth projection
+On September 4, 2026, the Correct the Map resolution, put forward by African Union member states and The Bahamas, was adopted at the 80th session of the United Nations General Assembly. The resolution encourages the world to phase out the Mercator projection in favour of the Equal Earth projection and other equal-area projections, which depict equatorial regions larger, and polar regions smaller, compared to the Mercator projection. The resolution links more accurate maps to "cognitive justice, historical recognition and equitable representation". UN resolutions are non-enforceable and use of the projection is not mandated, and other projections are not banned.
+The Guardian wrote the outcome was expected to result in the update of education curriculums and general technology. Agence France-Presse published a handout map. Šavrič, Jenny, and Patterson were surprised by the projection's near-universal acceptance by the United Nations.
+Positions of member states
+Patterson's map shows Crimea, a disputed territory internationally recognized as part of Ukraine but occupied by Russia, in a separate color.
+Of the 193 member states of the United Nations, 164 voted in favour of the resolution, six abstained (Estonia, Georgia, Lithuania, Moldova, Serbia, and Ukraine), and one voted against (United States).
+The United States opposed the resolution on the grounds that it did not address "genuine problems", saying that it "mocks the work and purpose" of the United Nations, and calling it part of a "larger and more radical ideological project".
+Ukraine abstained from the vote, taking issue with the fact that maps published by Tom Patterson on equal-earth.com depicted Crimea in a different color from Ukraine, which the Ukrainian representative called "wholly unacceptable". Similarly, after the vote, Japanese diplomats contacted Patterson asking for a change to the Kuril Islands, which were depicted in the same color as Russia.
+France's foreign minister Jean-Noël Barrot announced that France will discontinue teaching the Mercator projection in schools in response to the resolution.
+Alternatives
+See also: List of map projections § pseudocylindrical
+The Equal Earth compared to similar equal-area pseudocylindrical projections
+The Winkel tripel projection has more accurate shapes than Equal Earth with less accurate sizes, and is regarded as one of the least distorted compromise projections. The National Geographic Society and many educational institutions use Winkel tripel projection for global mapping.
+The Equal Earth projection is one of many equal-area pseudocylindrical map projections.
+The Natural Earth projection looks much like Equal Earth, while better preserving the shapes of the continents, but is not equal-area. The Robinson projection is another alternative of this type.
+Earlier attempts to give "a truer sense of area while retaining a visually intuitive layout" and replace the Mercator projection include the Goode homolosine and Gall–Peters projection.
+See also
+List of map projections
+Footnotes
+References
+External links
+"Equal Earth Wall Map". equal-earth.com. – a wall map for schools and organizations
+Marit Jentoft-Nilsen (March 31, 2019). "Long-term Global Warming trend, 2018 update – Global temperature anomaly for 2018". NASA's Goddard Space Flight Center, NASA Goddard Institute for Space Studies.
+"OpenEqualEarthMap". openequalearthmap.com. – a basic map showing OpenStreetMap data
+v
+t
+e
+Map projection
+History
+List
+Portal
+By surface
+Cylindrical
+Mercator-conformal
+Gauss–Krüger
+Transverse Mercator
+Oblique Mercator
+Equal-area
+Balthasart
+Behrmann
+Gall–Peters
+Hobo–Dyer
+Lambert
+Smyth equal-surface
+Trystan Edwards
+Cassini
+Central
+Equirectangular
+Gall stereographic
+Gall isographic
+Miller
+Space-oblique Mercator
+Web Mercator
+Pseudocylindrical
+Equal-area
+Collignon
+Eckert II
+Eckert IV
+Eckert VI
+Equal Earth
+Goode homolosine
+Mollweide
+Sinusoidal
+Tobler hyperelliptical
+Kavrayskiy VII
+Wagner VI
+Winkel I and II
+Conical
+Albers
+Equidistant
+Lambert conformal
+Pseudoconical
+Bonne
+Bottomley
+Polyconic
+American
+Chinese
+Werner
+Azimuthal
+(planar)
+General perspective
+Gnomonic
+Orthographic
+Stereographic
+Equidistant
+Lambert equal-area
+Pseudoazimuthal
+Aitoff
+Hammer
+Wiechel
+Winkel tripel
+By metric
+Conformal
+Adams hemisphere-in-a-square
+Gauss–Krüger
+Guyou hemisphere-in-a-square
+Lambert conformal conic
+Mercator
+Peirce quincuncial
+Stereographic
+Transverse Mercator
+Equal-area
+Bonne
+Sinusoidal
+Werner
+Bottomley
+Sinusoidal
+Werner
+Cylindrical
+Balthasart
+Behrmann
+Gall–Peters
+Hobo–Dyer
+Lambert cylindrical equal-area
+Smyth equal-surface
+Trystan Edwards
+Tobler hyperelliptical
+Collignon
+Mollweide
+Albers
+Briesemeister
+Eckert II
+Eckert IV
+Eckert VI
+Equal Earth
+Goode homolosine
+Hammer
+Lambert azimuthal equal-area
+Quadrilateralized spherical cube
+Strebe 1995
+Equidistant in
+some aspect
+Conic
+Equirectangular
+Sinusoidal
+Two-point
+Werner
+Gnomonic
+Gnomonic
+Loxodromic
+Loximuthal
+Mercator
+Retroazimuthal
+(Mecca or Qibla)
+Craig
+Hammer
+Littrow
+By construction
+Compromise
+Chamberlin trimetric
+Kavrayskiy VII
+Miller cylindrical
+Natural Earth
+Robinson
+Van der Grinten
+Wagner VI
+Winkel tripel
+Hybrid
+Goode homolosine
+HEALPix
+Perspective
+Planar
+Gnomonic
+Orthographic
+Stereographic
+Central cylindrical
+Polyhedral
+AuthaGraph
+Cahill Butterfly
+Cahill–Keyes M-shape
+Dymaxion
+ISEA
+Quadrilateralized spherical cube
+Waterman butterfly
+See also
+Interruption (map projection)
+Latitude
+Longitude
+Tissot's indicatrix
+Map projection of the tri-axial ellipsoid
+Category
+Commons

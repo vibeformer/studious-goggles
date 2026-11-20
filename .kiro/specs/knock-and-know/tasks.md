@@ -15,12 +15,12 @@ Each FEAT ticks its own tasks when they are done and verified.
 
 ## FEAT-002 Content engine + Chapter 1
 
-- [ ] 9. Generate the map data (`npm run map:build`).
-- [ ] 10. Build the Wikipedia fetcher with an offline cache.
-- [ ] 11. Implement the fact-check (normalize, validateCourse, CLI).
-- [ ] 12. Build the content packs.
-- [ ] 13. Write `content/course.json`, the lesson-workflow steering, the lesson-writer agent, and the fact-check hook.
-- [ ] 14. Author chapter 1 (maps-01..05).
+- [x] 9. Generate the map data (`npm run map:build`).
+- [x] 10. Build the Wikipedia fetcher with an offline cache (plus `npm run content:image` for public-domain Commons artworks).
+- [x] 11. Implement the fact-check (normalize, validateCourse, CLI), including teaser, recommend, and image checks.
+- [x] 12. Build the content packs.
+- [x] 13. Write `content/course.json`, the lesson-workflow steering, the lesson-writer agent, and the fact-check hook.
+- [x] 14. Author chapter 1 (maps-01..05).
 
 ## FEAT-003 PWA app
 
@@ -31,12 +31,12 @@ Each FEAT ticks its own tasks when they are done and verified.
 - [ ] 19. Build onboarding, settings, and the local/mock knock.
 - [ ] 20. Finish the PWA (service worker, manifest, icons, offline).
 
-## FEAT-004 Content chapters 2–4 (+5–6 stretch)
+## FEAT-004 Content chapters 2–5 (+6 stretch)
 
-- [ ] 21. Author chapter `history`.
-- [ ] 22. Author chapter `internet`.
-- [ ] 23. Author chapter `climate`.
-- [ ] 24. Stretch: author `stats` and `culture`.
+- [ ] 21. Author chapter `rulers`.
+- [ ] 22. Author chapter `films`.
+- [ ] 23. Author chapter `writers`.
+- [ ] 24. Author chapter `painters`; stretch: author `internet`.
 
 ## FEAT-005 Daily knock via Web Push
 
