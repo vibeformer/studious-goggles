@@ -33,10 +33,10 @@ Each FEAT ticks its own tasks when they are done and verified.
 
 ## FEAT-004 Content chapters 2–5 (+6 stretch)
 
-- [ ] 21. Author chapter `rulers`.
-- [ ] 22. Author chapter `films`.
-- [ ] 23. Author chapter `writers`.
-- [ ] 24. Author chapter `painters`; stretch: author `internet`.
+- [x] 21. Author chapter `rulers`.
+- [x] 22. Author chapter `films`.
+- [x] 23. Author chapter `writers`.
+- [x] 24. Author chapter `painters`; stretch: author `internet` (skipped: left `stretch: true` and unshipped).
 
 ## FEAT-005 Daily knock via Web Push
 
