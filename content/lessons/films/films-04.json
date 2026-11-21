@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "id": "films-04",
+  "chapterId": "films",
+  "order": 4,
+  "title": "Where the classics were made",
+  "reviewed": false,
+  "interests": ["culture", "geography"],
+  "host": {
+    "intro": "Four classics, four countries. I've stamped my passport for each one. The customs officers never see me, so it's mostly self-service.",
+    "outro": "A world tour of cinema! My feet would be sore, if I still had feet in the strict sense."
+  },
+  "teaser": { "question": "Which 1927 silent film was the first film inscribed on UNESCO's Memory of the World register?", "claimId": "films-04-c7" },
+  "learn": [
+    {
+      "text": "Seven Samurai is a 1954 Japanese film directed by Akira Kurosawa. It tells the story of a village of peasants who hire seven samurai to help defend it from bandits. Its story has been remade many times, most notably as the 1960 film The Magnificent Seven.",
+      "claimIds": ["films-04-c1", "films-04-c9", "films-04-c2"]
+    },
+    {
+      "text": "Pather Panchali is a 1955 Indian film and Satyajit Ray's debut as a director. It adapts a 1929 Bengali novel of the same name by Bibhutibhushan Bandyopadhyay.",
+      "claimIds": ["films-04-c3"]
+    },
+    {
+      "text": "Bicycle Thieves is a 1948 Italian film directed by Vittorio De Sica, and the best-known work of Italian neorealism. De Sica shot only on location, with no studio sets, and cast only untrained actors.",
+      "claimIds": ["films-04-c4", "films-04-c5", "films-04-c6"]
+    },
+    {
+      "text": "Metropolis is a 1927 German silent science fiction film directed by Fritz Lang. In 2001 it became the first film inscribed on UNESCO's Memory of the World International Register.",
+      "claimIds": ["films-04-c7", "films-04-c8"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "Classic films came from studios and streets all over the world. Seven Samurai, made in Japan, shaped later films far beyond it, including The Magnificent Seven.",
+    "claimIds": ["films-04-c1", "films-04-c2"]
+  },
+  "useIt": {
+    "text": "Seven Samurai, a 1954 Japanese film, was remade many times, most famously as The Magnificent Seven.",
+    "claimIds": ["films-04-c1", "films-04-c2"]
+  },
+  "recommend": {
+    "kind": "film",
+    "title": "Bicycle Thieves",
+    "prompt": "De Sica filmed on real streets with untrained actors. As you watch, look past the story at Rome itself: what does the city tell you about life after the war?",
+    "claimIds": ["films-04-c5", "films-04-c6", "films-04-c10"]
+  },
+  "play": {
+    "type": "map",
+    "prompt": "Find the country where each classic was made.",
+    "factIds": ["films-04-f1", "films-04-f2", "films-04-f3", "films-04-f4"]
+  },
+  "facts": [
+    {
+      "id": "films-04-f1",
+      "claimIds": ["films-04-c1", "films-04-c9"],
+      "recall": {
+        "question": "In Seven Samurai, a village of peasants hires samurai to defend it from whom?",
+        "answer": "Bandits",
+        "options": ["Bandits", "An invading army", "A rival village", "Pirates"]
+      },
+      "map": {
+        "prompt": "Find the country where Seven Samurai was made.",
+        "featureId": "392",
+        "candidates": ["392", "410", "156", "704"]
+      }
+    },
+    {
+      "id": "films-04-f2",
+      "claimIds": ["films-04-c3"],
+      "recall": {
+        "question": "Pather Panchali adapts a 1929 novel written in which language?",
+        "answer": "Bengali",
+        "options": ["Bengali", "Hindi", "Tamil", "Urdu"]
+      },
+      "map": {
+        "prompt": "Find the country where Pather Panchali was made.",
+        "featureId": "356",
+        "candidates": ["356", "050", "144", "524"]
+      }
+    },
+    {
+      "id": "films-04-f3",
+      "claimIds": ["films-04-c4", "films-04-c5"],
+      "recall": {
+        "question": "Bicycle Thieves is the best-known work of which film movement?",
+        "answer": "Italian neorealism",
+        "options": ["Italian neorealism", "German expressionism", "French New Wave", "Silent comedy"]
+      },
+      "map": {
+        "prompt": "Find the country where Bicycle Thieves was made.",
+        "featureId": "380",
+        "candidates": ["380", "250", "724", "300"]
+      }
+    },
+    {
+      "id": "films-04-f4",
+      "claimIds": ["films-04-c7", "films-04-c8"],
+      "recall": {
+        "question": "Which 1927 silent film by Fritz Lang was the first film on UNESCO's Memory of the World register?",
+        "answer": "Metropolis",
+        "options": ["Metropolis", "A Trip to the Moon", "The Jazz Singer", "Seven Samurai"]
+      },
+      "map": {
+        "prompt": "Find the country where Metropolis was made.",
+        "featureId": "276",
+        "candidates": ["276", "040", "616", "528"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "films-04-c1",
+      "text": "Seven Samurai is a 1954 Japanese film directed by Akira Kurosawa.",
+      "citation": {
+        "article": "Seven Samurai",
+        "oldid": 1386730307,
+        "url": "https://en.wikipedia.org/w/index.php?title=Seven_Samurai&oldid=1386730307",
+        "quote": "is a 1954 Japanese epic jidaigeki film directed by Akira Kurosawa"
+      }
+    },
+    {
+      "id": "films-04-c9",
+      "text": "Seven Samurai tells the story of a village of peasants who hire seven samurai to help defend their village from bandits.",
+      "citation": {
+        "article": "Seven Samurai",
+        "oldid": 1386730307,
+        "url": "https://en.wikipedia.org/w/index.php?title=Seven_Samurai&oldid=1386730307",
+        "quote": "it tells the story of a village of peasants who hire seven samurai to help defend their village from bandits"
+      }
+    },
+    {
+      "id": "films-04-c2",
+      "text": "Seven Samurai's story has been remade numerous times, most notably as The Magnificent Seven (1960).",
+      "citation": {
+        "article": "Seven Samurai",
+        "oldid": 1386730307,
+        "url": "https://en.wikipedia.org/w/index.php?title=Seven_Samurai&oldid=1386730307",
+        "quote": "Seven Samurai has been influential among Western filmmakers, with its story and approach to action remade and reiterated numerous times, most notably in the 1960 film The Magnificent Seven."
+      }
+    },
+    {
+      "id": "films-04-c3",
+      "text": "Pather Panchali is a 1955 Indian film, Satyajit Ray's directorial debut, adapted from Bibhutibhushan Bandyopadhyay's 1929 Bengali novel.",
+      "citation": {
+        "article": "Pather Panchali",
+        "oldid": 1384399622,
+        "url": "https://en.wikipedia.org/w/index.php?title=Pather_Panchali&oldid=1384399622",
+        "quote": "is a 1955 Indian drama film written and directed by Satyajit Ray in his directorial debut. It is an adaptation of Bibhutibhushan Bandyopadhyay's 1929 Bengali novel of the same name."
+      }
+    },
+    {
+      "id": "films-04-c4",
+      "text": "Bicycle Thieves is a 1948 Italian neorealist film directed by Vittorio De Sica.",
+      "citation": {
+        "article": "Bicycle Thieves",
+        "oldid": 1386734324,
+        "url": "https://en.wikipedia.org/w/index.php?title=Bicycle_Thieves&oldid=1386734324",
+        "quote": "is a 1948 Italian neorealist drama film directed by Vittorio De Sica."
+      }
+    },
+    {
+      "id": "films-04-c5",
+      "text": "Bicycle Thieves is the best-known work of Italian neorealism.",
+      "citation": {
+        "article": "Bicycle Thieves",
+        "oldid": 1386734324,
+        "url": "https://en.wikipedia.org/w/index.php?title=Bicycle_Thieves&oldid=1386734324",
+        "quote": "Bicycle Thieves is the best-known work of Italian neorealism, a movement that informally began with Roberto Rossellini's Rome, Open City (1945)"
+      }
+    },
+    {
+      "id": "films-04-c6",
+      "text": "De Sica shot only on location, with no studio sets, and cast only untrained actors.",
+      "citation": {
+        "article": "Bicycle Thieves",
+        "oldid": 1386734324,
+        "url": "https://en.wikipedia.org/w/index.php?title=Bicycle_Thieves&oldid=1386734324",
+        "quote": "Following the precepts of neorealism, De Sica shot only on location (that is, no studio sets) and cast only untrained actors."
+      }
+    },
+    {
+      "id": "films-04-c10",
+      "text": "The film follows a poor father searching post-World War II Rome for his stolen bicycle.",
+      "citation": {
+        "article": "Bicycle Thieves",
+        "oldid": 1386734324,
+        "url": "https://en.wikipedia.org/w/index.php?title=Bicycle_Thieves&oldid=1386734324",
+        "quote": "It follows the story of a poor father searching in post-World War II Rome for his stolen bicycle"
+      }
+    },
+    {
+      "id": "films-04-c7",
+      "text": "In 2001 Metropolis became the first film inscribed on UNESCO's Memory of the World International Register.",
+      "citation": {
+        "article": "Metropolis (1927 film)",
+        "oldid": 1386348916,
+        "url": "https://en.wikipedia.org/w/index.php?title=Metropolis_(1927_film)&oldid=1386348916",
+        "quote": "In 2001, the film was inscribed on UNESCO's Memory of the World International Register, the first film thus distinguished."
+      }
+    },
+    {
+      "id": "films-04-c8",
+      "text": "Metropolis is a 1927 German silent science fiction film directed by Fritz Lang.",
+      "citation": {
+        "article": "Metropolis (1927 film)",
+        "oldid": 1386348916,
+        "url": "https://en.wikipedia.org/w/index.php?title=Metropolis_(1927_film)&oldid=1386348916",
+        "quote": "is a 1927 German expressionist science-fiction, silent film directed by Fritz Lang"
+      }
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "id": "films-02",
+  "chapterId": "films",
+  "order": 2,
+  "title": "From silent shorts to the space age",
+  "reviewed": false,
+  "interests": ["culture", "history"],
+  "host": {
+    "intro": "Ninety years of pictures in five minutes. I've packed the reels in my briefcase. They rattle, but that's just the ghosts of old projectors.",
+    "outro": "A whole century of cinema, sorted! Popcorn is on me. Well, through me."
+  },
+  "teaser": { "question": "Which 1902 French film is sometimes described as the first science fiction film?", "claimId": "films-02-c2" },
+  "learn": [
+    {
+      "text": "A Trip to the Moon is a 1902 French trick film written, directed, and produced by Georges Méliès. Because of its themes of scientific ambition and discovery, it is sometimes described as the first science fiction film.",
+      "claimIds": ["films-02-c1", "films-02-c2"]
+    },
+    {
+      "text": "The Jazz Singer, from 1927, is the first feature-length film with both synchronized recorded music and lip-synchronous singing and speech, in a few isolated sequences.",
+      "claimIds": ["films-02-c3", "films-02-c8"]
+    },
+    {
+      "text": "Casablanca is a 1942 American film directed by Michael Curtiz and starring Humphrey Bogart, Ingrid Bergman, and Paul Henreid. Filmed and set during World War II, it won the Academy Award for Best Picture.",
+      "claimIds": ["films-02-c4", "films-02-c5"]
+    },
+    {
+      "text": "2001: A Space Odyssey is a 1968 science fiction film directed by Stanley Kubrick, who wrote the screenplay with Arthur C. Clarke. Thelma & Louise followed in 1991.",
+      "claimIds": ["films-02-c6", "films-02-c7"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "Each of these films marks a step in what cinema could do, from early camera tricks to recorded speech. Knowing roughly when sound arrived helps place any old film you come across.",
+    "claimIds": ["films-02-c1", "films-02-c3"]
+  },
+  "useIt": {
+    "text": "A Trip to the Moon, made in 1902 by Georges Méliès, is sometimes called the first science fiction film.",
+    "claimIds": ["films-02-c1", "films-02-c2"]
+  },
+  "recommend": {
+    "kind": "film",
+    "title": "A Trip to the Moon",
+    "prompt": "It is a short trick film from 1902. While you watch, count the camera tricks: how many ways does it make the impossible look real?",
+    "claimIds": ["films-02-c2"]
+  },
+  "play": {
+    "type": "timeline",
+    "prompt": "Put these films in order of release, oldest first.",
+    "factIds": ["films-02-f1", "films-02-f2", "films-02-f3", "films-02-f4", "films-02-f5"]
+  },
+  "facts": [
+    {
+      "id": "films-02-f1",
+      "claimIds": ["films-02-c1", "films-02-c2"],
+      "recall": {
+        "question": "Who wrote, directed, and produced A Trip to the Moon?",
+        "answer": "Georges Méliès",
+        "options": ["Georges Méliès", "Michael Curtiz", "Stanley Kubrick", "Alan Crosland"]
+      },
+      "timeline": { "event": "A Trip to the Moon, by Georges Méliès", "year": 1902 }
+    },
+    {
+      "id": "films-02-f2",
+      "claimIds": ["films-02-c3", "films-02-c8"],
+      "recall": {
+        "question": "Which is the first feature-length film with synchronized recorded music and lip-synchronous speech?",
+        "answer": "The Jazz Singer",
+        "options": ["The Jazz Singer", "A Trip to the Moon", "Casablanca", "Metropolis"]
+      },
+      "timeline": { "event": "The Jazz Singer brings synchronized singing and speech to a feature film", "year": 1927 }
+    },
+    {
+      "id": "films-02-f3",
+      "claimIds": ["films-02-c4", "films-02-c5"],
+      "recall": {
+        "question": "Which film starring Humphrey Bogart and Ingrid Bergman won the Academy Award for Best Picture?",
+        "answer": "Casablanca",
+        "options": ["Casablanca", "The Jazz Singer", "2001: A Space Odyssey", "Thelma & Louise"]
+      },
+      "timeline": { "event": "Casablanca, starring Humphrey Bogart and Ingrid Bergman", "year": 1942 }
+    },
+    {
+      "id": "films-02-f4",
+      "claimIds": ["films-02-c6"],
+      "recall": {
+        "question": "Who co-wrote the screenplay of 2001: A Space Odyssey with Stanley Kubrick?",
+        "answer": "Arthur C. Clarke",
+        "options": ["Arthur C. Clarke", "Georges Méliès", "Callie Khouri", "Michael Curtiz"]
+      },
+      "timeline": { "event": "2001: A Space Odyssey, by Stanley Kubrick", "year": 1968 }
+    },
+    {
+      "id": "films-02-f5",
+      "claimIds": ["films-02-c7"],
+      "recall": {
+        "question": "Who directed Thelma & Louise?",
+        "answer": "Ridley Scott",
+        "options": ["Ridley Scott", "Stanley Kubrick", "Michael Curtiz", "Georges Méliès"]
+      },
+      "timeline": { "event": "Thelma & Louise, directed by Ridley Scott", "year": 1991 }
+    }
+  ],
+  "claims": [
+    {
+      "id": "films-02-c1",
+      "text": "A Trip to the Moon is a 1902 French trick film written, directed, and produced by Georges Méliès.",
+      "citation": {
+        "article": "A Trip to the Moon",
+        "oldid": 1386890286,
+        "url": "https://en.wikipedia.org/w/index.php?title=A_Trip_to_the_Moon&oldid=1386890286",
+        "quote": "is a 1902 French science-fiction adventure trick film written, directed and produced by Georges Méliès."
+      }
+    },
+    {
+      "id": "films-02-c2",
+      "text": "A Trip to the Moon is sometimes described as the first science fiction film.",
+      "citation": {
+        "article": "A Trip to the Moon",
+        "oldid": 1386890286,
+        "url": "https://en.wikipedia.org/w/index.php?title=A_Trip_to_the_Moon&oldid=1386890286",
+        "quote": "With its pioneering use of themes of scientific ambition and discovery, A Trip to the Moon is sometimes described as the first science fiction film."
+      }
+    },
+    {
+      "id": "films-02-c3",
+      "text": "The 1927 film The Jazz Singer is the first feature-length film with synchronized recorded music and lip-synchronous singing and speech.",
+      "citation": {
+        "article": "The Jazz Singer",
+        "oldid": 1381206337,
+        "url": "https://en.wikipedia.org/w/index.php?title=The_Jazz_Singer&oldid=1381206337",
+        "quote": "It is the first feature-length motion picture with both synchronized recorded music and lip-synchronous singing and speech (in several isolated sequences)."
+      }
+    },
+    {
+      "id": "films-02-c8",
+      "text": "The Jazz Singer is a 1927 American film directed by Alan Crosland.",
+      "citation": {
+        "article": "The Jazz Singer",
+        "oldid": 1381206337,
+        "url": "https://en.wikipedia.org/w/index.php?title=The_Jazz_Singer&oldid=1381206337",
+        "quote": "The Jazz Singer is a 1927 American part-talkie musical drama film directed by Alan Crosland"
+      }
+    },
+    {
+      "id": "films-02-c4",
+      "text": "Casablanca is a 1942 American film directed by Michael Curtiz, starring Humphrey Bogart, Ingrid Bergman, and Paul Henreid, filmed and set during World War II.",
+      "citation": {
+        "article": "Casablanca (film)",
+        "oldid": 1386087029,
+        "url": "https://en.wikipedia.org/w/index.php?title=Casablanca_(film)&oldid=1386087029",
+        "quote": "Casablanca is a 1942 American romantic drama film directed by Michael Curtiz and starring Humphrey Bogart, Ingrid Bergman, and Paul Henreid. Filmed and set during World War II"
+      }
+    },
+    {
+      "id": "films-02-c5",
+      "text": "Casablanca won the Academy Award for Best Picture.",
+      "citation": {
+        "article": "Casablanca (film)",
+        "oldid": 1386087029,
+        "url": "https://en.wikipedia.org/w/index.php?title=Casablanca_(film)&oldid=1386087029",
+        "quote": "Exceeding expectations, Casablanca went on to win the Academy Award for Best Picture"
+      }
+    },
+    {
+      "id": "films-02-c6",
+      "text": "2001: A Space Odyssey is a 1968 science fiction film directed by Stanley Kubrick, who co-wrote it with Arthur C. Clarke.",
+      "citation": {
+        "article": "2001: A Space Odyssey",
+        "oldid": 1385176798,
+        "url": "https://en.wikipedia.org/w/index.php?title=2001%3A_A_Space_Odyssey&oldid=1385176798",
+        "quote": "2001: A Space Odyssey is a 1968 epic science fiction film produced and directed by Stanley Kubrick, who co-wrote the screenplay with Arthur C. Clarke."
+      }
+    },
+    {
+      "id": "films-02-c7",
+      "text": "Thelma & Louise is a 1991 film directed by Ridley Scott.",
+      "citation": {
+        "article": "Thelma & Louise",
+        "oldid": 1381750454,
+        "url": "https://en.wikipedia.org/w/index.php?title=Thelma_%26_Louise&oldid=1381750454",
+        "quote": "Thelma & Louise is a 1991 American buddy comedy-drama film directed by Ridley Scott and written by Callie Khouri."
+      }
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "id": "films-03",
+  "chapterId": "films",
+  "order": 3,
+  "title": "Directors and their films",
+  "reviewed": false,
+  "interests": ["culture"],
+  "host": {
+    "intro": "Three directors from three countries. I once tried directing a film myself. Nobody could see the lead actor. That was me.",
+    "outro": "Every film back with its director. Take a bow! I'd join you, but I tend to keep bowing straight through the stage."
+  },
+  "teaser": { "question": "Which film director became the first Indian to receive an Honorary Academy Award, in 1992?", "claimId": "films-03-c9" },
+  "learn": [
+    {
+      "text": "Alfred Hitchcock was an English filmmaker known as the Master of Suspense. He directed over 50 feature films, including Vertigo in 1958 and Psycho in 1960, which is arguably his best-known film.",
+      "claimIds": ["films-03-c1", "films-03-c2", "films-03-c3"]
+    },
+    {
+      "text": "Akira Kurosawa was a Japanese filmmaker who directed 30 feature films. Rashomon, from 1950, was the surprise winner of the Golden Lion at the 1951 Venice Film Festival. Seven Samurai followed in 1954.",
+      "claimIds": ["films-03-c4", "films-03-c5", "films-03-c6"]
+    },
+    {
+      "text": "Satyajit Ray was an Indian film director who was also a screenwriter, author, illustrator, and composer. His first film, Pather Panchali, from 1955, won eleven international prizes. In 1992 he became the first Indian to receive an Honorary Academy Award.",
+      "claimIds": ["films-03-c11", "films-03-c8", "films-03-c9"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "Great films come from many countries. A prize at a festival in Venice brought a Japanese film to a wider audience, and Ray's first film from India won prizes abroad.",
+    "claimIds": ["films-03-c5", "films-03-c8"]
+  },
+  "useIt": {
+    "text": "Satyajit Ray's very first film, Pather Panchali, won eleven international prizes.",
+    "claimIds": ["films-03-c8"]
+  },
+  "recommend": {
+    "kind": "film",
+    "title": "Rashomon",
+    "prompt": "Much of Rashomon was shot in the primeval forest of Nara. As you watch, notice the light through the trees: what does the forest add to each scene?",
+    "claimIds": ["films-03-c10"]
+  },
+  "play": {
+    "type": "connections",
+    "prompt": "Match each film to its director.",
+    "factIds": ["films-03-f1", "films-03-f2", "films-03-f3", "films-03-f4", "films-03-f5", "films-03-f6"]
+  },
+  "facts": [
+    {
+      "id": "films-03-f1",
+      "claimIds": ["films-03-c3"],
+      "recall": {
+        "question": "Which 1960 film is arguably Alfred Hitchcock's best-known?",
+        "answer": "Psycho",
+        "options": ["Psycho", "Rashomon", "Charulata", "Seven Samurai"]
+      },
+      "connection": { "group": "Alfred Hitchcock", "item": "Psycho" }
+    },
+    {
+      "id": "films-03-f2",
+      "claimIds": ["films-03-c2"],
+      "recall": {
+        "question": "Which 1958 Hitchcock film starred James Stewart, with Kim Novak?",
+        "answer": "Vertigo",
+        "options": ["Vertigo", "Psycho", "Rashomon", "Pather Panchali"]
+      },
+      "connection": { "group": "Alfred Hitchcock", "item": "Vertigo" }
+    },
+    {
+      "id": "films-03-f3",
+      "claimIds": ["films-03-c5"],
+      "recall": {
+        "question": "Which film was the surprise winner of the Golden Lion at the 1951 Venice Film Festival?",
+        "answer": "Rashomon",
+        "options": ["Rashomon", "Vertigo", "Pather Panchali", "Psycho"]
+      },
+      "connection": { "group": "Akira Kurosawa", "item": "Rashomon" }
+    },
+    {
+      "id": "films-03-f4",
+      "claimIds": ["films-03-c6"],
+      "recall": {
+        "question": "Which 1954 film did Akira Kurosawa direct, among his films of the 1950s?",
+        "answer": "Seven Samurai",
+        "options": ["Seven Samurai", "Charulata", "Vertigo", "Pather Panchali"]
+      },
+      "connection": { "group": "Akira Kurosawa", "item": "Seven Samurai" }
+    },
+    {
+      "id": "films-03-f5",
+      "claimIds": ["films-03-c8", "films-03-c9"],
+      "recall": {
+        "question": "What was Satyajit Ray's first film, which won eleven international prizes?",
+        "answer": "Pather Panchali",
+        "options": ["Pather Panchali", "Charulata", "Rashomon", "Psycho"]
+      },
+      "connection": { "group": "Satyajit Ray", "item": "Pather Panchali" }
+    },
+    {
+      "id": "films-03-f6",
+      "claimIds": ["films-03-c7"],
+      "recall": {
+        "question": "Which 1964 film is among the celebrated works of Satyajit Ray?",
+        "answer": "Charulata",
+        "options": ["Charulata", "Seven Samurai", "Vertigo", "Rashomon"]
+      },
+      "connection": { "group": "Satyajit Ray", "item": "Charulata" }
+    }
+  ],
+  "claims": [
+    {
+      "id": "films-03-c1",
+      "text": "Alfred Hitchcock was an English filmmaker who directed over 50 feature films and was known as the Master of Suspense.",
+      "citation": {
+        "article": "Alfred Hitchcock",
+        "oldid": 1386488241,
+        "url": "https://en.wikipedia.org/w/index.php?title=Alfred_Hitchcock&oldid=1386488241",
+        "quote": "was an English filmmaker. He is widely regarded as one of the greatest and most influential figures in the history of cinema. In a career spanning six decades, he directed over 50 feature films, many of which are still widely watched and studied today. Known as the \"Master of Suspense\""
+      }
+    },
+    {
+      "id": "films-03-c2",
+      "text": "Vertigo (1958) starred James Stewart, with Kim Novak.",
+      "citation": {
+        "article": "Alfred Hitchcock",
+        "oldid": 1386488241,
+        "url": "https://en.wikipedia.org/w/index.php?title=Alfred_Hitchcock&oldid=1386488241",
+        "quote": "Vertigo (1958) again starred James Stewart, with Kim Novak and Barbara Bel Geddes."
+      }
+    },
+    {
+      "id": "films-03-c3",
+      "text": "Psycho (1960) is arguably Hitchcock's best-known film.",
+      "citation": {
+        "article": "Alfred Hitchcock",
+        "oldid": 1386488241,
+        "url": "https://en.wikipedia.org/w/index.php?title=Alfred_Hitchcock&oldid=1386488241",
+        "quote": "Psycho (1960) is arguably Hitchcock's best-known film."
+      }
+    },
+    {
+      "id": "films-03-c4",
+      "text": "Akira Kurosawa was a Japanese filmmaker who directed 30 feature films.",
+      "citation": {
+        "article": "Akira Kurosawa",
+        "oldid": 1385612403,
+        "url": "https://en.wikipedia.org/w/index.php?title=Akira_Kurosawa&oldid=1385612403",
+        "quote": "was a Japanese filmmaker who directed 30 feature films in a career spanning six decades."
+      }
+    },
+    {
+      "id": "films-03-c5",
+      "text": "Rashomon (1950) was the surprise winner of the Golden Lion at the 1951 Venice Film Festival.",
+      "citation": {
+        "article": "Akira Kurosawa",
+        "oldid": 1385612403,
+        "url": "https://en.wikipedia.org/w/index.php?title=Akira_Kurosawa&oldid=1385612403",
+        "quote": "Rashomon (1950) premiered in Tokyo and became the surprise winner of the Golden Lion at the 1951 Venice Film Festival."
+      }
+    },
+    {
+      "id": "films-03-c6",
+      "text": "Kurosawa's films of the 1950s include Seven Samurai (1954).",
+      "citation": {
+        "article": "Akira Kurosawa",
+        "oldid": 1385612403,
+        "url": "https://en.wikipedia.org/w/index.php?title=Akira_Kurosawa&oldid=1385612403",
+        "quote": "including a number of highly regarded and often adapted films, including Ikiru (1952), Seven Samurai (1954), Throne of Blood (1957)"
+      }
+    },
+    {
+      "id": "films-03-c7",
+      "text": "Satyajit Ray is celebrated for works including Charulata (1964).",
+      "citation": {
+        "article": "Satyajit Ray",
+        "oldid": 1386868438,
+        "url": "https://en.wikipedia.org/w/index.php?title=Satyajit_Ray&oldid=1386868438",
+        "quote": "He is celebrated for works including The Apu Trilogy (1955–1959), The Music Room (1958), The Big City (1963), Charulata (1964), and the Goopy–Bagha trilogy (1969–1992)."
+      }
+    },
+    {
+      "id": "films-03-c11",
+      "text": "Satyajit Ray was an Indian film director, screenwriter, author, illustrator, and composer.",
+      "citation": {
+        "article": "Satyajit Ray",
+        "oldid": 1386868438,
+        "url": "https://en.wikipedia.org/w/index.php?title=Satyajit_Ray&oldid=1386868438",
+        "quote": "was an Indian film director, screenwriter, author, lyricist, magazine editor, illustrator, calligrapher, and composer."
+      }
+    },
+    {
+      "id": "films-03-c8",
+      "text": "Ray's first film, Pather Panchali (1955), won eleven international prizes.",
+      "citation": {
+        "article": "Satyajit Ray",
+        "oldid": 1386868438,
+        "url": "https://en.wikipedia.org/w/index.php?title=Satyajit_Ray&oldid=1386868438",
+        "quote": "Ray's first film, Pather Panchali (1955), won eleven international prizes, including the inaugural Best Human Document award at the 1956 Cannes Film Festival."
+      }
+    },
+    {
+      "id": "films-03-c9",
+      "text": "In 1992 Ray became the first Indian to receive an Honorary Academy Award.",
+      "citation": {
+        "article": "Satyajit Ray",
+        "oldid": 1386868438,
+        "url": "https://en.wikipedia.org/w/index.php?title=Satyajit_Ray&oldid=1386868438",
+        "quote": "Ray became the first Indian to receive an Honorary Academy Award in 1992."
+      }
+    },
+    {
+      "id": "films-03-c10",
+      "text": "Rashomon was shot with extensive location work in the primeval forest of Nara.",
+      "citation": {
+        "article": "Akira Kurosawa",
+        "oldid": 1385612403,
+        "url": "https://en.wikipedia.org/w/index.php?title=Akira_Kurosawa&oldid=1385612403",
+        "quote": "The shooting of Rashomon began on July 7, 1950, and, after extensive location work in the primeval forest of Nara, wrapped up on August 17."
+      }
+    }
+  ]
+}

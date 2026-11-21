@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "id": "films-05",
+  "chapterId": "films",
+  "order": 5,
+  "title": "Awards and silent screens",
+  "reviewed": false,
+  "interests": ["culture", "history"],
+  "host": {
+    "intro": "Silence, please! Not from you. From me. I rattle my chains during films and the usher keeps glaring at an empty seat.",
+    "outro": "That's volume three! And the award for best student goes to... well, I can't hold the envelope, but you know who you are."
+  },
+  "teaser": { "question": "How long did the very first Academy Awards ceremony, in 1929, last?", "claimId": "films-05-c6" },
+  "learn": [
+    {
+      "text": "A silent film is a film without synchronized recorded sound. It tells its story visually, and when needed, a setting or a key line of dialogue appears on screen as an intertitle.",
+      "claimIds": ["films-05-c1", "films-05-c2"]
+    },
+    {
+      "text": "Silent screenings were rarely silent. A pianist, an organist, or in big cities a whole orchestra played along. In Japan, a live narrator called the benshi also gave commentary and character voices.",
+      "claimIds": ["films-05-c3", "films-05-c4"]
+    },
+    {
+      "text": "The Academy Awards, more commonly called the Oscars, are presented every year for artistic and technical merit in film. The 1st Academy Awards were held in 1929, and the ceremony lasted 15 minutes. The Oscar statuette shows a knight in the Art Deco style.",
+      "claimIds": ["films-05-c5", "films-05-c6", "films-05-c7"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "Most early motion pictures are considered lost, because the nitrate film stock of that era decayed and was highly flammable. The silent films that survive are a small window onto the first decades of cinema.",
+    "claimIds": ["films-05-c8"]
+  },
+  "useIt": {
+    "text": "The very first Oscars, in 1929, lasted just 15 minutes.",
+    "claimIds": ["films-05-c6"]
+  },
+  "play": {
+    "type": "recall",
+    "prompt": "Five questions about silent screens and golden statuettes.",
+    "factIds": ["films-05-f1", "films-05-f2", "films-05-f3", "films-05-f4", "films-05-f5"]
+  },
+  "facts": [
+    {
+      "id": "films-05-f1",
+      "claimIds": ["films-05-c2"],
+      "recall": {
+        "question": "In a silent film, what shows a setting or a key line of dialogue when needed?",
+        "answer": "Intertitles",
+        "options": ["Intertitles", "Subtitles in the soundtrack", "A recorded narrator", "Sound effects"]
+      },
+      "connection": { "group": "Silent films", "item": "Intertitles" }
+    },
+    {
+      "id": "films-05-f2",
+      "claimIds": ["films-05-c4"],
+      "recall": {
+        "question": "In Japan, what was the live narrator who gave commentary and character voices at silent films called?",
+        "answer": "The benshi",
+        "options": ["The benshi", "The samurai", "The shogun", "The kabuki"]
+      },
+      "connection": { "group": "Silent films", "item": "The benshi" }
+    },
+    {
+      "id": "films-05-f3",
+      "claimIds": ["films-05-c9"],
+      "recall": {
+        "question": "Who usually accompanied films in small-town and neighbourhood theatres during the silent era?",
+        "answer": "A pianist",
+        "options": ["A pianist", "A recorded soundtrack", "A choir", "Nobody, they were shown in silence"]
+      },
+      "connection": { "group": "Silent films", "item": "A pianist in the theatre" }
+    },
+    {
+      "id": "films-05-f4",
+      "claimIds": ["films-05-c6"],
+      "recall": {
+        "question": "How long did the first Oscars ceremony, in 1929, last?",
+        "answer": "15 minutes",
+        "options": ["15 minutes", "One hour", "Three hours", "A whole day"]
+      },
+      "connection": { "group": "The Oscars", "item": "A 15-minute first ceremony" }
+    },
+    {
+      "id": "films-05-f5",
+      "claimIds": ["films-05-c7"],
+      "recall": {
+        "question": "What does the Oscar statuette depict?",
+        "answer": "A knight",
+        "options": ["A knight", "A film camera", "A muse holding a star", "A lion"]
+      },
+      "connection": { "group": "The Oscars", "item": "A knight statuette" }
+    }
+  ],
+  "claims": [
+    {
+      "id": "films-05-c1",
+      "text": "A silent film is a film without synchronized recorded sound.",
+      "citation": {
+        "article": "Silent film",
+        "oldid": 1382642801,
+        "url": "https://en.wikipedia.org/w/index.php?title=Silent_film&oldid=1382642801",
+        "quote": "A silent film is a film without synchronized recorded sound (or more generally, no audible spoken dialogue)."
+      }
+    },
+    {
+      "id": "films-05-c2",
+      "text": "Silent films convey story visually, and settings or key lines of dialogue may be shown with intertitles.",
+      "citation": {
+        "article": "Silent film",
+        "oldid": 1382642801,
+        "url": "https://en.wikipedia.org/w/index.php?title=Silent_film&oldid=1382642801",
+        "quote": "Though silent films convey narrative and emotion visually, various plot elements (such as a setting or era) or key lines of dialogue may, when necessary, be conveyed by the use of intertitles."
+      }
+    },
+    {
+      "id": "films-05-c3",
+      "text": "During the silent era a pianist, theatre organist, or in larger cities an orchestra played music with the films.",
+      "citation": {
+        "article": "Silent film",
+        "oldid": 1382642801,
+        "url": "https://en.wikipedia.org/w/index.php?title=Silent_film&oldid=1382642801",
+        "quote": "a pianist, theater organist—or even, in larger cities, an orchestra—would play music to accompany the films."
+      }
+    },
+    {
+      "id": "films-05-c9",
+      "text": "Small-town and neighbourhood theatres usually had a pianist.",
+      "citation": {
+        "article": "Silent film",
+        "oldid": 1382642801,
+        "url": "https://en.wikipedia.org/w/index.php?title=Silent_film&oldid=1382642801",
+        "quote": "Small-town and neighborhood movie theatres usually had a pianist."
+      }
+    },
+    {
+      "id": "films-05-c4",
+      "text": "In Japan, films had live music and the benshi, a live narrator who gave commentary and character voices.",
+      "citation": {
+        "article": "Silent film",
+        "oldid": 1382642801,
+        "url": "https://en.wikipedia.org/w/index.php?title=Silent_film&oldid=1382642801",
+        "quote": "In Japan, films had not only live music but also the benshi, a live narrator who provided commentary and character voices."
+      }
+    },
+    {
+      "id": "films-05-c5",
+      "text": "The Academy Awards, commonly known as the Oscars, are awards for artistic and technical merit in film, presented annually.",
+      "citation": {
+        "article": "Academy Awards",
+        "oldid": 1386184439,
+        "url": "https://en.wikipedia.org/w/index.php?title=Academy_Awards&oldid=1386184439",
+        "quote": "The Academy Awards, more commonly known as the Oscars, are awards based on artistic and technical merit in film. They are presented annually"
+      }
+    },
+    {
+      "id": "films-05-c6",
+      "text": "The first Oscars, in 1929, lasted 15 minutes.",
+      "citation": {
+        "article": "Academy Awards",
+        "oldid": 1386184439,
+        "url": "https://en.wikipedia.org/w/index.php?title=Academy_Awards&oldid=1386184439",
+        "quote": "The first Oscars, in 1929, lasted 15 minutes."
+      }
+    },
+    {
+      "id": "films-05-c7",
+      "text": "The Oscar statuette depicts a knight in the Art Deco style.",
+      "citation": {
+        "article": "Academy Awards",
+        "oldid": 1386184439,
+        "url": "https://en.wikipedia.org/w/index.php?title=Academy_Awards&oldid=1386184439",
+        "quote": "The Oscar statuette depicts a knight, rendered in the Art Deco style."
+      }
+    },
+    {
+      "id": "films-05-c8",
+      "text": "Most early motion pictures are considered lost because the nitrate film stock decayed and was unstable and flammable.",
+      "citation": {
+        "article": "Silent film",
+        "oldid": 1382642801,
+        "url": "https://en.wikipedia.org/w/index.php?title=Silent_film&oldid=1382642801",
+        "quote": "Most early motion pictures are considered lost owing to their physical decay, as the nitrate filmstock used in that era was extremely unstable and flammable."
+      }
+    }
+  ]
+}

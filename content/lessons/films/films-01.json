@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": "films-01",
+  "chapterId": "films",
+  "order": 1,
+  "title": "A road trip on screen",
+  "reviewed": false,
+  "interests": ["culture"],
+  "host": {
+    "intro": "Volume three: the pictures! Dim the lights. Well, I'm already a bit dim, being mostly translucent.",
+    "outro": "Credits rolling! I always stay for the credits. Ghosts have very flexible evenings."
+  },
+  "teaser": { "question": "Who won the Academy Award for Best Original Screenplay for the 1991 film Thelma & Louise?", "claimId": "films-01-c3" },
+  "learn": [
+    {
+      "text": "Thelma & Louise is a 1991 American film directed by Ridley Scott and written by Callie Khouri. Geena Davis plays Thelma and Susan Sarandon plays Louise.",
+      "claimIds": ["films-01-c1", "films-01-c2"]
+    },
+    {
+      "text": "The premise is simple: Thelma Dickinson and Louise Sawyer set out for a weekend away at a fishing cabin. The film was shot almost entirely in California and Utah.",
+      "claimIds": ["films-01-c4", "films-01-c5"]
+    },
+    {
+      "text": "The idea came to Khouri in early 1988, while she was a music video producer driving home from work. The film received six Academy Award nominations, and Khouri won Best Original Screenplay. Davis and Sarandon were both nominated for Best Actress.",
+      "claimIds": ["films-01-c6", "films-01-c3", "films-01-c7"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "In 2016, the Library of Congress chose the film for preservation in the National Film Registry, a list of films judged culturally, historically, or aesthetically significant.",
+    "claimIds": ["films-01-c8"]
+  },
+  "useIt": {
+    "text": "Thelma & Louise was written by Callie Khouri, and her screenplay won the Academy Award for Best Original Screenplay.",
+    "claimIds": ["films-01-c3"]
+  },
+  "recommend": {
+    "kind": "film",
+    "title": "Thelma & Louise",
+    "prompt": "It starts as a weekend away at a fishing cabin. As you watch, ask yourself: which of the two changes more along the road, Thelma or Louise?",
+    "claimIds": ["films-01-c1", "films-01-c4"]
+  },
+  "play": {
+    "type": "recall",
+    "prompt": "Five questions about one road trip.",
+    "factIds": ["films-01-f1", "films-01-f2", "films-01-f3", "films-01-f4", "films-01-f5"]
+  },
+  "facts": [
+    {
+      "id": "films-01-f1",
+      "claimIds": ["films-01-c1"],
+      "recall": {
+        "question": "Who directed Thelma & Louise?",
+        "answer": "Ridley Scott",
+        "options": ["Ridley Scott", "Stanley Kubrick", "Alfred Hitchcock", "Akira Kurosawa"]
+      },
+      "timeline": { "event": "Thelma & Louise is released", "year": 1991 },
+      "connection": { "group": "Behind the camera", "item": "Ridley Scott" }
+    },
+    {
+      "id": "films-01-f2",
+      "claimIds": ["films-01-c3", "films-01-c6"],
+      "recall": {
+        "question": "Who wrote Thelma & Louise and won Best Original Screenplay for it?",
+        "answer": "Callie Khouri",
+        "options": ["Callie Khouri", "Ridley Scott", "Geena Davis", "Susan Sarandon"]
+      },
+      "timeline": { "event": "Callie Khouri has the idea for Thelma & Louise", "year": 1988 },
+      "connection": { "group": "Behind the camera", "item": "Callie Khouri" }
+    },
+    {
+      "id": "films-01-f3",
+      "claimIds": ["films-01-c2"],
+      "recall": {
+        "question": "Who plays Thelma, alongside Susan Sarandon as Louise?",
+        "answer": "Geena Davis",
+        "options": ["Geena Davis", "Callie Khouri", "Ingrid Bergman", "Bette Davis"]
+      },
+      "connection": { "group": "Starring", "item": "Geena Davis" }
+    },
+    {
+      "id": "films-01-f4",
+      "claimIds": ["films-01-c2", "films-01-c7"],
+      "recall": {
+        "question": "Who plays Louise, and earned a Best Actress nomination alongside Geena Davis?",
+        "answer": "Susan Sarandon",
+        "options": ["Susan Sarandon", "Geena Davis", "Callie Khouri", "Ingrid Bergman"]
+      },
+      "connection": { "group": "Starring", "item": "Susan Sarandon" }
+    },
+    {
+      "id": "films-01-f5",
+      "claimIds": ["films-01-c8"],
+      "recall": {
+        "question": "In 2016, which institution chose Thelma & Louise for preservation in the National Film Registry?",
+        "answer": "The Library of Congress",
+        "options": ["The Library of Congress", "The British Library", "The Smithsonian Institution", "The National Archives"]
+      },
+      "timeline": { "event": "Thelma & Louise is chosen for the National Film Registry", "year": 2016 }
+    }
+  ],
+  "claims": [
+    {
+      "id": "films-01-c1",
+      "text": "Thelma & Louise is a 1991 American film directed by Ridley Scott and written by Callie Khouri.",
+      "citation": {
+        "article": "Thelma & Louise",
+        "oldid": 1381750454,
+        "url": "https://en.wikipedia.org/w/index.php?title=Thelma_%26_Louise&oldid=1381750454",
+        "quote": "Thelma & Louise is a 1991 American buddy comedy-drama film directed by Ridley Scott and written by Callie Khouri."
+      }
+    },
+    {
+      "id": "films-01-c2",
+      "text": "The film stars Geena Davis as Thelma and Susan Sarandon as Louise.",
+      "citation": {
+        "article": "Thelma & Louise",
+        "oldid": 1381750454,
+        "url": "https://en.wikipedia.org/w/index.php?title=Thelma_%26_Louise&oldid=1381750454",
+        "quote": "The film stars Geena Davis and Susan Sarandon as Thelma and Louise"
+      }
+    },
+    {
+      "id": "films-01-c3",
+      "text": "The film received six Academy Award nominations, and Khouri won Best Original Screenplay.",
+      "citation": {
+        "article": "Thelma & Louise",
+        "oldid": 1381750454,
+        "url": "https://en.wikipedia.org/w/index.php?title=Thelma_%26_Louise&oldid=1381750454",
+        "quote": "It became a critical and commercial success, receiving six nominations at the 64th Academy Awards, with Khouri winning Best Original Screenplay."
+      }
+    },
+    {
+      "id": "films-01-c4",
+      "text": "Thelma Dickinson and Louise Sawyer set out for a weekend at a fishing cabin.",
+      "citation": {
+        "article": "Thelma & Louise",
+        "oldid": 1381750454,
+        "url": "https://en.wikipedia.org/w/index.php?title=Thelma_%26_Louise&oldid=1381750454",
+        "quote": "Thelma Dickinson and Louise Sawyer set out for a weekend vacation at a fishing cabin."
+      }
+    },
+    {
+      "id": "films-01-c5",
+      "text": "The film was shot almost entirely in California and Utah.",
+      "citation": {
+        "article": "Thelma & Louise",
+        "oldid": 1381750454,
+        "url": "https://en.wikipedia.org/w/index.php?title=Thelma_%26_Louise&oldid=1381750454",
+        "quote": "it was filmed almost entirely in California and Utah."
+      }
+    },
+    {
+      "id": "films-01-c6",
+      "text": "The idea came to Callie Khouri in early 1988, when she was a music video producer.",
+      "citation": {
+        "article": "Thelma & Louise",
+        "oldid": 1381750454,
+        "url": "https://en.wikipedia.org/w/index.php?title=Thelma_%26_Louise&oldid=1381750454",
+        "quote": "The idea for Thelma & Louise originated in early 1988 when Callie Khouri, then a music video producer, was driving home from work"
+      }
+    },
+    {
+      "id": "films-01-c7",
+      "text": "Susan Sarandon and Geena Davis were both nominated for the Academy Award for Best Actress.",
+      "citation": {
+        "article": "Thelma & Louise",
+        "oldid": 1381750454,
+        "url": "https://en.wikipedia.org/w/index.php?title=Thelma_%26_Louise&oldid=1381750454",
+        "quote": "The performances of Susan Sarandon and Geena Davis earned them both nominations for the Academy Award for Best Actress."
+      }
+    },
+    {
+      "id": "films-01-c8",
+      "text": "In 2016 the Library of Congress selected the film for the National Film Registry.",
+      "citation": {
+        "article": "Thelma & Louise",
+        "oldid": 1381750454,
+        "url": "https://en.wikipedia.org/w/index.php?title=Thelma_%26_Louise&oldid=1381750454",
+        "quote": "In 2016, the Library of Congress selected the film for preservation in the National Film Registry, finding it \"culturally, historically, or aesthetically significant\"."
+      }
+    }
+  ]
+}

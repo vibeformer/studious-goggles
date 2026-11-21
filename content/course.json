@@ -96,7 +96,7 @@
           "order": 3,
           "title": "Directors and their films",
           "gameType": "connections",
-          "suggestedArticles": ["Alfred Hitchcock", "Akira Kurosawa", "Satyajit Ray", "Stanley Kubrick"]
+          "suggestedArticles": ["Alfred Hitchcock", "Akira Kurosawa", "Satyajit Ray"]
         },
         {
           "id": "films-04",
