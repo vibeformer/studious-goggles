@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "id": "writers-04",
+  "chapterId": "writers",
+  "order": 4,
+  "title": "Where the writers lived",
+  "reviewed": false,
+  "interests": ["culture", "geography"],
+  "host": {
+    "intro": "Today we visit the writers at home. Don't worry, I always knock first. Usually twice. Sometimes for several years.",
+    "outro": "Four writers, four homes, and not one door slammed in my face. A personal record!"
+  },
+  "teaser": { "question": "Which Russian novelist founded 13 schools for the children of peasants on his family estate?", "claimId": "writers-04-c6" },
+  "learn": [
+    {
+      "text": "Gabriel García Márquez was a Colombian writer and journalist, known affectionately as Gabo. He won the Nobel Prize in Literature in 1982. Some of his works are set in the fictional village of Macondo, mainly inspired by his birthplace, Aracataca.",
+      "claimIds": ["writers-04-c1", "writers-04-c2", "writers-04-c3"]
+    },
+    {
+      "text": "Murasaki Shikibu was a Japanese novelist, poet, and lady-in-waiting at the Imperial court in the Heian period. She is best known as the author of The Tale of Genji, written between about 1000 and 1012.",
+      "claimIds": ["writers-04-c4", "writers-04-c5"]
+    },
+    {
+      "text": "Leo Tolstoy was a Russian writer, born at Yasnaya Polyana, a family estate. He later returned there and founded 13 schools for the children of Russia's peasants.",
+      "claimIds": ["writers-04-c6", "writers-04-c7", "writers-04-c8"]
+    },
+    {
+      "text": "Chinua Achebe was born in Ogidi, in what was then colonial Nigeria. His writing drew on the traditions of the Igbo people.",
+      "claimIds": ["writers-04-c9", "writers-04-c10"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "Writers often draw on the places they come from. García Márquez based his fictional Macondo mainly on his own birthplace, and Achebe drew on the traditions of the Igbo people.",
+    "claimIds": ["writers-04-c3", "writers-04-c10"]
+  },
+  "useIt": {
+    "text": "The fictional village of Macondo in García Márquez's books was mainly inspired by his birthplace, Aracataca.",
+    "claimIds": ["writers-04-c1", "writers-04-c3"]
+  },
+  "recommend": {
+    "kind": "book",
+    "title": "The Tale of Genji",
+    "prompt": "The Tale of Genji was written about a thousand years ago by a lady-in-waiting. As you read, ask yourself: which worries of its courtiers still feel familiar?",
+    "claimIds": ["writers-04-c5"]
+  },
+  "play": {
+    "type": "map",
+    "prompt": "Find the country each writer came from.",
+    "factIds": ["writers-04-f1", "writers-04-f2", "writers-04-f3", "writers-04-f4"]
+  },
+  "facts": [
+    {
+      "id": "writers-04-f1",
+      "claimIds": ["writers-04-c1", "writers-04-c2"],
+      "recall": {
+        "question": "Which Colombian writer, known as Gabo, won the Nobel Prize in Literature in 1982?",
+        "answer": "Gabriel García Márquez",
+        "options": ["Gabriel García Márquez", "Miguel de Cervantes", "Chinua Achebe", "Leo Tolstoy"]
+      },
+      "map": {
+        "prompt": "Find the home country of Gabriel García Márquez.",
+        "featureId": "170",
+        "candidates": ["170", "218", "604", "076"]
+      }
+    },
+    {
+      "id": "writers-04-f2",
+      "claimIds": ["writers-04-c4"],
+      "recall": {
+        "question": "In which period was Murasaki Shikibu a lady-in-waiting at the Imperial court?",
+        "answer": "The Heian period",
+        "options": ["The Heian period", "The Edo period", "The Meiji era", "The Tang dynasty"]
+      },
+      "map": {
+        "prompt": "Find the home country of Murasaki Shikibu.",
+        "featureId": "392",
+        "candidates": ["392", "410", "156", "704"]
+      }
+    },
+    {
+      "id": "writers-04-f3",
+      "claimIds": ["writers-04-c6", "writers-04-c7", "writers-04-c8"],
+      "recall": {
+        "question": "On which family estate was Tolstoy born, and where did he later found schools for peasants' children?",
+        "answer": "Yasnaya Polyana",
+        "options": ["Yasnaya Polyana", "Stratford-upon-Avon", "Aracataca", "Ogidi"]
+      },
+      "map": {
+        "prompt": "Find the home country of Leo Tolstoy.",
+        "featureId": "643",
+        "candidates": ["643", "804", "398", "616"]
+      }
+    },
+    {
+      "id": "writers-04-f4",
+      "claimIds": ["writers-04-c9", "writers-04-c10"],
+      "recall": {
+        "question": "Chinua Achebe's writing drew on the traditions of which people?",
+        "answer": "The Igbo people",
+        "options": ["The Igbo people", "The Maasai people", "The Zulu people", "The Quechua people"]
+      },
+      "map": {
+        "prompt": "Find the home country of Chinua Achebe.",
+        "featureId": "566",
+        "candidates": ["566", "288", "562", "686"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "writers-04-c1",
+      "text": "Gabriel García Márquez was a Colombian writer and journalist, known affectionately as Gabo.",
+      "citation": {
+        "article": "Gabriel García Márquez",
+        "oldid": 1386349192,
+        "url": "https://en.wikipedia.org/w/index.php?title=Gabriel_Garc%C3%ADa_M%C3%A1rquez&oldid=1386349192",
+        "quote": "was a Colombian writer and journalist, known affectionately as Gabo"
+      }
+    },
+    {
+      "id": "writers-04-c2",
+      "text": "In 1982 García Márquez was awarded the Nobel Prize in Literature.",
+      "citation": {
+        "article": "Gabriel García Márquez",
+        "oldid": 1386349192,
+        "url": "https://en.wikipedia.org/w/index.php?title=Gabriel_Garc%C3%ADa_M%C3%A1rquez&oldid=1386349192",
+        "quote": "In 1982, he was awarded the Nobel Prize in Literature, \"for his novels and short stories, in which the fantastic and the realistic are combined"
+      }
+    },
+    {
+      "id": "writers-04-c3",
+      "text": "Some of his works are set in the fictional village of Macondo, mainly inspired by his birthplace, Aracataca.",
+      "citation": {
+        "article": "Gabriel García Márquez",
+        "oldid": 1386349192,
+        "url": "https://en.wikipedia.org/w/index.php?title=Gabriel_Garc%C3%ADa_M%C3%A1rquez&oldid=1386349192",
+        "quote": "Some of his works are set in the fictional village of Macondo (mainly inspired by his birthplace, Aracataca), and most of them explore the theme of solitude."
+      }
+    },
+    {
+      "id": "writers-04-c4",
+      "text": "Murasaki Shikibu was a Japanese novelist, poet, and lady-in-waiting at the Imperial court in the Heian period.",
+      "citation": {
+        "article": "Murasaki Shikibu",
+        "oldid": 1382608098,
+        "url": "https://en.wikipedia.org/w/index.php?title=Murasaki_Shikibu&oldid=1382608098",
+        "quote": "was a Japanese novelist, poet and lady-in-waiting at the Imperial court in the Heian period."
+      }
+    },
+    {
+      "id": "writers-04-c5",
+      "text": "She is best known as the author of The Tale of Genji, written in Japanese between about 1000 and 1012.",
+      "citation": {
+        "article": "Murasaki Shikibu",
+        "oldid": 1382608098,
+        "url": "https://en.wikipedia.org/w/index.php?title=Murasaki_Shikibu&oldid=1382608098",
+        "quote": "She was best known as the author of The Tale of Genji, widely considered to be one of the world's first novels, written in Japanese between about 1000 and 1012."
+      }
+    },
+    {
+      "id": "writers-04-c6",
+      "text": "Tolstoy returned to Yasnaya Polyana and founded 13 schools for the children of Russia's peasants.",
+      "citation": {
+        "article": "Leo Tolstoy",
+        "oldid": 1384373421,
+        "url": "https://en.wikipedia.org/w/index.php?title=Leo_Tolstoy&oldid=1384373421",
+        "quote": "Tolstoy returned to Yasnaya Polyana and founded 13 schools for the children of Russia's peasants"
+      }
+    },
+    {
+      "id": "writers-04-c7",
+      "text": "Tolstoy was born at Yasnaya Polyana, a family estate.",
+      "citation": {
+        "article": "Leo Tolstoy",
+        "oldid": 1384373421,
+        "url": "https://en.wikipedia.org/w/index.php?title=Leo_Tolstoy&oldid=1384373421",
+        "quote": "Tolstoy was born at Yasnaya Polyana, a family estate"
+      }
+    },
+    {
+      "id": "writers-04-c8",
+      "text": "Leo Tolstoy was a Russian writer.",
+      "citation": {
+        "article": "Leo Tolstoy",
+        "oldid": 1384373421,
+        "url": "https://en.wikipedia.org/w/index.php?title=Leo_Tolstoy&oldid=1384373421",
+        "quote": "was a Russian writer. He is regarded as one of the greatest and most influential authors of all time."
+      }
+    },
+    {
+      "id": "writers-04-c9",
+      "text": "Achebe was born in Ogidi, Colonial Nigeria.",
+      "citation": {
+        "article": "Chinua Achebe",
+        "oldid": 1381462048,
+        "url": "https://en.wikipedia.org/w/index.php?title=Chinua_Achebe&oldid=1381462048",
+        "quote": "Born in Ogidi, Colonial Nigeria, Achebe was influenced in his childhood by both Igbo traditional culture and colonial Christianity."
+      }
+    },
+    {
+      "id": "writers-04-c10",
+      "text": "Achebe drew from the traditions of the Igbo people.",
+      "citation": {
+        "article": "Chinua Achebe",
+        "oldid": 1381462048,
+        "url": "https://en.wikipedia.org/w/index.php?title=Chinua_Achebe&oldid=1381462048",
+        "quote": "drew from the traditions of the Igbo people, Christian influences, and the clash of Western and African values to create a uniquely African voice."
+      }
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": "writers-05",
+  "chapterId": "writers",
+  "order": 5,
+  "title": "Two plays on every stage",
+  "reviewed": false,
+  "interests": ["culture"],
+  "host": {
+    "intro": "Two plays, one playwright, and one ghost who is very much hoping for a part. I'm told I have real stage presence. Mostly fog.",
+    "outro": "That's volume four, curtain down! I'd take a bow, but I always overdo it and end up in the cellar."
+  },
+  "teaser": { "question": "In which Italian city is Shakespeare's Romeo and Juliet set?", "claimId": "writers-05-c5" },
+  "learn": [
+    {
+      "text": "Hamlet is a tragedy by William Shakespeare, written sometime between 1599 and 1601. It is by far the longest play he wrote. Set in Denmark, it follows Prince Hamlet as he tries to take revenge on his uncle, Claudius.",
+      "claimIds": ["writers-05-c1", "writers-05-c2", "writers-05-c3"]
+    },
+    {
+      "text": "Romeo and Juliet is a tragedy by Shakespeare about the romance between two young Italians from feuding families. It is set in Verona and opens with a street brawl between the servants of the Montagues and the Capulets.",
+      "claimIds": ["writers-05-c4", "writers-05-c5"]
+    },
+    {
+      "text": "In what is now known as the balcony scene, Romeo slips into the Capulet orchard and overhears Juliet at her window. Along with Hamlet, Romeo and Juliet is one of Shakespeare's most frequently performed plays.",
+      "claimIds": ["writers-05-c6", "writers-05-c7"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "These two plays are among the most performed Shakespeare wrote, so their names, settings, and scenes turn up again and again on stage and in everyday talk.",
+    "claimIds": ["writers-05-c7"]
+  },
+  "useIt": {
+    "text": "Hamlet is by far Shakespeare's longest play, and one of the longest plays in the Western canon.",
+    "claimIds": ["writers-05-c2"]
+  },
+  "recommend": {
+    "kind": "play",
+    "title": "Hamlet",
+    "prompt": "Hamlet is Shakespeare's longest play. As you watch or read, keep asking yourself: what makes the prince wait, and would you wait too?",
+    "claimIds": ["writers-05-c2"]
+  },
+  "play": {
+    "type": "recall",
+    "prompt": "Five questions about two famous plays.",
+    "factIds": ["writers-05-f1", "writers-05-f2", "writers-05-f3", "writers-05-f4", "writers-05-f5"]
+  },
+  "facts": [
+    {
+      "id": "writers-05-f1",
+      "claimIds": ["writers-05-c2"],
+      "recall": {
+        "question": "Which is by far the longest play Shakespeare wrote?",
+        "answer": "Hamlet",
+        "options": ["Hamlet", "Romeo and Juliet", "Macbeth", "The Tempest"]
+      },
+      "connection": { "group": "Hamlet", "item": "Shakespeare's longest play" }
+    },
+    {
+      "id": "writers-05-f2",
+      "claimIds": ["writers-05-c3"],
+      "recall": {
+        "question": "In which country is Hamlet set?",
+        "answer": "Denmark",
+        "options": ["Denmark", "Italy", "Scotland", "Norway"]
+      },
+      "connection": { "group": "Hamlet", "item": "Denmark" }
+    },
+    {
+      "id": "writers-05-f3",
+      "claimIds": ["writers-05-c3"],
+      "recall": {
+        "question": "In Hamlet, the prince tries to take revenge on which relative?",
+        "answer": "His uncle, Claudius",
+        "options": ["His uncle, Claudius", "His cousin, Tybalt", "His brother, Laertes", "His father, King Hamlet"]
+      },
+      "connection": { "group": "Hamlet", "item": "Claudius" }
+    },
+    {
+      "id": "writers-05-f4",
+      "claimIds": ["writers-05-c5"],
+      "recall": {
+        "question": "In which Italian city is Romeo and Juliet set?",
+        "answer": "Verona",
+        "options": ["Verona", "Venice", "Florence", "Rome"]
+      },
+      "connection": { "group": "Romeo and Juliet", "item": "Verona" }
+    },
+    {
+      "id": "writers-05-f5",
+      "claimIds": ["writers-05-c6"],
+      "recall": {
+        "question": "What is the famous scene in which Romeo overhears Juliet at her window called?",
+        "answer": "The balcony scene",
+        "options": ["The balcony scene", "The garden party", "The window duet", "The masked ball"]
+      },
+      "connection": { "group": "Romeo and Juliet", "item": "The balcony scene" }
+    }
+  ],
+  "claims": [
+    {
+      "id": "writers-05-c1",
+      "text": "Hamlet is a tragedy written by William Shakespeare sometime between 1599 and 1601.",
+      "citation": {
+        "article": "Hamlet",
+        "oldid": 1386921103,
+        "url": "https://en.wikipedia.org/w/index.php?title=Hamlet&oldid=1386921103",
+        "quote": "is a tragedy written by William Shakespeare sometime between 1599 and 1601. It is Shakespeare's longest play."
+      }
+    },
+    {
+      "id": "writers-05-c2",
+      "text": "Hamlet is by far the longest play Shakespeare wrote, and one of the longest in the Western canon.",
+      "citation": {
+        "article": "Hamlet",
+        "oldid": 1386921103,
+        "url": "https://en.wikipedia.org/w/index.php?title=Hamlet&oldid=1386921103",
+        "quote": "Hamlet is by far the longest play that Shakespeare wrote, and one of the longest plays in the Western canon."
+      }
+    },
+    {
+      "id": "writers-05-c3",
+      "text": "Set in Denmark, the play depicts Prince Hamlet's attempts to take revenge on his uncle, Claudius.",
+      "citation": {
+        "article": "Hamlet",
+        "oldid": 1386921103,
+        "url": "https://en.wikipedia.org/w/index.php?title=Hamlet&oldid=1386921103",
+        "quote": "Set in Denmark, the play depicts Prince Hamlet and his attempts to exact revenge against his uncle, Claudius"
+      }
+    },
+    {
+      "id": "writers-05-c4",
+      "text": "Romeo and Juliet is a tragedy by Shakespeare about the romance between two young Italians from feuding families.",
+      "citation": {
+        "article": "Romeo and Juliet",
+        "oldid": 1383366614,
+        "url": "https://en.wikipedia.org/w/index.php?title=Romeo_and_Juliet&oldid=1383366614",
+        "quote": "is a tragedy written by William Shakespeare about the romance between two young Italians from feuding families."
+      }
+    },
+    {
+      "id": "writers-05-c5",
+      "text": "The play is set in Verona and begins with a street brawl between Montague and Capulet servants.",
+      "citation": {
+        "article": "Romeo and Juliet",
+        "oldid": 1383366614,
+        "url": "https://en.wikipedia.org/w/index.php?title=Romeo_and_Juliet&oldid=1383366614",
+        "quote": "The play, set in Verona, Italy, begins with a street brawl between Montague and Capulet servants"
+      }
+    },
+    {
+      "id": "writers-05-c6",
+      "text": "In the balcony scene, Romeo sneaks into the Capulet orchard and overhears Juliet at her window.",
+      "citation": {
+        "article": "Romeo and Juliet",
+        "oldid": 1383366614,
+        "url": "https://en.wikipedia.org/w/index.php?title=Romeo_and_Juliet&oldid=1383366614",
+        "quote": "in what is now famously known as the \"balcony scene\", Romeo sneaks into the Capulet orchard and overhears Juliet at her window"
+      }
+    },
+    {
+      "id": "writers-05-c7",
+      "text": "Romeo and Juliet was among Shakespeare's most popular plays in his lifetime and, with Hamlet, is one of his most frequently performed.",
+      "citation": {
+        "article": "Romeo and Juliet",
+        "oldid": 1383366614,
+        "url": "https://en.wikipedia.org/w/index.php?title=Romeo_and_Juliet&oldid=1383366614",
+        "quote": "It was among Shakespeare's most popular plays during his lifetime and, along with Hamlet, is one of his most frequently performed."
+      }
+    }
+  ]
+}

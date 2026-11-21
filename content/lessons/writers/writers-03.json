@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "id": "writers-03",
+  "chapterId": "writers",
+  "order": 3,
+  "title": "Writers and their worlds",
+  "reviewed": false,
+  "interests": ["culture"],
+  "host": {
+    "intro": "Three writers, three centuries, and one very tall stack of books. Mind the stack. It's been leaning since I died.",
+    "outro": "Each book back with its author. I'd sign the guestbook, but the pen keeps falling through my fingers."
+  },
+  "teaser": { "question": "Which 1958 novel is the most widely studied, translated, and read African novel?", "claimId": "writers-03-c6" },
+  "learn": [
+    {
+      "text": "William Shakespeare was an English playwright, poet, and actor, born in Stratford-upon-Avon. His surviving works include some 39 plays and 154 sonnets. In 1599 his company built its own theatre on the south bank of the River Thames, the Globe.",
+      "claimIds": ["writers-03-c8", "writers-03-c1", "writers-03-c2", "writers-03-c3"]
+    },
+    {
+      "text": "Jane Austen was an English writer known mainly for her six novels about the English landed gentry. Like many women authors of her time, she published anonymously. Sense and Sensibility, Pride and Prejudice, Mansfield Park, and Emma did not bring her public fame in her lifetime.",
+      "claimIds": ["writers-03-c9", "writers-03-c4", "writers-03-c5"]
+    },
+    {
+      "text": "Chinua Achebe was a Nigerian novelist, poet, and critic, a central figure of modern African literature. His first novel, Things Fall Apart, from 1958, is the most widely studied, translated, and read African novel. With No Longer at Ease and Arrow of God it makes up his African Trilogy.",
+      "claimIds": ["writers-03-c10", "writers-03-c6", "writers-03-c7"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "Many women authors of Austen's time published anonymously, so readers often did not know who had written the novels. Austen's own books were moderate successes but did not bring her public fame in her lifetime.",
+    "claimIds": ["writers-03-c4", "writers-03-c5"]
+  },
+  "useIt": {
+    "text": "Jane Austen published her novels anonymously, as many women authors did at the time.",
+    "claimIds": ["writers-03-c4"]
+  },
+  "recommend": {
+    "kind": "book",
+    "title": "Things Fall Apart",
+    "prompt": "As you read Things Fall Apart, keep asking yourself: what holds this community together, and what does each character value most?",
+    "claimIds": ["writers-03-c6"]
+  },
+  "play": {
+    "type": "connections",
+    "prompt": "Match each work or place to its writer.",
+    "factIds": ["writers-03-f1", "writers-03-f2", "writers-03-f3", "writers-03-f4", "writers-03-f5", "writers-03-f6"]
+  },
+  "facts": [
+    {
+      "id": "writers-03-f1",
+      "claimIds": ["writers-03-c3"],
+      "recall": {
+        "question": "Which theatre did Shakespeare's company build on the south bank of the River Thames in 1599?",
+        "answer": "The Globe",
+        "options": ["The Globe", "The Old Vic", "The Rose", "The Swan"]
+      },
+      "connection": { "group": "William Shakespeare", "item": "The Globe" }
+    },
+    {
+      "id": "writers-03-f2",
+      "claimIds": ["writers-03-c2"],
+      "recall": {
+        "question": "Shakespeare's surviving works include some 39 plays and how many sonnets?",
+        "answer": "154",
+        "options": ["154", "39", "100", "212"]
+      },
+      "connection": { "group": "William Shakespeare", "item": "154 sonnets" }
+    },
+    {
+      "id": "writers-03-f3",
+      "claimIds": ["writers-03-c5"],
+      "recall": {
+        "question": "Which 1815 novel by Jane Austen was published anonymously?",
+        "answer": "Emma",
+        "options": ["Emma", "Arrow of God", "Jane Eyre", "Middlemarch"]
+      },
+      "connection": { "group": "Jane Austen", "item": "Emma" }
+    },
+    {
+      "id": "writers-03-f4",
+      "claimIds": ["writers-03-c5"],
+      "recall": {
+        "question": "Which Jane Austen novel was published anonymously in 1811?",
+        "answer": "Sense and Sensibility",
+        "options": ["Sense and Sensibility", "Emma", "Mansfield Park", "Things Fall Apart"]
+      },
+      "connection": { "group": "Jane Austen", "item": "Sense and Sensibility" }
+    },
+    {
+      "id": "writers-03-f5",
+      "claimIds": ["writers-03-c6"],
+      "recall": {
+        "question": "What was Chinua Achebe's first novel, published in 1958?",
+        "answer": "Things Fall Apart",
+        "options": ["Things Fall Apart", "Arrow of God", "No Longer at Ease", "Emma"]
+      },
+      "connection": { "group": "Chinua Achebe", "item": "Things Fall Apart" }
+    },
+    {
+      "id": "writers-03-f6",
+      "claimIds": ["writers-03-c7"],
+      "recall": {
+        "question": "With Things Fall Apart and No Longer at Ease, which novel completes Achebe's African Trilogy?",
+        "answer": "Arrow of God",
+        "options": ["Arrow of God", "Mansfield Park", "Sense and Sensibility", "War and Peace"]
+      },
+      "connection": { "group": "Chinua Achebe", "item": "Arrow of God" }
+    }
+  ],
+  "claims": [
+    {
+      "id": "writers-03-c1",
+      "text": "Shakespeare was born and raised in Stratford-upon-Avon.",
+      "citation": {
+        "article": "William Shakespeare",
+        "oldid": 1386718645,
+        "url": "https://en.wikipedia.org/w/index.php?title=William_Shakespeare&oldid=1386718645",
+        "quote": "Shakespeare was born and raised in Stratford-upon-Avon, Warwickshire."
+      }
+    },
+    {
+      "id": "writers-03-c8",
+      "text": "Shakespeare was an English playwright, poet, and actor.",
+      "citation": {
+        "article": "William Shakespeare",
+        "oldid": 1386718645,
+        "url": "https://en.wikipedia.org/w/index.php?title=William_Shakespeare&oldid=1386718645",
+        "quote": "was an English playwright, poet and actor."
+      }
+    },
+    {
+      "id": "writers-03-c2",
+      "text": "Shakespeare's extant works consist of some 39 plays, 154 sonnets, and 3 long narrative poems.",
+      "citation": {
+        "article": "William Shakespeare",
+        "oldid": 1386718645,
+        "url": "https://en.wikipedia.org/w/index.php?title=William_Shakespeare&oldid=1386718645",
+        "quote": "His extant works, including collaborations, consist of some 39 plays, 154 sonnets, 3 long narrative poems and a few other verses"
+      }
+    },
+    {
+      "id": "writers-03-c3",
+      "text": "In 1599 members of Shakespeare's company built their own theatre on the south bank of the Thames, the Globe.",
+      "citation": {
+        "article": "William Shakespeare",
+        "oldid": 1386718645,
+        "url": "https://en.wikipedia.org/w/index.php?title=William_Shakespeare&oldid=1386718645",
+        "quote": "In 1599 a partnership of members of the company built their own theatre on the south bank of the River Thames, which they named the Globe."
+      }
+    },
+    {
+      "id": "writers-03-c4",
+      "text": "Like many women authors at the time, Austen published her books anonymously.",
+      "citation": {
+        "article": "Jane Austen",
+        "oldid": 1385891644,
+        "url": "https://en.wikipedia.org/w/index.php?title=Jane_Austen&oldid=1385891644",
+        "quote": "Like many women authors at the time, Austen published her books anonymously."
+      }
+    },
+    {
+      "id": "writers-03-c9",
+      "text": "Jane Austen was an English writer known primarily for her six novels about the English landed gentry.",
+      "citation": {
+        "article": "Jane Austen",
+        "oldid": 1385891644,
+        "url": "https://en.wikipedia.org/w/index.php?title=Jane_Austen&oldid=1385891644",
+        "quote": "was an English writer known primarily for her six novels, which implicitly interpret, critique, and comment on the English landed gentry"
+      }
+    },
+    {
+      "id": "writers-03-c5",
+      "text": "The anonymously published Sense and Sensibility (1811), Pride and Prejudice (1813), Mansfield Park (1814), and Emma (1815) did not bring Austen public fame in her lifetime.",
+      "citation": {
+        "article": "Jane Austen",
+        "oldid": 1385891644,
+        "url": "https://en.wikipedia.org/w/index.php?title=Jane_Austen&oldid=1385891644",
+        "quote": "The anonymously published Sense and Sensibility (1811), Pride and Prejudice (1813), Mansfield Park (1814), and Emma (1815) were moderate successes, but they did not bring her public fame in her lifetime."
+      }
+    },
+    {
+      "id": "writers-03-c6",
+      "text": "Achebe's first novel, Things Fall Apart (1958), is the most widely studied, translated, and read African novel.",
+      "citation": {
+        "article": "Chinua Achebe",
+        "oldid": 1381462048,
+        "url": "https://en.wikipedia.org/w/index.php?title=Chinua_Achebe&oldid=1381462048",
+        "quote": "His first novel and magnum opus, Things Fall Apart (1958), occupies a pivotal place in African literature and remains the most widely studied, translated, and read African novel."
+      }
+    },
+    {
+      "id": "writers-03-c10",
+      "text": "Chinua Achebe was a Nigerian novelist, poet, and critic, a central figure of modern African literature.",
+      "citation": {
+        "article": "Chinua Achebe",
+        "oldid": 1381462048,
+        "url": "https://en.wikipedia.org/w/index.php?title=Chinua_Achebe&oldid=1381462048",
+        "quote": "was a Nigerian novelist, poet, and critic who is regarded as a central figure of modern African literature."
+      }
+    },
+    {
+      "id": "writers-03-c7",
+      "text": "Things Fall Apart, No Longer at Ease (1960), and Arrow of God (1964) make up the African Trilogy.",
+      "citation": {
+        "article": "Chinua Achebe",
+        "oldid": 1381462048,
+        "url": "https://en.wikipedia.org/w/index.php?title=Chinua_Achebe&oldid=1381462048",
+        "quote": "Along with Things Fall Apart, his No Longer at Ease (1960) and Arrow of God (1964) complete the \"African Trilogy\"."
+      }
+    }
+  ]
+}

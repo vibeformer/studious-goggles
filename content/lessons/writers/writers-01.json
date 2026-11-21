@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "id": "writers-01",
+  "chapterId": "writers",
+  "order": 1,
+  "title": "Poets across the centuries",
+  "reviewed": false,
+  "interests": ["culture"],
+  "host": {
+    "intro": "Volume four: the poets. I wrote a poem once. It was about doorbells. The doorbell did not write back.",
+    "outro": "Three poets, seven centuries, one sitting. I'd recite something, but my voice echoes in empty hallways."
+  },
+  "teaser": { "question": "Emily Dickinson wrote nearly 1,800 poems. How many were published during her lifetime?", "claimId": "writers-01-c3" },
+  "learn": [
+    {
+      "text": "Rumi, born in 1207, was a Sufi mystic, a poet, and the founder of the Mevlevi Order. His Masnavi, in six volumes, is considered one of the greatest poems of the Persian language, and his poems have been translated into many of the world's languages.",
+      "claimIds": ["writers-01-c1", "writers-01-c2", "writers-01-c7", "writers-01-c9"]
+    },
+    {
+      "text": "Emily Dickinson, born in 1830, was an American poet. She was largely unknown during her lifetime: only 10 of her nearly 1,800 poems were published while she was alive. Her work is now widely regarded as canonical.",
+      "claimIds": ["writers-01-c3", "writers-01-c4"]
+    },
+    {
+      "text": "Rabindranath Tagore was a Bengali poet, author, playwright, composer, and painter. In 1913 he became the first Indian and the first non-European to win a Nobel Prize. He wrote and composed the national anthems of India and Bangladesh.",
+      "claimIds": ["writers-01-c10", "writers-01-c5", "writers-01-c6"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "Fame during a poet's lifetime is no guide to how long the work lasts. Dickinson saw only a handful of her poems in print, yet her work is now considered canonical.",
+    "claimIds": ["writers-01-c3", "writers-01-c4"]
+  },
+  "useIt": {
+    "text": "Tagore wrote and composed the national anthems of two countries, India and Bangladesh.",
+    "claimIds": ["writers-01-c6"]
+  },
+  "recommend": {
+    "kind": "poem",
+    "title": "Gitanjali",
+    "prompt": "Tagore's Gitanjali: Song Offerings reached readers far beyond Bengal in translation. Read a few poems aloud: which image stays with you afterwards?",
+    "claimIds": ["writers-01-c8"]
+  },
+  "play": {
+    "type": "recall",
+    "prompt": "Five questions about three poets.",
+    "factIds": ["writers-01-f1", "writers-01-f2", "writers-01-f3", "writers-01-f4", "writers-01-f5"]
+  },
+  "facts": [
+    {
+      "id": "writers-01-f1",
+      "claimIds": ["writers-01-c1"],
+      "recall": {
+        "question": "Which Sufi mystic and poet founded the Mevlevi Order?",
+        "answer": "Rumi",
+        "options": ["Rumi", "Rabindranath Tagore", "Emily Dickinson", "Murasaki Shikibu"]
+      },
+      "timeline": { "event": "Rumi is born", "year": 1207 },
+      "connection": { "group": "Rumi", "item": "The Mevlevi Order" }
+    },
+    {
+      "id": "writers-01-f2",
+      "claimIds": ["writers-01-c2"],
+      "recall": {
+        "question": "Which of Rumi's works is considered one of the greatest poems of the Persian language?",
+        "answer": "The Masnavi",
+        "options": ["The Masnavi", "Gitanjali", "The Tale of Genji", "Don Quixote"]
+      },
+      "connection": { "group": "Rumi", "item": "The Masnavi" }
+    },
+    {
+      "id": "writers-01-f3",
+      "claimIds": ["writers-01-c3", "writers-01-c4"],
+      "recall": {
+        "question": "Emily Dickinson wrote nearly 1,800 poems. How many were published during her lifetime?",
+        "answer": "10",
+        "options": ["10", "100", "500", "1,000"]
+      },
+      "timeline": { "event": "Emily Dickinson is born", "year": 1830 },
+      "connection": { "group": "Emily Dickinson", "item": "Nearly 1,800 poems" }
+    },
+    {
+      "id": "writers-01-f4",
+      "claimIds": ["writers-01-c5"],
+      "recall": {
+        "question": "In 1913, who became the first Indian and first non-European to win a Nobel Prize?",
+        "answer": "Rabindranath Tagore",
+        "options": ["Rabindranath Tagore", "Satyajit Ray", "Rumi", "Chinua Achebe"]
+      },
+      "timeline": { "event": "Tagore wins the Nobel Prize in Literature", "year": 1913 },
+      "connection": { "group": "Rabindranath Tagore", "item": "Nobel Prize in Literature" }
+    },
+    {
+      "id": "writers-01-f5",
+      "claimIds": ["writers-01-c6"],
+      "recall": {
+        "question": "Tagore wrote and composed the national anthems of India and which other country?",
+        "answer": "Bangladesh",
+        "options": ["Bangladesh", "Pakistan", "Nepal", "Sri Lanka"]
+      },
+      "connection": { "group": "Rabindranath Tagore", "item": "Two national anthems" }
+    }
+  ],
+  "claims": [
+    {
+      "id": "writers-01-c1",
+      "text": "Rumi (1207–1273) was a Sufi mystic, poet, and founder of the Mevlevi Order.",
+      "citation": {
+        "article": "Rumi",
+        "oldid": 1382808974,
+        "url": "https://en.wikipedia.org/w/index.php?title=Rumi&oldid=1382808974",
+        "quote": "(30 September 1207 – 17 December 1273), commonly known as Rumi, was a Sufi mystic, poet, and founder of the Islamic brotherhood known as the Mevlevi Order."
+      }
+    },
+    {
+      "id": "writers-01-c2",
+      "text": "Rumi's Masnavi is considered one of the greatest poems of the Persian language.",
+      "citation": {
+        "article": "Rumi",
+        "oldid": 1382808974,
+        "url": "https://en.wikipedia.org/w/index.php?title=Rumi&oldid=1382808974",
+        "quote": "His Masnavi, often called a \"Qur'an in Persian\", is considered one of the greatest poems of the Persian language."
+      }
+    },
+    {
+      "id": "writers-01-c7",
+      "text": "Rumi's poems have been translated into many of the world's languages.",
+      "citation": {
+        "article": "Rumi",
+        "oldid": 1382808974,
+        "url": "https://en.wikipedia.org/w/index.php?title=Rumi&oldid=1382808974",
+        "quote": "His poems have been translated into many of the world's languages"
+      }
+    },
+    {
+      "id": "writers-01-c9",
+      "text": "Rumi dictated the six volumes of the Masnavi.",
+      "citation": {
+        "article": "Rumi",
+        "oldid": 1382808974,
+        "url": "https://en.wikipedia.org/w/index.php?title=Rumi&oldid=1382808974",
+        "quote": "Rumi spent the next twelve years of his life in Anatolia dictating the six volumes of this masterwork, the Masnavi, to Hussam."
+      }
+    },
+    {
+      "id": "writers-01-c3",
+      "text": "Only 10 of Dickinson's nearly 1,800 poems were published during her lifetime.",
+      "citation": {
+        "article": "Emily Dickinson",
+        "oldid": 1385494412,
+        "url": "https://en.wikipedia.org/w/index.php?title=Emily_Dickinson&oldid=1385494412",
+        "quote": "Although Dickinson was a prolific writer, only 10 of her nearly 1,800 poems were published during her lifetime."
+      }
+    },
+    {
+      "id": "writers-01-c4",
+      "text": "Emily Dickinson (born 1830) was an American poet, largely unpublished and unknown in her lifetime, whose work is now widely regarded as canonical.",
+      "citation": {
+        "article": "Emily Dickinson",
+        "oldid": 1385494412,
+        "url": "https://en.wikipedia.org/w/index.php?title=Emily_Dickinson&oldid=1385494412",
+        "quote": "Emily Elizabeth Dickinson (December 10, 1830 – May 15, 1886) was an American poet. Largely unpublished and unknown during her lifetime, her work is now widely regarded as canonical."
+      }
+    },
+    {
+      "id": "writers-01-c5",
+      "text": "In 1913 Tagore became the first Indian and non-European to win a Nobel Prize, and the first lyricist to win the Nobel Prize in Literature.",
+      "citation": {
+        "article": "Rabindranath Tagore",
+        "oldid": 1383900540,
+        "url": "https://en.wikipedia.org/w/index.php?title=Rabindranath_Tagore&oldid=1383900540",
+        "quote": "In 1913, Tagore became the first Indian and non-European to win a Nobel Prize in any category, and also the first lyricist to win the Nobel Prize in Literature."
+      }
+    },
+    {
+      "id": "writers-01-c10",
+      "text": "Tagore was a Bengali poet, author, playwright, musician, composer, philosopher, social reformer, and painter.",
+      "citation": {
+        "article": "Rabindranath Tagore",
+        "oldid": 1383900540,
+        "url": "https://en.wikipedia.org/w/index.php?title=Rabindranath_Tagore&oldid=1383900540",
+        "quote": "was a Bengali polymath - who worked as a poet, author, playwright, musician, composer, philosopher, social reformer, painter"
+      }
+    },
+    {
+      "id": "writers-01-c6",
+      "text": "Tagore wrote and composed the national anthems of India and Bangladesh.",
+      "citation": {
+        "article": "Rabindranath Tagore",
+        "oldid": 1383900540,
+        "url": "https://en.wikipedia.org/w/index.php?title=Rabindranath_Tagore&oldid=1383900540",
+        "quote": "he wrote and composed the national anthems of India and Bangladesh."
+      }
+    },
+    {
+      "id": "writers-01-c8",
+      "text": "The Nobel committee valued a small body of Tagore's translated work focused on the 1912 Gitanjali: Song Offerings.",
+      "citation": {
+        "article": "Rabindranath Tagore",
+        "oldid": 1383900540,
+        "url": "https://en.wikipedia.org/w/index.php?title=Rabindranath_Tagore&oldid=1383900540",
+        "quote": "a small body of his translated material focused on the 1912 Gitanjali: Song Offerings."
+      }
+    }
+  ]
+}

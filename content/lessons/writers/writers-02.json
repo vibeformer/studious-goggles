@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "id": "writers-02",
+  "chapterId": "writers",
+  "order": 2,
+  "title": "A thousand years of novels",
+  "reviewed": false,
+  "interests": ["culture", "history"],
+  "host": {
+    "intro": "A thousand years of novels! Heavy reading. Luckily I carry nothing heavier than a sigh these days.",
+    "outro": "Shelved in perfect order. A librarian would weep with joy. I know one. She haunts the reference desk."
+  },
+  "teaser": { "question": "Which classic of Japanese literature is the first novel by a woman to have won global recognition?", "claimId": "writers-02-c2" },
+  "learn": [
+    {
+      "text": "The Tale of Genji is a classic of Japanese literature said to have been written by Murasaki Shikibu, a noblewoman, poet, and lady-in-waiting, in the early 11th century. It is the first novel by a woman to have won global recognition.",
+      "claimIds": ["writers-02-c1", "writers-02-c2"]
+    },
+    {
+      "text": "Don Quixote, by Miguel de Cervantes, was published in two parts in 1605 and 1615. Its hero attacks windmills that he believes are giants, which gave English the phrase \"tilting at windmills\". It is considered the first modern novel.",
+      "claimIds": ["writers-02-c3", "writers-02-c4", "writers-02-c11", "writers-02-c5"]
+    },
+    {
+      "text": "Jane Austen's Pride and Prejudice was published in 1813 and follows Elizabeth Bennet. It has sold over 20 million copies. Leo Tolstoy's War and Peace, set during the Napoleonic Wars, was published in full in 1869.",
+      "claimIds": ["writers-02-c12", "writers-02-c6", "writers-02-c7", "writers-02-c8", "writers-02-c13", "writers-02-c14"]
+    },
+    {
+      "text": "One Hundred Years of Solitude is a 1967 novel by the Colombian author Gabriel García Márquez. It tells the story of several generations of the Buendía family in the fictitious town of Macondo, and has sold more than 50 million copies.",
+      "claimIds": ["writers-02-c9", "writers-02-c10"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "Novels can add words to everyday speech. People say someone is \"tilting at windmills\" when they attack imaginary enemies, a phrase that comes straight from Don Quixote.",
+    "claimIds": ["writers-02-c4"]
+  },
+  "useIt": {
+    "text": "\"Tilting at windmills\" comes from Don Quixote, whose hero attacks windmills he believes are giants.",
+    "claimIds": ["writers-02-c4"]
+  },
+  "recommend": {
+    "kind": "book",
+    "title": "Don Quixote",
+    "prompt": "Don Quixote sees giants where others see windmills. As you read, ask yourself: when does his imagination seem more appealing than the world around him?",
+    "claimIds": ["writers-02-c3", "writers-02-c11"]
+  },
+  "play": {
+    "type": "timeline",
+    "prompt": "Put these novels in order of publication, oldest first.",
+    "factIds": ["writers-02-f1", "writers-02-f2", "writers-02-f3", "writers-02-f4", "writers-02-f5"]
+  },
+  "facts": [
+    {
+      "id": "writers-02-f1",
+      "claimIds": ["writers-02-c1", "writers-02-c2"],
+      "recall": {
+        "question": "Who is said to have written The Tale of Genji?",
+        "answer": "Murasaki Shikibu",
+        "options": ["Murasaki Shikibu", "Jane Austen", "Emily Dickinson", "Rumi"]
+      },
+      "timeline": { "event": "The Tale of Genji, by Murasaki Shikibu", "year": 1001, "yearLabel": "Early 11th century" }
+    },
+    {
+      "id": "writers-02-f2",
+      "claimIds": ["writers-02-c3", "writers-02-c4"],
+      "recall": {
+        "question": "Which phrase for attacking imaginary enemies comes from a scene in Don Quixote?",
+        "answer": "Tilting at windmills",
+        "options": ["Tilting at windmills", "Chasing rainbows", "Fighting shadows", "Crossing swords"]
+      },
+      "timeline": { "event": "Don Quixote, first part, by Miguel de Cervantes", "year": 1605 }
+    },
+    {
+      "id": "writers-02-f3",
+      "claimIds": ["writers-02-c6", "writers-02-c12"],
+      "recall": {
+        "question": "Which character's development does Pride and Prejudice follow?",
+        "answer": "Elizabeth Bennet",
+        "options": ["Elizabeth Bennet", "Anna Karenina", "Emma Woodhouse", "Jane Eyre"]
+      },
+      "timeline": { "event": "Pride and Prejudice, by Jane Austen", "year": 1813 }
+    },
+    {
+      "id": "writers-02-f4",
+      "claimIds": ["writers-02-c8", "writers-02-c13", "writers-02-c14"],
+      "recall": {
+        "question": "War and Peace is set during which wars?",
+        "answer": "The Napoleonic Wars",
+        "options": ["The Napoleonic Wars", "The Crimean War", "The First World War", "The Hundred Years' War"]
+      },
+      "timeline": { "event": "War and Peace, by Leo Tolstoy, is published in full", "year": 1869 }
+    },
+    {
+      "id": "writers-02-f5",
+      "claimIds": ["writers-02-c9"],
+      "recall": {
+        "question": "What is the fictitious town in One Hundred Years of Solitude called?",
+        "answer": "Macondo",
+        "options": ["Macondo", "Aracataca", "La Mancha", "Bogotá"]
+      },
+      "timeline": { "event": "One Hundred Years of Solitude, by Gabriel García Márquez", "year": 1967 }
+    }
+  ],
+  "claims": [
+    {
+      "id": "writers-02-c1",
+      "text": "The Tale of Genji is said to have been written by the noblewoman, poet, and lady-in-waiting Murasaki Shikibu in the early 11th century.",
+      "citation": {
+        "article": "The Tale of Genji",
+        "oldid": 1386800129,
+        "url": "https://en.wikipedia.org/w/index.php?title=The_Tale_of_Genji&oldid=1386800129",
+        "quote": "is a classic work of Japanese literature said to have been written by the noblewoman, poet, and lady-in-waiting Murasaki Shikibu around the peak of the Heian period, in the early 11th century."
+      }
+    },
+    {
+      "id": "writers-02-c2",
+      "text": "The Tale of Genji is the first novel written by a woman to have won global recognition.",
+      "citation": {
+        "article": "The Tale of Genji",
+        "oldid": 1386800129,
+        "url": "https://en.wikipedia.org/w/index.php?title=The_Tale_of_Genji&oldid=1386800129",
+        "quote": "It is the first novel written by a woman to have won global recognition."
+      }
+    },
+    {
+      "id": "writers-02-c3",
+      "text": "Don Quixote is a novel by Miguel de Cervantes, published in two parts in 1605 and 1615.",
+      "citation": {
+        "article": "Don Quixote",
+        "oldid": 1386789738,
+        "url": "https://en.wikipedia.org/w/index.php?title=Don_Quixote&oldid=1386789738",
+        "quote": "Don Quixote is a novel by Miguel de Cervantes, written in Early Modern Spanish and published in two parts in 1605 and 1615."
+      }
+    },
+    {
+      "id": "writers-02-c4",
+      "text": "The phrase \"tilting at windmills\", for attacking imaginary enemies, derives from a scene in the book.",
+      "citation": {
+        "article": "Don Quixote",
+        "oldid": 1386789738,
+        "url": "https://en.wikipedia.org/w/index.php?title=Don_Quixote&oldid=1386789738",
+        "quote": "The phrase \"tilting at windmills\" to describe an act of attacking imaginary enemies (or an act of extreme idealism), derives from an iconic scene in the book."
+      }
+    },
+    {
+      "id": "writers-02-c11",
+      "text": "Quixote attacks some windmills which he believes to be ferocious giants.",
+      "citation": {
+        "article": "Don Quixote",
+        "oldid": 1386789738,
+        "url": "https://en.wikipedia.org/w/index.php?title=Don_Quixote&oldid=1386789738",
+        "quote": "Their adventures together begin with Quixote's attack on some windmills which he believes to be ferocious giants."
+      }
+    },
+    {
+      "id": "writers-02-c5",
+      "text": "Don Quixote is considered a founding work of Western literature and the first modern novel.",
+      "citation": {
+        "article": "Don Quixote",
+        "oldid": 1386789738,
+        "url": "https://en.wikipedia.org/w/index.php?title=Don_Quixote&oldid=1386789738",
+        "quote": "It is considered a founding work of Western literature and the first modern novel."
+      }
+    },
+    {
+      "id": "writers-02-c6",
+      "text": "Pride and Prejudice was published in 1813 and follows the character development of Elizabeth Bennet.",
+      "citation": {
+        "article": "Pride and Prejudice",
+        "oldid": 1386590157,
+        "url": "https://en.wikipedia.org/w/index.php?title=Pride_and_Prejudice&oldid=1386590157",
+        "quote": "it was her third novel written and became the second to see print when it was published in 1813. A novel of manners, it follows the character development of Elizabeth Bennet"
+      }
+    },
+    {
+      "id": "writers-02-c12",
+      "text": "Pride and Prejudice is a novel by the English author Jane Austen.",
+      "citation": {
+        "article": "Pride and Prejudice",
+        "oldid": 1386590157,
+        "url": "https://en.wikipedia.org/w/index.php?title=Pride_and_Prejudice&oldid=1386590157",
+        "quote": "Pride and Prejudice is a novel by English author Jane Austen."
+      }
+    },
+    {
+      "id": "writers-02-c7",
+      "text": "Pride and Prejudice has sold over 20 million copies.",
+      "citation": {
+        "article": "Pride and Prejudice",
+        "oldid": 1386590157,
+        "url": "https://en.wikipedia.org/w/index.php?title=Pride_and_Prejudice&oldid=1386590157",
+        "quote": "It has become one of the most popular novels in English literature, with over 20 million copies sold"
+      }
+    },
+    {
+      "id": "writers-02-c8",
+      "text": "War and Peace was published in its entirety in 1869.",
+      "citation": {
+        "article": "War and Peace",
+        "oldid": 1384222995,
+        "url": "https://en.wikipedia.org/w/index.php?title=War_and_Peace&oldid=1384222995",
+        "quote": "Portions of an earlier version, titled The Year 1805, were serialized in The Russian Messenger from 1865 to 1867 before the novel was published in its entirety in 1869."
+      }
+    },
+    {
+      "id": "writers-02-c13",
+      "text": "War and Peace is set during the Napoleonic Wars.",
+      "citation": {
+        "article": "War and Peace",
+        "oldid": 1384222995,
+        "url": "https://en.wikipedia.org/w/index.php?title=War_and_Peace&oldid=1384222995",
+        "quote": "Set during the Napoleonic Wars, the work comprises both a fictional narrative and chapters in which Tolstoy discusses history and philosophy."
+      }
+    },
+    {
+      "id": "writers-02-c14",
+      "text": "War and Peace is an epic novel by the Russian author Leo Tolstoy.",
+      "citation": {
+        "article": "War and Peace",
+        "oldid": 1384222995,
+        "url": "https://en.wikipedia.org/w/index.php?title=War_and_Peace&oldid=1384222995",
+        "quote": "is an epic novel by the Russian author Leo Tolstoy."
+      }
+    },
+    {
+      "id": "writers-02-c9",
+      "text": "One Hundred Years of Solitude is a 1967 novel by the Colombian author Gabriel García Márquez about the Buendía family of the fictitious town of Macondo.",
+      "citation": {
+        "article": "One Hundred Years of Solitude",
+        "oldid": 1386080277,
+        "url": "https://en.wikipedia.org/w/index.php?title=One_Hundred_Years_of_Solitude&oldid=1386080277",
+        "quote": "is a 1967 novel by Colombian author Gabriel García Márquez that tells the multi-generational story of the Buendía family, whose patriarch, José Arcadio Buendía, founded the fictitious town of Macondo."
+      }
+    },
+    {
+      "id": "writers-02-c10",
+      "text": "The book has been translated into 46 languages and sold more than 50 million copies.",
+      "citation": {
+        "article": "One Hundred Years of Solitude",
+        "oldid": 1386080277,
+        "url": "https://en.wikipedia.org/w/index.php?title=One_Hundred_Years_of_Solitude&oldid=1386080277",
+        "quote": "the book has been translated into 46 languages and sold more than 50 million copies."
+      }
+    }
+  ]
+}
