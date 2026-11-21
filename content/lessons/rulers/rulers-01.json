@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "id": "rulers-01",
+  "chapterId": "rulers",
+  "order": 1,
+  "title": "Rulers who made their names",
+  "reviewed": false,
+  "interests": ["history"],
+  "host": {
+    "intro": "Volume two! Crowns, thrones, and a ghost who once sold a set of books to a man who said he was a duke. He was not.",
+    "outro": "Four rulers, one sitting. I'd bow, but last time I bowed my head fell through the floorboards."
+  },
+  "teaser": { "question": "Which queen of Egypt was the only ruler of her dynasty known to have learned the Egyptian language?", "claimId": "rulers-01-c2" },
+  "learn": [
+    {
+      "text": "Cleopatra was Queen of the Ptolemaic Kingdom of Egypt from 51 to 30 BC. Her first language was Koine Greek, and she is the only Ptolemaic ruler known to have learned the Egyptian language.",
+      "claimIds": ["rulers-01-c1", "rulers-01-c2"]
+    },
+    {
+      "text": "Wu Zhao, known as Wu Zetian, was the only undisputed female sovereign in the history of China. She ruled her self-styled Zhou dynasty alone from 690 to 705.",
+      "claimIds": ["rulers-01-c3", "rulers-01-c4"]
+    },
+    {
+      "text": "Elizabeth I was Queen of England and Ireland from 1558 until her death in 1603, the last monarch of the House of Tudor. Her reign gave its name to the Elizabethan era, known for English drama by playwrights such as William Shakespeare.",
+      "claimIds": ["rulers-01-c5", "rulers-01-c6", "rulers-01-c7"]
+    },
+    {
+      "text": "Catherine the Great was born a German princess and became Empress of Russia in 1762. During her reign, many new cities, universities, and theatres were established.",
+      "claimIds": ["rulers-01-c8", "rulers-01-c9", "rulers-01-c10"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "Some rulers are remembered so widely that their names became labels. The Elizabethan era is named after Elizabeth I, so the phrase places a play or a voyage in her reign.",
+    "claimIds": ["rulers-01-c6", "rulers-01-c7"]
+  },
+  "useIt": {
+    "text": "Cleopatra spoke Koine Greek first, and she is the only ruler of her dynasty known to have learned Egyptian.",
+    "claimIds": ["rulers-01-c2"]
+  },
+  "play": {
+    "type": "recall",
+    "prompt": "Four rulers, four questions.",
+    "factIds": ["rulers-01-f1", "rulers-01-f2", "rulers-01-f3", "rulers-01-f4"]
+  },
+  "facts": [
+    {
+      "id": "rulers-01-f1",
+      "claimIds": ["rulers-01-c1", "rulers-01-c2"],
+      "recall": {
+        "question": "Which queen of Egypt is the only Ptolemaic ruler known to have learned the Egyptian language?",
+        "answer": "Cleopatra",
+        "options": ["Cleopatra", "Wu Zetian", "Elizabeth I", "Catherine the Great"]
+      },
+      "timeline": { "event": "Cleopatra becomes Queen of the Ptolemaic Kingdom of Egypt", "year": -51, "yearLabel": "51 BC" }
+    },
+    {
+      "id": "rulers-01-f2",
+      "claimIds": ["rulers-01-c3", "rulers-01-c4"],
+      "recall": {
+        "question": "Who was the only undisputed female sovereign in the history of China?",
+        "answer": "Wu Zetian",
+        "options": ["Wu Zetian", "Cleopatra", "Catherine the Great", "Elizabeth I"]
+      },
+      "timeline": { "event": "Wu Zetian becomes sole ruler of the Zhou dynasty", "year": 690 }
+    },
+    {
+      "id": "rulers-01-f3",
+      "claimIds": ["rulers-01-c5", "rulers-01-c6", "rulers-01-c7"],
+      "recall": {
+        "question": "Which queen gave her name to an era known for the plays of William Shakespeare?",
+        "answer": "Elizabeth I",
+        "options": ["Elizabeth I", "Catherine the Great", "Cleopatra", "Wu Zetian"]
+      },
+      "timeline": { "event": "Elizabeth I becomes Queen of England and Ireland", "year": 1558 }
+    },
+    {
+      "id": "rulers-01-f4",
+      "claimIds": ["rulers-01-c8", "rulers-01-c9"],
+      "recall": {
+        "question": "Which empress of Russia was born a German princess?",
+        "answer": "Catherine the Great",
+        "options": ["Catherine the Great", "Elizabeth I", "Wu Zetian", "Cleopatra"]
+      },
+      "timeline": { "event": "Catherine the Great becomes Empress of Russia", "year": 1762 }
+    }
+  ],
+  "claims": [
+    {
+      "id": "rulers-01-c1",
+      "text": "Cleopatra was Queen of the Ptolemaic Kingdom of Egypt from 51 to 30 BC.",
+      "citation": {
+        "article": "Cleopatra",
+        "oldid": 1386692018,
+        "url": "https://en.wikipedia.org/w/index.php?title=Cleopatra&oldid=1386692018",
+        "quote": "was Queen of the Ptolemaic Kingdom of Egypt from 51 to 30 BC, and the last active Hellenistic pharaoh."
+      }
+    },
+    {
+      "id": "rulers-01-c2",
+      "text": "Cleopatra's first language was Koine Greek, and she is the only Ptolemaic ruler known to have learned Egyptian.",
+      "citation": {
+        "article": "Cleopatra",
+        "oldid": 1386692018,
+        "url": "https://en.wikipedia.org/w/index.php?title=Cleopatra&oldid=1386692018",
+        "quote": "Cleopatra's first language was Koine Greek, and she is the only Ptolemaic ruler known to have learned the Egyptian language, among several others."
+      }
+    },
+    {
+      "id": "rulers-01-c3",
+      "text": "Wu Zhao was the only undisputed female sovereign in the history of China.",
+      "citation": {
+        "article": "Wu Zetian",
+        "oldid": 1383307918,
+        "url": "https://en.wikipedia.org/w/index.php?title=Wu_Zetian&oldid=1383307918",
+        "quote": "Wu Zhao, was the only undisputed female sovereign in the history of China."
+      }
+    },
+    {
+      "id": "rulers-01-c4",
+      "text": "Wu Zetian was the sole ruler of the self-styled Zhou dynasty from 690 to 705.",
+      "citation": {
+        "article": "Wu Zetian",
+        "oldid": 1383307918,
+        "url": "https://en.wikipedia.org/w/index.php?title=Wu_Zetian&oldid=1383307918",
+        "quote": "She was the sole ruler of the self-styled Zhou dynasty from 690 to 705."
+      }
+    },
+    {
+      "id": "rulers-01-c5",
+      "text": "Elizabeth I was Queen of England and Ireland from 1558 to 1603, the last monarch of the House of Tudor.",
+      "citation": {
+        "article": "Elizabeth I",
+        "oldid": 1386316117,
+        "url": "https://en.wikipedia.org/w/index.php?title=Elizabeth_I&oldid=1386316117",
+        "quote": "was Queen of England and Ireland from 17 November 1558 until her death in 1603. She was the last and longest-reigning monarch of the House of Tudor."
+      }
+    },
+    {
+      "id": "rulers-01-c6",
+      "text": "Elizabeth I's reign gave its name to the Elizabethan era.",
+      "citation": {
+        "article": "Elizabeth I",
+        "oldid": 1386316117,
+        "url": "https://en.wikipedia.org/w/index.php?title=Elizabeth_I&oldid=1386316117",
+        "quote": "Her eventful reign, and its effect on history and culture, gave name to the Elizabethan era."
+      }
+    },
+    {
+      "id": "rulers-01-c7",
+      "text": "The Elizabethan era is known for English drama by playwrights such as William Shakespeare.",
+      "citation": {
+        "article": "Elizabeth I",
+        "oldid": 1386316117,
+        "url": "https://en.wikipedia.org/w/index.php?title=Elizabeth_I&oldid=1386316117",
+        "quote": "The Elizabethan era is famous for the flourishing of English drama, led by playwrights such as William Shakespeare and Christopher Marlowe"
+      }
+    },
+    {
+      "id": "rulers-01-c8",
+      "text": "Catherine the Great was Empress of Russia from 1762 until her death in 1796.",
+      "citation": {
+        "article": "Catherine the Great",
+        "oldid": 1386801929,
+        "url": "https://en.wikipedia.org/w/index.php?title=Catherine_the_Great&oldid=1386801929",
+        "quote": "known as Catherine the Great, was Empress of Russia from 9 July 1762 until her death in 1796."
+      }
+    },
+    {
+      "id": "rulers-01-c9",
+      "text": "Catherine was born a German princess.",
+      "citation": {
+        "article": "Catherine the Great",
+        "oldid": 1386801929,
+        "url": "https://en.wikipedia.org/w/index.php?title=Catherine_the_Great&oldid=1386801929",
+        "quote": "Born a German princess, Catherine married Peter, a grandson of Peter the Great, at the age of 16."
+      }
+    },
+    {
+      "id": "rulers-01-c10",
+      "text": "During Catherine's reign many new cities, universities, and theatres were established.",
+      "citation": {
+        "article": "Catherine the Great",
+        "oldid": 1386801929,
+        "url": "https://en.wikipedia.org/w/index.php?title=Catherine_the_Great&oldid=1386801929",
+        "quote": "in which many new cities, universities and theatres were established"
+      }
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "id": "rulers-04",
+  "chapterId": "rulers",
+  "order": 4,
+  "title": "Rulers and their realms",
+  "reviewed": false,
+  "interests": ["history"],
+  "host": {
+    "intro": "Three rulers, three realms, and one ghost who has never been invited to a single royal court. Their loss, frankly.",
+    "outro": "Everything in its proper realm. If only my sock drawer had listened to you."
+  },
+  "teaser": { "question": "Which empire's ruler went on pilgrimage to Mecca in 1324 with a vast supply of gold?", "claimId": "rulers-04-c4" },
+  "learn": [
+    {
+      "text": "Akbar was the third Mughal emperor and reigned from 1556 to 1605. His courts at Delhi, Agra, and Fatehpur Sikri, the City of Victory, drew poets, architects, and holy men of many faiths.",
+      "claimIds": ["rulers-04-c1", "rulers-04-c2", "rulers-04-c3"]
+    },
+    {
+      "text": "Mansa Musa was the ninth mansa of the Mali Empire, which reached its largest size during his reign. He went on Hajj to Mecca in 1324 with a vast supply of gold, and helped establish Timbuktu as a center of Islamic learning.",
+      "claimIds": ["rulers-04-c4", "rulers-04-c5", "rulers-04-c6"]
+    },
+    {
+      "text": "The Kangxi Emperor was the third emperor of the Qing dynasty. His reign of 61 years is the longest of any emperor in Chinese history, and his court compiled the Kangxi Dictionary and the Complete Tang Poems anthology.",
+      "claimIds": ["rulers-04-c7", "rulers-04-c8", "rulers-04-c9"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "Rulers' courts often gathered scholars and artists. Akbar's courts became known as centres of the arts and learning, and Mansa Musa brought scholars to Mali, so these reigns shaped culture as well as borders.",
+    "claimIds": ["rulers-04-c2", "rulers-04-c6"]
+  },
+  "useIt": {
+    "text": "The Kangxi Emperor reigned for 61 years, longer than any other emperor in Chinese history.",
+    "claimIds": ["rulers-04-c8"]
+  },
+  "play": {
+    "type": "connections",
+    "prompt": "Match each realm and place to its ruler.",
+    "factIds": ["rulers-04-f1", "rulers-04-f2", "rulers-04-f3", "rulers-04-f4", "rulers-04-f5", "rulers-04-f6"]
+  },
+  "facts": [
+    {
+      "id": "rulers-04-f1",
+      "claimIds": ["rulers-04-c1"],
+      "recall": {
+        "question": "Akbar was the third emperor of which empire?",
+        "answer": "The Mughal Empire",
+        "options": ["The Mughal Empire", "The Mali Empire", "The Qing dynasty", "The Ottoman Empire"]
+      },
+      "connection": { "group": "Akbar", "item": "Mughal Empire" }
+    },
+    {
+      "id": "rulers-04-f2",
+      "claimIds": ["rulers-04-c2", "rulers-04-c3"],
+      "recall": {
+        "question": "Which city, called the City of Victory, held one of Akbar's courts?",
+        "answer": "Fatehpur Sikri",
+        "options": ["Fatehpur Sikri", "Timbuktu", "Gao", "Pataliputra"]
+      },
+      "connection": { "group": "Akbar", "item": "Fatehpur Sikri" }
+    },
+    {
+      "id": "rulers-04-f3",
+      "claimIds": ["rulers-04-c4", "rulers-04-c5"],
+      "recall": {
+        "question": "Mansa Musa, who went to Mecca in 1324 with a vast supply of gold, ruled which empire?",
+        "answer": "The Mali Empire",
+        "options": ["The Mali Empire", "The Mughal Empire", "The Inca Empire", "The Qing dynasty"]
+      },
+      "connection": { "group": "Mansa Musa", "item": "Mali Empire" }
+    },
+    {
+      "id": "rulers-04-f4",
+      "claimIds": ["rulers-04-c6"],
+      "recall": {
+        "question": "Which city did Mansa Musa help establish as a center of Islamic learning?",
+        "answer": "Timbuktu",
+        "options": ["Timbuktu", "Fatehpur Sikri", "Agra", "Cairo"]
+      },
+      "connection": { "group": "Mansa Musa", "item": "Timbuktu" }
+    },
+    {
+      "id": "rulers-04-f5",
+      "claimIds": ["rulers-04-c7"],
+      "recall": {
+        "question": "The Kangxi Emperor was the third emperor of which dynasty?",
+        "answer": "The Qing dynasty",
+        "options": ["The Qing dynasty", "The Tang dynasty", "The Zhou dynasty", "The Mughal Empire"]
+      },
+      "connection": { "group": "Kangxi Emperor", "item": "Qing dynasty" }
+    },
+    {
+      "id": "rulers-04-f6",
+      "claimIds": ["rulers-04-c9"],
+      "recall": {
+        "question": "Which poetry anthology did the Kangxi Emperor's court compile?",
+        "answer": "The Complete Tang Poems",
+        "options": ["The Complete Tang Poems", "The Book of Odes", "The Thousand and One Nights", "The Rubaiyat"]
+      },
+      "connection": { "group": "Kangxi Emperor", "item": "Complete Tang Poems" }
+    }
+  ],
+  "claims": [
+    {
+      "id": "rulers-04-c1",
+      "text": "Akbar was the third Mughal emperor, reigning from 1556 to 1605.",
+      "citation": {
+        "article": "Akbar",
+        "oldid": 1386037141,
+        "url": "https://en.wikipedia.org/w/index.php?title=Akbar&oldid=1386037141",
+        "quote": "was the third Mughal emperor, who reigned from 1556 to 1605."
+      }
+    },
+    {
+      "id": "rulers-04-c2",
+      "text": "Akbar's courts at Delhi, Agra, and Fatehpur Sikri drew holy men of many faiths, poets, architects, and artisans, and became centres of the arts and learning.",
+      "citation": {
+        "article": "Akbar",
+        "oldid": 1386037141,
+        "url": "https://en.wikipedia.org/w/index.php?title=Akbar&oldid=1386037141",
+        "quote": "Akbar's courts at Delhi, Agra, and Fatehpur Sikri attracted holy men of many faiths, poets, architects, and artisans, and became known as centres of the arts, letters, and learning."
+      }
+    },
+    {
+      "id": "rulers-04-c3",
+      "text": "The city was called Fatehpur Sikri, the City of Victory.",
+      "citation": {
+        "article": "Akbar",
+        "oldid": 1386037141,
+        "url": "https://en.wikipedia.org/w/index.php?title=Akbar&oldid=1386037141",
+        "quote": "It was called Fatehpur Sikri, or the \"City of Victory\"."
+      }
+    },
+    {
+      "id": "rulers-04-c4",
+      "text": "Mansa Musa went on Hajj to Mecca in 1324 with an enormous entourage and a vast supply of gold.",
+      "citation": {
+        "article": "Mansa Musa",
+        "oldid": 1380333093,
+        "url": "https://en.wikipedia.org/w/index.php?title=Mansa_Musa&oldid=1380333093",
+        "quote": "Musa went on Hajj to Mecca in 1324, traveling with an enormous entourage and a vast supply of gold."
+      }
+    },
+    {
+      "id": "rulers-04-c5",
+      "text": "Mansa Musa was the ninth mansa of the Mali Empire, which reached its territorial peak during his reign.",
+      "citation": {
+        "article": "Mansa Musa",
+        "oldid": 1380333093,
+        "url": "https://en.wikipedia.org/w/index.php?title=Mansa_Musa&oldid=1380333093",
+        "quote": "was the ninth Mansa of the Mali Empire, which reached its territorial peak during his reign."
+      }
+    },
+    {
+      "id": "rulers-04-c6",
+      "text": "Mansa Musa recruited scholars to Mali and helped establish Timbuktu as a center of Islamic learning.",
+      "citation": {
+        "article": "Mansa Musa",
+        "oldid": 1380333093,
+        "url": "https://en.wikipedia.org/w/index.php?title=Mansa_Musa&oldid=1380333093",
+        "quote": "He recruited scholars from the wider Muslim world to travel to Mali, such as the Andalusian poet Abu Ishaq al-Sahili, and helped establish Timbuktu as a center of Islamic learning."
+      }
+    },
+    {
+      "id": "rulers-04-c7",
+      "text": "The Kangxi Emperor was the third emperor of the Qing dynasty.",
+      "citation": {
+        "article": "Kangxi Emperor",
+        "oldid": 1375984456,
+        "url": "https://en.wikipedia.org/w/index.php?title=Kangxi_Emperor&oldid=1375984456",
+        "quote": "was the third emperor of the Qing dynasty, and the second Qing emperor to rule over China proper."
+      }
+    },
+    {
+      "id": "rulers-04-c8",
+      "text": "The Kangxi Emperor's reign of 61 years is the longest of any emperor in Chinese history.",
+      "citation": {
+        "article": "Kangxi Emperor",
+        "oldid": 1375984456,
+        "url": "https://en.wikipedia.org/w/index.php?title=Kangxi_Emperor&oldid=1375984456",
+        "quote": "His reign of 61 years makes him the longest-reigning emperor in Chinese history and one of the longest-reigning rulers in history."
+      }
+    },
+    {
+      "id": "rulers-04-c9",
+      "text": "The Kangxi Emperor's court compiled the Kangxi Dictionary and the Complete Tang Poems anthology.",
+      "citation": {
+        "article": "Kangxi Emperor",
+        "oldid": 1375984456,
+        "url": "https://en.wikipedia.org/w/index.php?title=Kangxi_Emperor&oldid=1375984456",
+        "quote": "His court also accomplished such literary feats as the compilation of the Kangxi Dictionary, the Complete Tang Poems poetry anthology, and the Complete Classics Collection of Ancient China."
+      }
+    }
+  ]
+}

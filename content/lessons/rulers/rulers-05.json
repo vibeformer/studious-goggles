@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "id": "rulers-05",
+  "chapterId": "rulers",
+  "order": 5,
+  "title": "Crowns with constitutions",
+  "reviewed": false,
+  "interests": ["history"],
+  "host": {
+    "intro": "Crowns today come with rulebooks. I approve. I come with a rulebook too, though mine is mostly about not walking through walls uninvited.",
+    "outro": "That's volume two closed and dusted. Your royal knowledge is now, if I may say, quite regal."
+  },
+  "teaser": { "question": "Japan is one of the two most populous constitutional monarchies. Which Asian country is the other?", "claimId": "rulers-05-c5" },
+  "learn": [
+    {
+      "text": "In a constitutional monarchy, the monarch uses their authority in line with a constitution and does not make decisions alone. In an absolute monarchy, the monarch is the only decision-maker.",
+      "claimIds": ["rulers-05-c1", "rulers-05-c7"]
+    },
+    {
+      "text": "In England, the first form of constitution came with Magna Carta in 1215. The Glorious Revolution of 1688 took constitutional monarchy further, with limits set by laws such as the Bill of Rights 1689 and the Act of Settlement 1701.",
+      "claimIds": ["rulers-05-c2"]
+    },
+    {
+      "text": "In executive monarchies, the monarch still holds significant power. In ceremonial monarchies, also called crowned republics, the monarch holds little to no actual power. Today the role of the British monarch is by convention effectively ceremonial.",
+      "claimIds": ["rulers-05-c3", "rulers-05-c4", "rulers-05-c6"]
+    },
+    {
+      "text": "The two most populous constitutional monarchies in the world are in Asia: Japan and Thailand.",
+      "claimIds": ["rulers-05-c5"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "A country can have a king or queen and still be governed within limits set by law. Whether a monarch's role is executive or ceremonial says far more about how a country is run than the crown itself.",
+    "claimIds": ["rulers-05-c7", "rulers-05-c3", "rulers-05-c4"]
+  },
+  "useIt": {
+    "text": "In a constitutional monarchy, the monarch acts within a constitution and doesn't decide alone, and in some the role is purely ceremonial.",
+    "claimIds": ["rulers-05-c1", "rulers-05-c4"]
+  },
+  "play": {
+    "type": "recall",
+    "prompt": "Five questions about crowns and constitutions.",
+    "factIds": ["rulers-05-f1", "rulers-05-f2", "rulers-05-f3", "rulers-05-f4", "rulers-05-f5"]
+  },
+  "facts": [
+    {
+      "id": "rulers-05-f1",
+      "claimIds": ["rulers-05-c2"],
+      "recall": {
+        "question": "Which document of 1215 brought the first form of constitution in England?",
+        "answer": "Magna Carta",
+        "options": ["Magna Carta", "The Bill of Rights", "The Act of Settlement", "The Code of Hammurabi"]
+      },
+      "timeline": { "event": "Magna Carta brings England's first form of constitution", "year": 1215 }
+    },
+    {
+      "id": "rulers-05-f2",
+      "claimIds": ["rulers-05-c2"],
+      "recall": {
+        "question": "Which event of 1688 furthered constitutional monarchy in England?",
+        "answer": "The Glorious Revolution",
+        "options": ["The Glorious Revolution", "The French Revolution", "The Russian Revolution", "Magna Carta"]
+      },
+      "timeline": { "event": "The Glorious Revolution furthers constitutional monarchy in England", "year": 1688 }
+    },
+    {
+      "id": "rulers-05-f3",
+      "claimIds": ["rulers-05-c2"],
+      "recall": {
+        "question": "Along with the Bill of Rights 1689, which law of 1701 restricted the English monarchy?",
+        "answer": "The Act of Settlement",
+        "options": ["The Act of Settlement", "Magna Carta", "The Glorious Revolution", "The Act of Union"]
+      },
+      "timeline": { "event": "The Act of Settlement restricts the English monarchy", "year": 1701 }
+    },
+    {
+      "id": "rulers-05-f4",
+      "claimIds": ["rulers-05-c5"],
+      "recall": {
+        "question": "The two most populous constitutional monarchies are Japan and which other Asian country?",
+        "answer": "Thailand",
+        "options": ["Thailand", "Cambodia", "Malaysia", "South Korea"]
+      },
+      "map": {
+        "prompt": "Find Thailand, one of the two most populous constitutional monarchies.",
+        "featureId": "764",
+        "candidates": ["764", "104", "116", "704"]
+      }
+    },
+    {
+      "id": "rulers-05-f5",
+      "claimIds": ["rulers-05-c6"],
+      "recall": {
+        "question": "Today, whose role is by convention effectively ceremonial?",
+        "answer": "The British monarch",
+        "options": ["The British monarch", "The French president", "The Kangxi Emperor", "An absolute monarch"]
+      },
+      "map": {
+        "prompt": "Find the United Kingdom, where the monarch's role is effectively ceremonial.",
+        "featureId": "826",
+        "candidates": ["826", "372", "250", "528"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "rulers-05-c1",
+      "text": "In a constitutional monarchy the monarch exercises authority in accordance with a constitution and is not alone in making decisions.",
+      "citation": {
+        "article": "Constitutional monarchy",
+        "oldid": 1384678184,
+        "url": "https://en.wikipedia.org/w/index.php?title=Constitutional_monarchy&oldid=1384678184",
+        "quote": "is a form of monarchy in which the monarch exercises their authority in accordance with a constitution and is not alone in making decisions."
+      }
+    },
+    {
+      "id": "rulers-05-c7",
+      "text": "In an absolute monarchy the monarch is the only decision-maker; constitutional monarchs act within limits set by a legal framework.",
+      "citation": {
+        "article": "Constitutional monarchy",
+        "oldid": 1384678184,
+        "url": "https://en.wikipedia.org/w/index.php?title=Constitutional_monarchy&oldid=1384678184",
+        "quote": "Constitutional monarchies differ from absolute monarchies (in which a monarch is the only decision-maker) in that they are bound to exercise powers and authorities within limits prescribed by an established legal framework."
+      }
+    },
+    {
+      "id": "rulers-05-c2",
+      "text": "In England, Magna Carta of 1215 was the first form of constitution, and the Glorious Revolution of 1688 furthered constitutional monarchy, restricted by the Bill of Rights 1689 and the Act of Settlement 1701.",
+      "citation": {
+        "article": "Constitutional monarchy",
+        "oldid": 1384678184,
+        "url": "https://en.wikipedia.org/w/index.php?title=Constitutional_monarchy&oldid=1384678184",
+        "quote": "In the Kingdom of England, the Glorious Revolution of 1688 furthered the constitutional monarchy, restricted by laws such as the Bill of Rights 1689 and the Act of Settlement 1701, although the first form of constitution was enacted with Magna Carta of 1215."
+      }
+    },
+    {
+      "id": "rulers-05-c3",
+      "text": "In executive monarchies the monarch wields significant, though not absolute, power.",
+      "citation": {
+        "article": "Constitutional monarchy",
+        "oldid": 1384678184,
+        "url": "https://en.wikipedia.org/w/index.php?title=Constitutional_monarchy&oldid=1384678184",
+        "quote": "In executive monarchies (also called semi-constitutional monarchies), the monarch wields significant (though not absolute) power"
+      }
+    },
+    {
+      "id": "rulers-05-c4",
+      "text": "In ceremonial monarchies, also called crowned republics, the monarch holds little to no actual power.",
+      "citation": {
+        "article": "Constitutional monarchy",
+        "oldid": 1384678184,
+        "url": "https://en.wikipedia.org/w/index.php?title=Constitutional_monarchy&oldid=1384678184",
+        "quote": "By contrast, in ceremonial monarchies (also called crowned republics), the monarch holds little to no actual power or direct political influence."
+      }
+    },
+    {
+      "id": "rulers-05-c5",
+      "text": "The two most populous constitutional monarchies in the world are Japan and Thailand.",
+      "citation": {
+        "article": "Constitutional monarchy",
+        "oldid": 1384678184,
+        "url": "https://en.wikipedia.org/w/index.php?title=Constitutional_monarchy&oldid=1384678184",
+        "quote": "However, the two most populous constitutional monarchies in the world are in Asia: Japan and Thailand."
+      }
+    },
+    {
+      "id": "rulers-05-c6",
+      "text": "Today the role of the British monarch is by convention effectively ceremonial.",
+      "citation": {
+        "article": "Constitutional monarchy",
+        "oldid": 1384678184,
+        "url": "https://en.wikipedia.org/w/index.php?title=Constitutional_monarchy&oldid=1384678184",
+        "quote": "Today, the role of the British monarch is by convention effectively ceremonial."
+      }
+    }
+  ]
+}

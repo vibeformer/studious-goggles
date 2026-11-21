@@ -70,7 +70,7 @@
           "order": 4,
           "title": "Rulers and their realms",
           "gameType": "connections",
-          "suggestedArticles": ["Akbar", "Mansa Musa", "Suleiman the Magnificent", "Kangxi Emperor"]
+          "suggestedArticles": ["Akbar", "Mansa Musa", "Kangxi Emperor"]
         },
         { "id": "rulers-05", "order": 5, "title": "Crowns with constitutions", "gameType": "recall", "suggestedArticles": ["Constitutional monarchy"] }
       ]

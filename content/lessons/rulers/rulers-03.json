@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "id": "rulers-03",
+  "chapterId": "rulers",
+  "order": 3,
+  "title": "Four thousand years of rulers",
+  "reviewed": false,
+  "interests": ["history"],
+  "host": {
+    "intro": "Five rulers, nearly four thousand years. Don't worry, I've been dead for a while, so I'm very patient with long stretches of time.",
+    "outro": "In order at last! That's more than I ever managed with my own filing cabinet."
+  },
+  "teaser": { "question": "Which French king reigned for 72 years and 110 days, longer than any other monarch in history?", "claimId": "rulers-03-c6" },
+  "learn": [
+    {
+      "text": "Hammurabi was a king of Babylon who reigned from about 1792 BC to about 1750 BC. He is best known for the Code of Hammurabi, a long inscription that includes legal provisions.",
+      "claimIds": ["rulers-03-c1", "rulers-03-c2"]
+    },
+    {
+      "text": "Ashoka was the third ruler of the Maurya Empire, from about 268 BCE. His empire covered a large part of the Indian subcontinent, from present-day Afghanistan to present-day Bangladesh, with its capital at Pataliputra.",
+      "claimIds": ["rulers-03-c3", "rulers-03-c4"]
+    },
+    {
+      "text": "Charlemagne was King of the Franks and was crowned emperor in Rome by Pope Leo III in 800. He united most of Western and Central Europe.",
+      "claimIds": ["rulers-03-c5", "rulers-03-c9"]
+    },
+    {
+      "text": "Louis XIV, known as the Sun King, became King of France in 1643 and is the longest-reigning monarch in history. Queen Victoria came to the throne of the United Kingdom in 1837, and her reign of 63 years made up the Victorian era.",
+      "claimIds": ["rulers-03-c6", "rulers-03-c7", "rulers-03-c8"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "Long reigns shape how we name the past. Queen Victoria's reign was long enough to give a whole era its name, so the label tells you roughly when something happened.",
+    "claimIds": ["rulers-03-c8"]
+  },
+  "useIt": {
+    "text": "Louis XIV, the Sun King, is the longest-reigning monarch in history, at 72 years and 110 days.",
+    "claimIds": ["rulers-03-c6"]
+  },
+  "play": {
+    "type": "timeline",
+    "prompt": "Put these rulers in order by when their reigns began, earliest first.",
+    "factIds": ["rulers-03-f1", "rulers-03-f2", "rulers-03-f3", "rulers-03-f4", "rulers-03-f5"]
+  },
+  "facts": [
+    {
+      "id": "rulers-03-f1",
+      "claimIds": ["rulers-03-c1", "rulers-03-c2"],
+      "recall": {
+        "question": "Which king of Babylon is best known for a long inscription that includes legal provisions?",
+        "answer": "Hammurabi",
+        "options": ["Hammurabi", "Ashoka", "Charlemagne", "Louis XIV"]
+      },
+      "timeline": { "event": "Hammurabi begins his reign as king of Babylon", "year": -1792, "yearLabel": "c. 1792 BC" }
+    },
+    {
+      "id": "rulers-03-f2",
+      "claimIds": ["rulers-03-c3", "rulers-03-c4"],
+      "recall": {
+        "question": "Which ruler of the Maurya Empire governed from a capital at Pataliputra?",
+        "answer": "Ashoka",
+        "options": ["Ashoka", "Hammurabi", "Charlemagne", "Queen Victoria"]
+      },
+      "timeline": { "event": "Ashoka becomes emperor, third ruler of the Maurya Empire", "year": -268, "yearLabel": "c. 268 BCE" }
+    },
+    {
+      "id": "rulers-03-f3",
+      "claimIds": ["rulers-03-c5"],
+      "recall": {
+        "question": "Who was crowned emperor in Rome by Pope Leo III in 800?",
+        "answer": "Charlemagne",
+        "options": ["Charlemagne", "Louis XIV", "Hammurabi", "Ashoka"]
+      },
+      "timeline": { "event": "Charlemagne is crowned emperor in Rome", "year": 800 }
+    },
+    {
+      "id": "rulers-03-f4",
+      "claimIds": ["rulers-03-c6", "rulers-03-c7"],
+      "recall": {
+        "question": "Which king, known as the Sun King, is the longest-reigning monarch in history?",
+        "answer": "Louis XIV",
+        "options": ["Louis XIV", "Charlemagne", "Queen Victoria", "Ashoka"]
+      },
+      "timeline": { "event": "Louis XIV becomes King of France", "year": 1643 }
+    },
+    {
+      "id": "rulers-03-f5",
+      "claimIds": ["rulers-03-c8"],
+      "recall": {
+        "question": "Whose reign of 63 years and 216 days made up a whole era of British history?",
+        "answer": "Queen Victoria",
+        "options": ["Queen Victoria", "Louis XIV", "Charlemagne", "Hammurabi"]
+      },
+      "timeline": { "event": "Victoria becomes Queen of the United Kingdom", "year": 1837 }
+    }
+  ],
+  "claims": [
+    {
+      "id": "rulers-03-c1",
+      "text": "Hammurabi was the sixth Amorite king of Babylon, reigning from about 1792 BC to about 1750 BC.",
+      "citation": {
+        "article": "Hammurabi",
+        "oldid": 1385863723,
+        "url": "https://en.wikipedia.org/w/index.php?title=Hammurabi&oldid=1385863723",
+        "quote": "was the sixth Amorite king of Babylon, reigning from c. 1792 BC to c. 1750 BC."
+      }
+    },
+    {
+      "id": "rulers-03-c2",
+      "text": "Hammurabi's best-known work is the Code of Hammurabi, a lengthy inscription that includes legal provisions.",
+      "citation": {
+        "article": "Hammurabi",
+        "oldid": 1385863723,
+        "url": "https://en.wikipedia.org/w/index.php?title=Hammurabi&oldid=1385863723",
+        "quote": "the best-known is the Code of Hammurabi, which takes the form of a lengthy inscription celebrating Hammurabi as a just king and guarantor of equity in his kingdom, and includes legal provisions."
+      }
+    },
+    {
+      "id": "rulers-03-c3",
+      "text": "Ashoka was Emperor of Magadha from about 268 BCE and the third ruler of the Maurya Empire.",
+      "citation": {
+        "article": "Ashoka",
+        "oldid": 1386648500,
+        "url": "https://en.wikipedia.org/w/index.php?title=Ashoka&oldid=1386648500",
+        "quote": "was Emperor of Magadha from c. 268 BCE until his death, and the third ruler of the Maurya Empire."
+      }
+    },
+    {
+      "id": "rulers-03-c4",
+      "text": "Ashoka's empire covered much of the Indian subcontinent, from present-day Afghanistan to present-day Bangladesh, with its capital at Pataliputra.",
+      "citation": {
+        "article": "Ashoka",
+        "oldid": 1386648500,
+        "url": "https://en.wikipedia.org/w/index.php?title=Ashoka&oldid=1386648500",
+        "quote": "His empire covered a large part of the Indian subcontinent, stretching from present-day Afghanistan in the west to present-day Bangladesh in the east, with its capital at Pataliputra."
+      }
+    },
+    {
+      "id": "rulers-03-c5",
+      "text": "Charlemagne was crowned emperor in Rome by Pope Leo III in 800.",
+      "citation": {
+        "article": "Charlemagne",
+        "oldid": 1386337766,
+        "url": "https://en.wikipedia.org/w/index.php?title=Charlemagne&oldid=1386337766",
+        "quote": "In 800, Charlemagne was crowned emperor in Rome by Pope Leo III."
+      }
+    },
+    {
+      "id": "rulers-03-c9",
+      "text": "Charlemagne was King of the Franks and united most of Western and Central Europe.",
+      "citation": {
+        "article": "Charlemagne",
+        "oldid": 1386337766,
+        "url": "https://en.wikipedia.org/w/index.php?title=Charlemagne&oldid=1386337766",
+        "quote": "was King of the Franks from 768, King of the Lombards from 774, and Emperor of what is now known as the Carolingian Empire from 800. He united most of Western and Central Europe"
+      }
+    },
+    {
+      "id": "rulers-03-c6",
+      "text": "Louis XIV is the longest-reigning monarch in history, at 72 years and 110 days.",
+      "citation": {
+        "article": "Louis XIV",
+        "oldid": 1384355141,
+        "url": "https://en.wikipedia.org/w/index.php?title=Louis_XIV&oldid=1384355141",
+        "quote": "He is the longest-reigning monarch in history, reigning for 72 years and 110 days."
+      }
+    },
+    {
+      "id": "rulers-03-c7",
+      "text": "Louis XIV, known as the Sun King, was King of France from 1643 until his death in 1715.",
+      "citation": {
+        "article": "Louis XIV",
+        "oldid": 1384355141,
+        "url": "https://en.wikipedia.org/w/index.php?title=Louis_XIV&oldid=1384355141",
+        "quote": "known as the \"Sun King\", was King of France from 14 May 1643 until his death in 1715."
+      }
+    },
+    {
+      "id": "rulers-03-c8",
+      "text": "Victoria was Queen of the United Kingdom from 1837, and her reign of 63 years and 216 days constituted the Victorian era.",
+      "citation": {
+        "article": "Queen Victoria",
+        "oldid": 1386402529,
+        "url": "https://en.wikipedia.org/w/index.php?title=Queen_Victoria&oldid=1386402529",
+        "quote": "was Queen of the United Kingdom of Great Britain and Ireland from 20 June 1837 until her death in 1901. Her reign of 63 years and 216 days, which was longer than those of any of her predecessors, constituted the Victorian era"
+      }
+    }
+  ]
+}

@@ -44,7 +44,8 @@ describe('Onboarding', () => {
     expect(await screen.findByText(/can't show notifications/)).toBeTruthy();
     await kb.press(screen.getByRole('button', { name: 'Continue' }));
     await kb.press(screen.getByRole('button', { name: 'Open your first volume' }));
-    await waitFor(() => expect(location.hash).toBe('#/level/maps-01'));
+    // Picking History puts the history chapter (rulers) first.
+    await waitFor(() => expect(location.hash).toBe('#/level/rulers-01'));
     expect(await getProfile()).toMatchObject({ onboarded: true, interests: ['history'], reminderTime: '08:30', quiet: { start: '21:00', end: '08:00' }, timeZone: 'Europe/London' });
   });
 

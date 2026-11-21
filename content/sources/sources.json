@@ -1,4 +1,46 @@
 {
+  "2001: A Space Odyssey": {
+    "oldid": 1385176798,
+    "url": "https://en.wikipedia.org/w/index.php?title=2001%3A_A_Space_Odyssey&oldid=1385176798",
+    "fetchedAt": "2026-11-21T17:03:21.077Z",
+    "chars": 95964,
+    "license": "CC BY-SA 4.0"
+  },
+  "A Trip to the Moon": {
+    "oldid": 1386890286,
+    "url": "https://en.wikipedia.org/w/index.php?title=A_Trip_to_the_Moon&oldid=1386890286",
+    "fetchedAt": "2026-11-21T17:02:29.400Z",
+    "chars": 47031,
+    "license": "CC BY-SA 4.0"
+  },
+  "Akbar": {
+    "oldid": 1386037141,
+    "url": "https://en.wikipedia.org/w/index.php?title=Akbar&oldid=1386037141",
+    "fetchedAt": "2026-11-21T16:53:25.619Z",
+    "chars": 100418,
+    "license": "CC BY-SA 4.0"
+  },
+  "Akira Kurosawa": {
+    "oldid": 1385612403,
+    "url": "https://en.wikipedia.org/w/index.php?title=Akira_Kurosawa&oldid=1385612403",
+    "fetchedAt": "2026-11-21T17:03:30.103Z",
+    "chars": 98251,
+    "license": "CC BY-SA 4.0"
+  },
+  "Alfred Hitchcock": {
+    "oldid": 1386488241,
+    "url": "https://en.wikipedia.org/w/index.php?title=Alfred_Hitchcock&oldid=1386488241",
+    "fetchedAt": "2026-11-21T17:03:24.825Z",
+    "chars": 113710,
+    "license": "CC BY-SA 4.0"
+  },
+  "Ashoka": {
+    "oldid": 1386648500,
+    "url": "https://en.wikipedia.org/w/index.php?title=Ashoka&oldid=1386648500",
+    "fetchedAt": "2026-11-21T16:51:49.424Z",
+    "chars": 109409,
+    "license": "CC BY-SA 4.0"
+  },
   "Australia": {
     "oldid": 1386655370,
     "url": "https://en.wikipedia.org/w/index.php?title=Australia&oldid=1386655370",
@@ -20,6 +62,27 @@
     "chars": 83697,
     "license": "CC BY-SA 4.0"
   },
+  "Casablanca (film)": {
+    "oldid": 1386087029,
+    "url": "https://en.wikipedia.org/w/index.php?title=Casablanca_(film)&oldid=1386087029",
+    "fetchedAt": "2026-11-21T17:03:17.550Z",
+    "chars": 63288,
+    "license": "CC BY-SA 4.0"
+  },
+  "Catherine the Great": {
+    "oldid": 1386801929,
+    "url": "https://en.wikipedia.org/w/index.php?title=Catherine_the_Great&oldid=1386801929",
+    "fetchedAt": "2026-11-21T16:48:04.864Z",
+    "chars": 145289,
+    "license": "CC BY-SA 4.0"
+  },
+  "Charlemagne": {
+    "oldid": 1386337766,
+    "url": "https://en.wikipedia.org/w/index.php?title=Charlemagne&oldid=1386337766",
+    "fetchedAt": "2026-11-21T16:52:21.010Z",
+    "chars": 93634,
+    "license": "CC BY-SA 4.0"
+  },
   "Chile": {
     "oldid": 1386516788,
     "url": "https://en.wikipedia.org/w/index.php?title=Chile&oldid=1386516788",
@@ -34,11 +97,32 @@
     "chars": 112998,
     "license": "CC BY-SA 4.0"
   },
+  "Cleopatra": {
+    "oldid": 1386692018,
+    "url": "https://en.wikipedia.org/w/index.php?title=Cleopatra&oldid=1386692018",
+    "fetchedAt": "2026-11-21T16:47:56.485Z",
+    "chars": 125784,
+    "license": "CC BY-SA 4.0"
+  },
+  "Constitutional monarchy": {
+    "oldid": 1384678184,
+    "url": "https://en.wikipedia.org/w/index.php?title=Constitutional_monarchy&oldid=1384678184",
+    "fetchedAt": "2026-11-21T16:54:21.259Z",
+    "chars": 28787,
+    "license": "CC BY-SA 4.0"
+  },
   "Continent": {
     "oldid": 1384970577,
     "url": "https://en.wikipedia.org/w/index.php?title=Continent&oldid=1384970577",
     "fetchedAt": "2026-11-20T14:52:39.255Z",
     "chars": 41457,
+    "license": "CC BY-SA 4.0"
+  },
+  "Elizabeth I": {
+    "oldid": 1386316117,
+    "url": "https://en.wikipedia.org/w/index.php?title=Elizabeth_I&oldid=1386316117",
+    "fetchedAt": "2026-11-21T16:47:59.809Z",
+    "chars": 86990,
     "license": "CC BY-SA 4.0"
   },
   "Equal Earth projection": {
@@ -62,11 +146,46 @@
     "chars": 12022,
     "license": "CC BY-SA 4.0"
   },
+  "Hammurabi": {
+    "oldid": 1385863723,
+    "url": "https://en.wikipedia.org/w/index.php?title=Hammurabi&oldid=1385863723",
+    "fetchedAt": "2026-11-21T16:51:45.120Z",
+    "chars": 76200,
+    "license": "CC BY-SA 4.0"
+  },
+  "Inca Empire": {
+    "oldid": 1385453862,
+    "url": "https://en.wikipedia.org/w/index.php?title=Inca_Empire&oldid=1385453862",
+    "fetchedAt": "2026-11-21T16:51:12.560Z",
+    "chars": 85606,
+    "license": "CC BY-SA 4.0"
+  },
+  "Kangxi Emperor": {
+    "oldid": 1375984456,
+    "url": "https://en.wikipedia.org/w/index.php?title=Kangxi_Emperor&oldid=1375984456",
+    "fetchedAt": "2026-11-21T16:54:17.828Z",
+    "chars": 47103,
+    "license": "CC BY-SA 4.0"
+  },
   "Kenya": {
     "oldid": 1386733570,
     "url": "https://en.wikipedia.org/w/index.php?title=Kenya&oldid=1386733570",
     "fetchedAt": "2026-11-20T14:53:03.545Z",
     "chars": 106613,
+    "license": "CC BY-SA 4.0"
+  },
+  "Louis XIV": {
+    "oldid": 1384355141,
+    "url": "https://en.wikipedia.org/w/index.php?title=Louis_XIV&oldid=1384355141",
+    "fetchedAt": "2026-11-21T16:53:17.661Z",
+    "chars": 130327,
+    "license": "CC BY-SA 4.0"
+  },
+  "Mansa Musa": {
+    "oldid": 1380333093,
+    "url": "https://en.wikipedia.org/w/index.php?title=Mansa_Musa&oldid=1380333093",
+    "fetchedAt": "2026-11-21T16:53:45.698Z",
+    "chars": 32314,
     "license": "CC BY-SA 4.0"
   },
   "Map projection": {
@@ -83,6 +202,20 @@
     "chars": 42017,
     "license": "CC BY-SA 4.0"
   },
+  "Mongol Empire": {
+    "oldid": 1384899925,
+    "url": "https://en.wikipedia.org/w/index.php?title=Mongol_Empire&oldid=1384899925",
+    "fetchedAt": "2026-11-21T16:49:06.914Z",
+    "chars": 94738,
+    "license": "CC BY-SA 4.0"
+  },
+  "Mughal Empire": {
+    "oldid": 1386761301,
+    "url": "https://en.wikipedia.org/w/index.php?title=Mughal_Empire&oldid=1386761301",
+    "fetchedAt": "2026-11-21T16:49:02.224Z",
+    "chars": 74367,
+    "license": "CC BY-SA 4.0"
+  },
   "Nepal": {
     "oldid": 1386579234,
     "url": "https://en.wikipedia.org/w/index.php?title=Nepal&oldid=1386579234",
@@ -97,11 +230,25 @@
     "chars": 117726,
     "license": "CC BY-SA 4.0"
   },
+  "Ottoman Empire": {
+    "oldid": 1385593866,
+    "url": "https://en.wikipedia.org/w/index.php?title=Ottoman_Empire&oldid=1385593866",
+    "fetchedAt": "2026-11-21T16:50:31.353Z",
+    "chars": 143132,
+    "license": "CC BY-SA 4.0"
+  },
   "Peru": {
     "oldid": 1386521306,
     "url": "https://en.wikipedia.org/w/index.php?title=Peru&oldid=1386521306",
     "fetchedAt": "2026-11-20T14:53:06.712Z",
     "chars": 109719,
+    "license": "CC BY-SA 4.0"
+  },
+  "Queen Victoria": {
+    "oldid": 1386402529,
+    "url": "https://en.wikipedia.org/w/index.php?title=Queen_Victoria&oldid=1386402529",
+    "fetchedAt": "2026-11-21T16:53:22.349Z",
+    "chars": 79097,
     "license": "CC BY-SA 4.0"
   },
   "Robinson projection": {
@@ -118,11 +265,46 @@
     "chars": 127969,
     "license": "CC BY-SA 4.0"
   },
+  "Satyajit Ray": {
+    "oldid": 1386868438,
+    "url": "https://en.wikipedia.org/w/index.php?title=Satyajit_Ray&oldid=1386868438",
+    "fetchedAt": "2026-11-21T17:03:34.075Z",
+    "chars": 119518,
+    "license": "CC BY-SA 4.0"
+  },
+  "Suleiman the Magnificent": {
+    "oldid": 1384460317,
+    "url": "https://en.wikipedia.org/w/index.php?title=Suleiman_the_Magnificent&oldid=1384460317",
+    "fetchedAt": "2026-11-21T16:54:13.505Z",
+    "chars": 58353,
+    "license": "CC BY-SA 4.0"
+  },
+  "The Jazz Singer": {
+    "oldid": 1381206337,
+    "url": "https://en.wikipedia.org/w/index.php?title=The_Jazz_Singer&oldid=1381206337",
+    "fetchedAt": "2026-11-21T17:02:32.384Z",
+    "chars": 50079,
+    "license": "CC BY-SA 4.0"
+  },
+  "Thelma & Louise": {
+    "oldid": 1381750454,
+    "url": "https://en.wikipedia.org/w/index.php?title=Thelma_%26_Louise&oldid=1381750454",
+    "fetchedAt": "2026-11-21T17:02:25.909Z",
+    "chars": 25392,
+    "license": "CC BY-SA 4.0"
+  },
   "Vietnam": {
     "oldid": 1386550848,
     "url": "https://en.wikipedia.org/w/index.php?title=Vietnam&oldid=1386550848",
     "fetchedAt": "2026-11-20T14:53:13.385Z",
     "chars": 176701,
+    "license": "CC BY-SA 4.0"
+  },
+  "Wu Zetian": {
+    "oldid": 1383307918,
+    "url": "https://en.wikipedia.org/w/index.php?title=Wu_Zetian&oldid=1383307918",
+    "fetchedAt": "2026-11-21T16:48:56.960Z",
+    "chars": 85890,
     "license": "CC BY-SA 4.0"
   }
 }

@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "id": "rulers-02",
+  "chapterId": "rulers",
+  "order": 2,
+  "title": "Empires on the map",
+  "reviewed": false,
+  "interests": [
+    "history",
+    "geography"
+  ],
+  "host": {
+    "intro": "Empires! Big ones! I've brought the deluxe atlas. It weighs more than I do, which, admittedly, is nothing at all.",
+    "outro": "Four empires found. My briefcase is impressed, and it has seen a great many maps."
+  },
+  "teaser": {
+    "question": "The largest contiguous empire in history began in which present-day country?",
+    "claimId": "rulers-02-c3"
+  },
+  "learn": [
+    {
+      "text": "The Mughal Empire was an early modern empire in South Asia. Its court reached its peak of splendour under Shah Jahan, as the Taj Mahal in India shows.",
+      "claimIds": [
+        "rulers-02-c1",
+        "rulers-02-c2",
+        "rulers-02-c10"
+      ]
+    },
+    {
+      "text": "The Mongol Empire was the largest contiguous empire in history. It began in present-day Mongolia in East Asia and at its height stretched from the Sea of Japan to Eastern Europe.",
+      "claimIds": [
+        "rulers-02-c3"
+      ]
+    },
+    {
+      "text": "The Ottoman Empire spanned much of Southeastern Europe, West Asia, and North Africa from the 14th century to the early 20th, centred in modern-day Turkey. It conquered Constantinople in 1453 and made it the capital.",
+      "claimIds": [
+        "rulers-02-c4",
+        "rulers-02-c5",
+        "rulers-02-c6"
+      ]
+    },
+    {
+      "text": "The Inca Empire was the largest empire in pre-Columbian America. It rose from the Peruvian highlands, its centre was the city of Cusco, and its official language was Quechua.",
+      "claimIds": [
+        "rulers-02-c7",
+        "rulers-02-c8",
+        "rulers-02-c9"
+      ]
+    }
+  ],
+  "whyItMatters": {
+    "text": "Empires did not stop at today's borders. The Ottoman Empire, centred in modern-day Turkey, spanned parts of three continents, which helps explain links between regions that now sit in different countries.",
+    "claimIds": [
+      "rulers-02-c4"
+    ]
+  },
+  "useIt": {
+    "text": "The largest contiguous empire in history started in present-day Mongolia and reached from the Sea of Japan to Eastern Europe.",
+    "claimIds": [
+      "rulers-02-c3"
+    ]
+  },
+  "play": {
+    "type": "map",
+    "prompt": "Find the present-day country at the heart of each empire.",
+    "factIds": [
+      "rulers-02-f1",
+      "rulers-02-f2",
+      "rulers-02-f3",
+      "rulers-02-f4"
+    ]
+  },
+  "facts": [
+    {
+      "id": "rulers-02-f1",
+      "claimIds": [
+        "rulers-02-c1",
+        "rulers-02-c2",
+        "rulers-02-c10"
+      ],
+      "recall": {
+        "question": "Which famous landmark of the Mughal Empire shows its court at its peak under Shah Jahan?",
+        "answer": "The Taj Mahal",
+        "options": [
+          "The Taj Mahal",
+          "Machu Picchu",
+          "The Forbidden City",
+          "The Hagia Sophia"
+        ]
+      },
+      "map": {
+        "prompt": "Find the country of the Taj Mahal, the best-known Mughal landmark.",
+        "featureId": "356",
+        "candidates": [
+          "356",
+          "586",
+          "050",
+          "364"
+        ]
+      }
+    },
+    {
+      "id": "rulers-02-f2",
+      "claimIds": [
+        "rulers-02-c3"
+      ],
+      "recall": {
+        "question": "The Mongol Empire, the largest contiguous empire in history, began in which present-day country?",
+        "answer": "Mongolia",
+        "options": [
+          "Mongolia",
+          "China",
+          "Kazakhstan",
+          "Russia"
+        ]
+      },
+      "map": {
+        "prompt": "Find the present-day country where the Mongol Empire began.",
+        "featureId": "496",
+        "candidates": [
+          "496",
+          "156",
+          "398",
+          "643"
+        ]
+      }
+    },
+    {
+      "id": "rulers-02-f3",
+      "claimIds": [
+        "rulers-02-c5",
+        "rulers-02-c6"
+      ],
+      "recall": {
+        "question": "Which city did the Ottomans conquer in 1453 and make their capital?",
+        "answer": "Constantinople",
+        "options": [
+          "Constantinople",
+          "Cusco",
+          "Delhi",
+          "Baghdad"
+        ]
+      },
+      "map": {
+        "prompt": "Find modern-day Turkey, where the Ottoman Empire was centred.",
+        "featureId": "792",
+        "candidates": [
+          "792",
+          "300",
+          "364",
+          "818"
+        ]
+      }
+    },
+    {
+      "id": "rulers-02-f4",
+      "claimIds": [
+        "rulers-02-c7",
+        "rulers-02-c8",
+        "rulers-02-c9"
+      ],
+      "recall": {
+        "question": "What was the official language of the Inca Empire?",
+        "answer": "Quechua",
+        "options": [
+          "Quechua",
+          "Spanish",
+          "Nahuatl",
+          "Portuguese"
+        ]
+      },
+      "map": {
+        "prompt": "Find the country of the highlands the Inca Empire rose from.",
+        "featureId": "604",
+        "candidates": [
+          "604",
+          "068",
+          "218",
+          "152"
+        ]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "rulers-02-c1",
+      "text": "The Mughal Empire was an early modern empire in South Asia.",
+      "citation": {
+        "article": "Mughal Empire",
+        "oldid": 1386761301,
+        "url": "https://en.wikipedia.org/w/index.php?title=Mughal_Empire&oldid=1386761301",
+        "quote": "The Mughal Empire was an early modern empire in South Asia."
+      }
+    },
+    {
+      "id": "rulers-02-c2",
+      "text": "Under Shah Jahan the splendour of the Mughal court reached its peak, as shown by the Taj Mahal.",
+      "citation": {
+        "article": "Mughal Empire",
+        "oldid": 1386761301,
+        "url": "https://en.wikipedia.org/w/index.php?title=Mughal_Empire&oldid=1386761301",
+        "quote": "During the reign of Shah Jahan, the splendour of the Mughal court reached its peak, as exemplified by the Taj Mahal."
+      }
+    },
+    {
+      "id": "rulers-02-c10",
+      "text": "The Taj Mahal is a Mughal World Heritage Site described as a jewel of Muslim art in India.",
+      "citation": {
+        "article": "Mughal Empire",
+        "oldid": 1386761301,
+        "url": "https://en.wikipedia.org/w/index.php?title=Mughal_Empire&oldid=1386761301",
+        "quote": "Shalamar Gardens, and the Taj Mahal, which has been described as \"the jewel of Muslim art in India"
+      }
+    },
+    {
+      "id": "rulers-02-c3",
+      "text": "The Mongol Empire, the largest contiguous empire in history, originated in present-day Mongolia and stretched from the Sea of Japan to Eastern Europe.",
+      "citation": {
+        "article": "Mongol Empire",
+        "oldid": 1384899925,
+        "url": "https://en.wikipedia.org/w/index.php?title=Mongol_Empire&oldid=1384899925",
+        "quote": "The Mongol Empire was the largest contiguous empire in history. Originating in present-day Mongolia in East Asia, the medieval empire at its height stretched from the Sea of Japan to Eastern Europe"
+      }
+    },
+    {
+      "id": "rulers-02-c4",
+      "text": "The Ottoman Empire spanned much of Southeastern Europe, West Asia, and North Africa, centred in modern-day Turkey.",
+      "citation": {
+        "article": "Ottoman Empire",
+        "oldid": 1385593866,
+        "url": "https://en.wikipedia.org/w/index.php?title=Ottoman_Empire&oldid=1385593866",
+        "quote": "was a state that spanned much of Southeastern Europe, West Asia, and North Africa from the 14th century to the early 20th century, centred in modern-day Turkey."
+      }
+    },
+    {
+      "id": "rulers-02-c5",
+      "text": "The Ottomans conquered Constantinople in 1453.",
+      "citation": {
+        "article": "Ottoman Empire",
+        "oldid": 1385593866,
+        "url": "https://en.wikipedia.org/w/index.php?title=Ottoman_Empire&oldid=1385593866",
+        "quote": "The Ottomans ended the Byzantine Empire with the conquest of Constantinople in 1453 by Mehmed II."
+      }
+    },
+    {
+      "id": "rulers-02-c6",
+      "text": "Constantinople was the Ottoman capital.",
+      "citation": {
+        "article": "Ottoman Empire",
+        "oldid": 1385593866,
+        "url": "https://en.wikipedia.org/w/index.php?title=Ottoman_Empire&oldid=1385593866",
+        "quote": "With its capital at Constantinople and control over a significant portion of the Mediterranean Basin"
+      }
+    },
+    {
+      "id": "rulers-02-c7",
+      "text": "The Inca Empire was the largest empire in pre-Columbian America, with its centre in Cusco.",
+      "citation": {
+        "article": "Inca Empire",
+        "oldid": 1385453862,
+        "url": "https://en.wikipedia.org/w/index.php?title=Inca_Empire&oldid=1385453862",
+        "quote": "was the largest empire in pre-Columbian America. The administrative, political, and military center of the empire was in the city of Cusco."
+      }
+    },
+    {
+      "id": "rulers-02-c8",
+      "text": "The Inca civilisation rose from the Peruvian highlands.",
+      "citation": {
+        "article": "Inca Empire",
+        "oldid": 1385453862,
+        "url": "https://en.wikipedia.org/w/index.php?title=Inca_Empire&oldid=1385453862",
+        "quote": "The Inca civilisation rose from the Peruvian highlands sometime in the early 13th century."
+      }
+    },
+    {
+      "id": "rulers-02-c9",
+      "text": "The official language of the Inca Empire was Quechua.",
+      "citation": {
+        "article": "Inca Empire",
+        "oldid": 1385453862,
+        "url": "https://en.wikipedia.org/w/index.php?title=Inca_Empire&oldid=1385453862",
+        "quote": "Its official language was Quechua."
+      }
+    }
+  ]
+}
