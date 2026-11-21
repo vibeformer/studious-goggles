@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "id": "painters-05",
+  "chapterId": "painters",
+  "order": 5,
+  "title": "A ceiling in the Vatican",
+  "reviewed": false,
+  "interests": ["culture", "history"],
+  "host": {
+    "intro": "Look up! No, further. That's it. Today's lesson is on the ceiling, which, as a ghost, is where I do my best floating.",
+    "outro": "That's the gallery volume complete! I'd give you a standing ovation, but I'm already mostly hovering."
+  },
+  "teaser": { "question": "Did the painter of the Sistine Chapel ceiling work lying on his back, or standing up?", "claimId": "painters-05-c3" },
+  "learn": [
+    {
+      "text": "The Sistine Chapel ceiling was painted in fresco by Michelangelo between 1508 and 1512, at the commission of Pope Julius II. It is a cornerstone work of High Renaissance art.",
+      "claimIds": ["painters-05-c1", "painters-05-c2"]
+    },
+    {
+      "text": "At its centre are nine scenes from the Book of Genesis, including The Creation of Adam, finished in 1511. According to two early biographers, Michelangelo painted standing up, not lying on his back.",
+      "claimIds": ["painters-05-c4", "painters-05-c5", "painters-05-c3"],
+      "image": {
+        "file": "michelangelo-creation-of-adam-cropped.jpg",
+        "alt": "Michelangelo's The Creation of Adam: Adam reclines on a green slope and stretches out his hand toward God, who is carried by figures in a billowing red cloak; their fingertips almost touch.",
+        "credit": {
+          "title": "The Creation of Adam, Sistine Chapel ceiling",
+          "artist": "Michelangelo",
+          "date": "c. 1511",
+          "license": "Public domain",
+          "commonsUrl": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg"
+        }
+      }
+    },
+    {
+      "text": "Michelangelo was an Italian sculptor, painter, architect, and poet of the High Renaissance. Before he painted the ceiling, he had completed his statue David in 1504.",
+      "claimIds": ["painters-05-c6", "painters-05-c7"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "Famous stories about artists are not always accurate. One biographer imagined Michelangelo lying on his back to paint the ceiling, but two others said he painted standing.",
+    "claimIds": ["painters-05-c3"]
+  },
+  "useIt": {
+    "text": "Michelangelo didn't paint the Sistine Chapel ceiling lying down: according to two early biographers, he painted it standing up.",
+    "claimIds": ["painters-05-c3"]
+  },
+  "recommend": {
+    "kind": "painting",
+    "title": "The Creation of Adam",
+    "prompt": "In The Creation of Adam, look at the small gap between the two outstretched hands. What does that gap make you feel is about to happen?",
+    "claimIds": ["painters-05-c4"]
+  },
+  "play": {
+    "type": "recall",
+    "prompt": "Four questions about one famous ceiling.",
+    "factIds": ["painters-05-f1", "painters-05-f2", "painters-05-f3", "painters-05-f4"]
+  },
+  "facts": [
+    {
+      "id": "painters-05-f1",
+      "claimIds": ["painters-05-c1", "painters-05-c3"],
+      "recall": {
+        "question": "Who painted the Sistine Chapel ceiling between 1508 and 1512?",
+        "answer": "Michelangelo",
+        "options": ["Michelangelo", "Leonardo da Vinci", "Caravaggio", "Filippo Brunelleschi"]
+      },
+      "timeline": { "event": "Michelangelo begins painting the Sistine Chapel ceiling", "year": 1508 }
+    },
+    {
+      "id": "painters-05-f2",
+      "claimIds": ["painters-05-c1", "painters-05-c2"],
+      "recall": {
+        "question": "Which pope commissioned the Sistine Chapel ceiling?",
+        "answer": "Pope Julius II",
+        "options": ["Pope Julius II", "Pope Leo III", "Pope Sixtus IV", "Pope Gregory XIII"]
+      },
+      "timeline": { "event": "Michelangelo completes the ceiling commissioned by Pope Julius II", "year": 1512 }
+    },
+    {
+      "id": "painters-05-f3",
+      "claimIds": ["painters-05-c4", "painters-05-c5"],
+      "recall": {
+        "question": "The nine central scenes of the Sistine Chapel ceiling come from which book?",
+        "answer": "The Book of Genesis",
+        "options": ["The Book of Genesis", "The Book of Exodus", "The Book of Psalms", "The Book of Revelation"]
+      },
+      "timeline": { "event": "The Creation of Adam and the other Creation panels are finished", "year": 1511 }
+    },
+    {
+      "id": "painters-05-f4",
+      "claimIds": ["painters-05-c7"],
+      "recall": {
+        "question": "Which statue did Michelangelo complete in 1504?",
+        "answer": "David",
+        "options": ["David", "The Thinker", "Venus de Milo", "Perseus"]
+      },
+      "timeline": { "event": "Michelangelo completes his statue David", "year": 1504 }
+    }
+  ],
+  "claims": [
+    {
+      "id": "painters-05-c1",
+      "text": "The Sistine Chapel ceiling, painted in fresco by Michelangelo between 1508 and 1512, is a cornerstone work of High Renaissance art.",
+      "citation": {
+        "article": "Sistine Chapel ceiling",
+        "oldid": 1386869033,
+        "url": "https://en.wikipedia.org/w/index.php?title=Sistine_Chapel_ceiling&oldid=1386869033",
+        "quote": "painted in fresco by Michelangelo between 1508 and 1512, is a cornerstone work of High Renaissance art."
+      }
+    },
+    {
+      "id": "painters-05-c2",
+      "text": "The ceiling was painted at the commission of Pope Julius II.",
+      "citation": {
+        "article": "Sistine Chapel ceiling",
+        "oldid": 1386869033,
+        "url": "https://en.wikipedia.org/w/index.php?title=Sistine_Chapel_ceiling&oldid=1386869033",
+        "quote": "The ceiling was painted at the commission of Pope Julius II."
+      }
+    },
+    {
+      "id": "painters-05-c3",
+      "text": "According to Vasari and Condivi, Michelangelo painted standing, not lying on his back as Paolo Giovio imagined.",
+      "citation": {
+        "article": "Sistine Chapel ceiling",
+        "oldid": 1386869033,
+        "url": "https://en.wikipedia.org/w/index.php?title=Sistine_Chapel_ceiling&oldid=1386869033",
+        "quote": "According to Vasari and Condivi, Michelangelo painted in a standing position, not lying on his back, as another biographer, Paolo Giovio, imagined."
+      }
+    },
+    {
+      "id": "painters-05-c4",
+      "text": "Central to the ceiling are nine scenes from the Book of Genesis, including The Creation of Adam.",
+      "citation": {
+        "article": "Sistine Chapel ceiling",
+        "oldid": 1386869033,
+        "url": "https://en.wikipedia.org/w/index.php?title=Sistine_Chapel_ceiling&oldid=1386869033",
+        "quote": "Central to the ceiling decoration are nine scenes from the Book of Genesis, including The Creation of Adam."
+      }
+    },
+    {
+      "id": "painters-05-c5",
+      "text": "The Creation of Adam and the other Creation panels were finished in 1511.",
+      "citation": {
+        "article": "Sistine Chapel ceiling",
+        "oldid": 1386869033,
+        "url": "https://en.wikipedia.org/w/index.php?title=Sistine_Chapel_ceiling&oldid=1386869033",
+        "quote": "The Creation of Adam and the other Creation panels were finished at this stage, which took place in 1511."
+      }
+    },
+    {
+      "id": "painters-05-c6",
+      "text": "Michelangelo was an Italian sculptor, painter, architect, and poet of the High Renaissance.",
+      "citation": {
+        "article": "Michelangelo",
+        "oldid": 1386047915,
+        "url": "https://en.wikipedia.org/w/index.php?title=Michelangelo&oldid=1386047915",
+        "quote": "was an Italian sculptor, painter, architect, and poet of the High Renaissance."
+      }
+    },
+    {
+      "id": "painters-05-c7",
+      "text": "David, completed by Michelangelo in 1504, is one of the most renowned works of the Renaissance.",
+      "citation": {
+        "article": "Michelangelo",
+        "oldid": 1386047915,
+        "url": "https://en.wikipedia.org/w/index.php?title=Michelangelo&oldid=1386047915",
+        "quote": "David, completed by Michelangelo in 1504, is one of the most renowned works of the Renaissance."
+      }
+    }
+  ]
+}

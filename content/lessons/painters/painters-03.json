@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "id": "painters-03",
+  "chapterId": "painters",
+  "order": 3,
+  "title": "Painters and their styles",
+  "reviewed": false,
+  "interests": ["culture"],
+  "host": {
+    "intro": "Three artists, three countries, and one ghost who was once painted into a portrait by accident. You can't see me in it, of course.",
+    "outro": "Every work back with its artist! I'd frame your score, but frames and I have a complicated history."
+  },
+  "teaser": { "question": "Which Mexican painter became the first Mexican artist in the Louvre's collection?", "claimId": "painters-03-c3" },
+  "learn": [
+    {
+      "text": "Frida Kahlo was a Mexican painter known for her many portraits and self-portraits, and for works inspired by the nature and artifacts of Mexico. She spent most of her life at La Casa Azul, her family home in Coyoacán, now the Frida Kahlo Museum. The Louvre bought her painting The Frame, making her the first Mexican artist in its collection.",
+      "claimIds": ["painters-03-c1", "painters-03-c2", "painters-03-c3"]
+    },
+    {
+      "text": "Claude Monet was a French painter and a founder of Impressionism. He painted series of a single subject, such as haystacks and Rouen Cathedral. From 1883 he lived in Giverny, where he made a water-lily pond and painted its water lilies for the last 20 years of his life.",
+      "claimIds": ["painters-03-c4", "painters-03-c5", "painters-03-c6"],
+      "image": {
+        "file": "claude-monet-water-lilies-1906-ryerson.jpg",
+        "alt": "Monet's Water Lilies: the surface of a pond seen from close up, with clusters of pale pink lilies and green pads floating among reflections of sky and trees.",
+        "credit": {
+          "title": "Water Lilies",
+          "artist": "Claude Monet",
+          "date": "1906",
+          "license": "Public domain",
+          "commonsUrl": "https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Water_Lilies_-_1906%2C_Ryerson.jpg"
+        }
+      }
+    },
+    {
+      "text": "Hokusai was a Japanese ukiyo-e artist of the Edo period, a painter and printmaker. His print series Thirty-six Views of Mount Fuji, from the early 1830s, includes The Great Wave off Kanagawa and Red Fuji. He produced over 30,000 works and was known by at least thirty names during his lifetime.",
+      "claimIds": ["painters-03-c7", "painters-03-c8", "painters-03-c9", "painters-03-c10"],
+      "image": {
+        "file": "red-fuji-southern-wind-clear-morning.jpg",
+        "alt": "Hokusai's Red Fuji: the slopes of Mount Fuji glowing red-brown against a deep blue sky with rows of small white clouds, with dark green forest at its foot.",
+        "credit": {
+          "title": "South Wind, Clear Sky (Red Fuji), from Thirty-six Views of Mount Fuji",
+          "artist": "Katsushika Hokusai",
+          "date": "c. 1830",
+          "license": "Public domain",
+          "commonsUrl": "https://commons.wikimedia.org/wiki/File:Red_Fuji_southern_wind_clear_morning.jpg"
+        }
+      }
+    }
+  ],
+  "whyItMatters": {
+    "text": "Painting the same subject again and again can be a style in itself. Monet returned to haystacks, a cathedral, and his own pond, and Hokusai built a whole series around one mountain.",
+    "claimIds": ["painters-03-c5", "painters-03-c8"]
+  },
+  "useIt": {
+    "text": "Hokusai was known by at least thirty different names during his lifetime, more than any other major Japanese artist.",
+    "claimIds": ["painters-03-c10", "painters-03-c11"]
+  },
+  "recommend": {
+    "kind": "painting",
+    "title": "Thirty-six Views of Mount Fuji",
+    "prompt": "As you look through Thirty-six Views of Mount Fuji, ask yourself: how small can the mountain get and still steal the scene?",
+    "claimIds": ["painters-03-c8"]
+  },
+  "play": {
+    "type": "connections",
+    "prompt": "Match each work, place, or fact to its artist.",
+    "factIds": ["painters-03-f1", "painters-03-f2", "painters-03-f3", "painters-03-f4", "painters-03-f5", "painters-03-f6", "painters-03-f7"]
+  },
+  "facts": [
+    {
+      "id": "painters-03-f1",
+      "claimIds": ["painters-03-c1"],
+      "recall": {
+        "question": "Frida Kahlo was known especially for many portraits of which kind?",
+        "answer": "Self-portraits",
+        "options": ["Self-portraits", "Seascapes", "Battle scenes", "Still lifes of fruit"]
+      },
+      "connection": { "group": "Frida Kahlo", "item": "Self-portraits" }
+    },
+    {
+      "id": "painters-03-f2",
+      "claimIds": ["painters-03-c2"],
+      "recall": {
+        "question": "What was Frida Kahlo's family home in Coyoacán called?",
+        "answer": "La Casa Azul",
+        "options": ["La Casa Azul", "Giverny", "Casa Rosada", "Yasnaya Polyana"]
+      },
+      "connection": { "group": "Frida Kahlo", "item": "La Casa Azul" }
+    },
+    {
+      "id": "painters-03-f3",
+      "claimIds": ["painters-03-c3"],
+      "recall": {
+        "question": "Which painting by Frida Kahlo did the Louvre buy?",
+        "answer": "The Frame",
+        "options": ["The Frame", "Red Fuji", "Water Lilies", "Impression, Sunrise"]
+      },
+      "connection": { "group": "Frida Kahlo", "item": "The Frame, bought by the Louvre" }
+    },
+    {
+      "id": "painters-03-f4",
+      "claimIds": ["painters-03-c6"],
+      "recall": {
+        "question": "Where did Claude Monet live from 1883 and paint his water lilies?",
+        "answer": "Giverny",
+        "options": ["Giverny", "Coyoacán", "Edo", "Florence"]
+      },
+      "connection": { "group": "Claude Monet", "item": "The water-lily pond at Giverny" }
+    },
+    {
+      "id": "painters-03-f5",
+      "claimIds": ["painters-03-c5"],
+      "recall": {
+        "question": "Which cathedral did Claude Monet paint as a series in 1892–1894?",
+        "answer": "Rouen Cathedral",
+        "options": ["Rouen Cathedral", "Notre-Dame de Paris", "Chartres Cathedral", "Florence Cathedral"]
+      },
+      "connection": { "group": "Claude Monet", "item": "Rouen Cathedral series" }
+    },
+    {
+      "id": "painters-03-f6",
+      "claimIds": ["painters-03-c8"],
+      "recall": {
+        "question": "Which print series includes The Great Wave off Kanagawa and Red Fuji?",
+        "answer": "Thirty-six Views of Mount Fuji",
+        "options": ["Thirty-six Views of Mount Fuji", "The Tale of Genji", "Water Lilies", "One Hundred Famous Views of Edo"]
+      },
+      "connection": { "group": "Hokusai", "item": "Thirty-six Views of Mount Fuji" }
+    },
+    {
+      "id": "painters-03-f7",
+      "claimIds": ["painters-03-c10"],
+      "recall": {
+        "question": "Hokusai was known by at least how many names during his lifetime?",
+        "answer": "Thirty",
+        "options": ["Thirty", "Three", "Ten", "One hundred"]
+      },
+      "connection": { "group": "Hokusai", "item": "At least thirty names" }
+    }
+  ],
+  "claims": [
+    {
+      "id": "painters-03-c1",
+      "text": "Frida Kahlo was a Mexican painter known for her many portraits, self-portraits, and works inspired by the nature and artifacts of Mexico.",
+      "citation": {
+        "article": "Frida Kahlo",
+        "oldid": 1383366941,
+        "url": "https://en.wikipedia.org/w/index.php?title=Frida_Kahlo&oldid=1383366941",
+        "quote": "was a Mexican painter known for her many portraits, self-portraits, and works inspired by the nature and artifacts of Mexico."
+      }
+    },
+    {
+      "id": "painters-03-c2",
+      "text": "Kahlo spent most of her life at La Casa Azul, her family home in Coyoacán, now the Frida Kahlo Museum.",
+      "citation": {
+        "article": "Frida Kahlo",
+        "oldid": 1383366941,
+        "url": "https://en.wikipedia.org/w/index.php?title=Frida_Kahlo&oldid=1383366941",
+        "quote": "Kahlo spent most of her childhood and adult life at La Casa Azul, her family home in Coyoacán – now publicly accessible as the Frida Kahlo Museum."
+      }
+    },
+    {
+      "id": "painters-03-c3",
+      "text": "The Louvre purchased Kahlo's painting The Frame, making her the first Mexican artist in its collection.",
+      "citation": {
+        "article": "Frida Kahlo",
+        "oldid": 1383366941,
+        "url": "https://en.wikipedia.org/w/index.php?title=Frida_Kahlo&oldid=1383366941",
+        "quote": "the Louvre purchased a painting from Kahlo, The Frame, making her the first Mexican artist to be featured in their collection."
+      }
+    },
+    {
+      "id": "painters-03-c4",
+      "text": "Claude Monet was a French painter and founder of Impressionism.",
+      "citation": {
+        "article": "Claude Monet",
+        "oldid": 1386788126,
+        "url": "https://en.wikipedia.org/w/index.php?title=Claude_Monet&oldid=1386788126",
+        "quote": "was a French painter and founder of Impressionism who is seen as a key precursor to modernism"
+      }
+    },
+    {
+      "id": "painters-03-c5",
+      "text": "Monet's best-known series include haystacks (1890–1891), Rouen Cathedral (1892–1894), and the water lilies in his garden at Giverny, which occupied him for his last 20 years.",
+      "citation": {
+        "article": "Claude Monet",
+        "oldid": 1386788126,
+        "url": "https://en.wikipedia.org/w/index.php?title=Claude_Monet&oldid=1386788126",
+        "quote": "Among the best-known examples are his series of haystacks (1890–1891), paintings of Rouen Cathedral (1892–1894), and the paintings of water lilies in his garden in Giverny, which occupied him for the last 20 years of his life."
+      }
+    },
+    {
+      "id": "painters-03-c6",
+      "text": "From 1883 Monet lived in Giverny, where he began a landscaping project that included a water-lily pond.",
+      "citation": {
+        "article": "Claude Monet",
+        "oldid": 1386788126,
+        "url": "https://en.wikipedia.org/w/index.php?title=Claude_Monet&oldid=1386788126",
+        "quote": "From 1883, Monet lived in Giverny, also in northern France, where he purchased a house and property and began a vast landscaping project, including a water-lily pond."
+      }
+    },
+    {
+      "id": "painters-03-c7",
+      "text": "Hokusai was a Japanese ukiyo-e artist of the Edo period, active as a painter and printmaker.",
+      "citation": {
+        "article": "Hokusai",
+        "oldid": 1383583171,
+        "url": "https://en.wikipedia.org/w/index.php?title=Hokusai&oldid=1383583171",
+        "quote": "was a Japanese ukiyo-e artist of the Edo period, active as a painter and printmaker."
+      }
+    },
+    {
+      "id": "painters-03-c8",
+      "text": "Thirty-six Views of Mount Fuji, including The Great Wave off Kanagawa and Red Fuji, was produced in the early 1830s.",
+      "citation": {
+        "article": "Hokusai",
+        "oldid": 1383583171,
+        "url": "https://en.wikipedia.org/w/index.php?title=Hokusai&oldid=1383583171",
+        "quote": "His most celebrated work, Thirty-six Views of Mount Fuji, including the famous The Great Wave off Kanagawa and Red Fuji was produced in the early 1830s."
+      }
+    },
+    {
+      "id": "painters-03-c9",
+      "text": "Hokusai produced over 30,000 paintings, sketches, woodblock prints, and picture-book images.",
+      "citation": {
+        "article": "Hokusai",
+        "oldid": 1383583171,
+        "url": "https://en.wikipedia.org/w/index.php?title=Hokusai&oldid=1383583171",
+        "quote": "In a long and successful career, Hokusai produced over 30,000 paintings, sketches, woodblock prints, and images for picture books."
+      }
+    },
+    {
+      "id": "painters-03-c10",
+      "text": "Hokusai was known by at least thirty names during his lifetime.",
+      "citation": {
+        "article": "Hokusai",
+        "oldid": 1383583171,
+        "url": "https://en.wikipedia.org/w/index.php?title=Hokusai&oldid=1383583171",
+        "quote": "Hokusai was known by at least thirty names during his lifetime."
+      }
+    },
+    {
+      "id": "painters-03-c11",
+      "text": "Hokusai's number of pseudonyms exceeds that of any other major Japanese artist.",
+      "citation": {
+        "article": "Hokusai",
+        "oldid": 1383583171,
+        "url": "https://en.wikipedia.org/w/index.php?title=Hokusai&oldid=1383583171",
+        "quote": "his number of pseudonyms exceeds that of any other major Japanese artist."
+      }
+    }
+  ]
+}

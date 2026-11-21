@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "id": "painters-04",
+  "chapterId": "painters",
+  "order": 4,
+  "title": "Where the masterpieces were made",
+  "reviewed": false,
+  "interests": ["culture", "geography"],
+  "host": {
+    "intro": "A gallery tour across four countries, and no ticket queues. One perk of being a ghost: I'm always on the guest list, since nobody can see the list.",
+    "outro": "Four masterpieces, four countries. My feet would ache, if they touched the floor."
+  },
+  "teaser": { "question": "About how many copies of The Great Wave off Kanagawa were printed at first?", "claimId": "painters-04-c3" },
+  "learn": [
+    {
+      "text": "The Great Wave off Kanagawa is a woodblock print by the Japanese ukiyo-e artist Hokusai, made in late 1831. It shows three boats in a storm-tossed sea under a huge cresting wave, with Mount Fuji in the background. Its use of Prussian blue changed Japanese prints, and about 1,000 copies were printed at first.",
+      "claimIds": ["painters-04-c10", "painters-04-c1", "painters-04-c2", "painters-04-c3"],
+      "image": {
+        "file": "tsunami-by-hokusai-19th-century.jpg",
+        "alt": "Hokusai's The Great Wave off Kanagawa: a towering deep-blue wave with white claw-like foam curls over three narrow boats, with small snow-capped Mount Fuji in the distance.",
+        "credit": {
+          "title": "The Great Wave off Kanagawa",
+          "artist": "Katsushika Hokusai",
+          "date": "c. 1830–1832",
+          "license": "Public domain",
+          "commonsUrl": "https://commons.wikimedia.org/wiki/File:Tsunami_by_hokusai_19th_century.jpg"
+        }
+      }
+    },
+    {
+      "text": "Girl with a Pearl Earring is an oil painting by the Dutch Golden Age painter Johannes Vermeer, from about 1665. It is a tronie, the Dutch word for a painted head that was not meant to be a portrait. It has been in the Mauritshuis in The Hague since 1902.",
+      "claimIds": ["painters-04-c4", "painters-04-c5", "painters-04-c6"],
+      "image": {
+        "file": "1665-girl-with-a-pearl-earring.jpg",
+        "alt": "Vermeer's Girl with a Pearl Earring: a young woman in a blue and yellow turban looks back over her shoulder against a dark background, a large pearl earring catching the light.",
+        "credit": {
+          "title": "Girl with a Pearl Earring",
+          "artist": "Johannes Vermeer",
+          "date": "c. 1665",
+          "license": "Public domain",
+          "commonsUrl": "https://commons.wikimedia.org/wiki/File:1665_Girl_with_a_Pearl_Earring.jpg"
+        }
+      }
+    },
+    {
+      "text": "Some believe the Mona Lisa was begun in 1503 or 1504 in Florence. Frida Kahlo, a Mexican painter, used a naïve folk art style inspired by Mexico's popular culture.",
+      "claimIds": ["painters-04-c7", "painters-04-c11", "painters-04-c8"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "A print can travel further than a painting. About 1,000 copies of The Great Wave were made at first, and museums around the world now hold copies of it.",
+    "claimIds": ["painters-04-c3", "painters-04-c9"]
+  },
+  "useIt": {
+    "text": "Girl with a Pearl Earring isn't really a portrait: it's a tronie, a painted head that wasn't meant to show a particular person.",
+    "claimIds": ["painters-04-c5"]
+  },
+  "recommend": {
+    "kind": "painting",
+    "title": "The Great Wave off Kanagawa",
+    "prompt": "Look for Mount Fuji behind the wave in The Great Wave off Kanagawa. How does Hokusai make such a famous mountain look so small?",
+    "claimIds": ["painters-04-c2", "painters-04-c3"]
+  },
+  "play": {
+    "type": "map",
+    "prompt": "Find the country where each masterpiece was made.",
+    "factIds": ["painters-04-f1", "painters-04-f2", "painters-04-f3", "painters-04-f4"]
+  },
+  "facts": [
+    {
+      "id": "painters-04-f1",
+      "claimIds": ["painters-04-c10", "painters-04-c1", "painters-04-c3"],
+      "recall": {
+        "question": "Which dark-blue pigment in Hokusai's series revolutionised Japanese prints?",
+        "answer": "Prussian blue",
+        "options": ["Prussian blue", "Ultramarine", "Indigo", "Cobalt blue"]
+      },
+      "map": {
+        "prompt": "Find the country where The Great Wave off Kanagawa was made.",
+        "featureId": "392",
+        "candidates": ["392", "156", "410", "704"]
+      }
+    },
+    {
+      "id": "painters-04-f2",
+      "claimIds": ["painters-04-c4", "painters-04-c5"],
+      "recall": {
+        "question": "Girl with a Pearl Earring is a tronie. What is a tronie?",
+        "answer": "A painted head not meant to be a portrait",
+        "options": ["A painted head not meant to be a portrait", "A portrait of a queen", "A painting of a city view", "A still life with jewellery"]
+      },
+      "map": {
+        "prompt": "Find the country of the Dutch Golden Age painter of Girl with a Pearl Earring.",
+        "featureId": "528",
+        "candidates": ["528", "056", "276", "250"]
+      }
+    },
+    {
+      "id": "painters-04-f3",
+      "claimIds": ["painters-04-c7"],
+      "recall": {
+        "question": "In which city do some believe the Mona Lisa was begun, in 1503 or 1504?",
+        "answer": "Florence",
+        "options": ["Florence", "Paris", "Rome", "Milan"]
+      },
+      "map": {
+        "prompt": "Find the country of Florence, where the Mona Lisa may have been begun.",
+        "featureId": "380",
+        "candidates": ["380", "250", "724", "040"]
+      }
+    },
+    {
+      "id": "painters-04-f4",
+      "claimIds": ["painters-04-c11", "painters-04-c8"],
+      "recall": {
+        "question": "Inspired by her country's popular culture, what style did Frida Kahlo use?",
+        "answer": "A naïve folk art style",
+        "options": ["A naïve folk art style", "Cubism", "Impressionism", "Ukiyo-e"]
+      },
+      "map": {
+        "prompt": "Find the home country of Frida Kahlo.",
+        "featureId": "484",
+        "candidates": ["484", "840", "170", "218"]
+      }
+    }
+  ],
+  "claims": [
+    {
+      "id": "painters-04-c1",
+      "text": "The Great Wave off Kanagawa is the first print in Thirty-six Views of Mount Fuji, a series in which Prussian blue revolutionised Japanese prints.",
+      "citation": {
+        "article": "The Great Wave off Kanagawa",
+        "oldid": 1386521305,
+        "url": "https://en.wikipedia.org/w/index.php?title=The_Great_Wave_off_Kanagawa&oldid=1386521305",
+        "quote": "The print is Hokusai's best-known work and the first in his series Thirty-six Views of Mount Fuji, in which the use of Prussian blue revolutionised Japanese prints."
+      }
+    },
+    {
+      "id": "painters-04-c10",
+      "text": "The Great Wave is a woodblock print by the Japanese ukiyo-e artist Hokusai, created in late 1831.",
+      "citation": {
+        "article": "The Great Wave off Kanagawa",
+        "oldid": 1386521305,
+        "url": "https://en.wikipedia.org/w/index.php?title=The_Great_Wave_off_Kanagawa&oldid=1386521305",
+        "quote": "is a woodblock print by the Japanese ukiyo-e artist Hokusai (1760–1849), created in late 1831 during the Edo period of Japanese history."
+      }
+    },
+    {
+      "id": "painters-04-c2",
+      "text": "The print shows three boats in a storm-tossed sea under a large cresting wave, with Mount Fuji in the background.",
+      "citation": {
+        "article": "The Great Wave off Kanagawa",
+        "oldid": 1386521305,
+        "url": "https://en.wikipedia.org/w/index.php?title=The_Great_Wave_off_Kanagawa&oldid=1386521305",
+        "quote": "The print depicts three boats moving through a storm-tossed sea, with a large, cresting wave forming a spiral in the centre over the boats and Mount Fuji in the background."
+      }
+    },
+    {
+      "id": "painters-04-c3",
+      "text": "About 1,000 copies of The Great Wave off Kanagawa were initially printed.",
+      "citation": {
+        "article": "The Great Wave off Kanagawa",
+        "oldid": 1386521305,
+        "url": "https://en.wikipedia.org/w/index.php?title=The_Great_Wave_off_Kanagawa&oldid=1386521305",
+        "quote": "About 1,000 copies of The Great Wave off Kanagawa were initially printed"
+      }
+    },
+    {
+      "id": "painters-04-c9",
+      "text": "Several museums throughout the world hold copies of The Great Wave.",
+      "citation": {
+        "article": "The Great Wave off Kanagawa",
+        "oldid": 1386521305,
+        "url": "https://en.wikipedia.org/w/index.php?title=The_Great_Wave_off_Kanagawa&oldid=1386521305",
+        "quote": "Several museums throughout the world hold copies of The Great Wave"
+      }
+    },
+    {
+      "id": "painters-04-c4",
+      "text": "Girl with a Pearl Earring is an oil painting by the Dutch Golden Age painter Johannes Vermeer, dated about 1665.",
+      "citation": {
+        "article": "Girl with a Pearl Earring",
+        "oldid": 1385031444,
+        "url": "https://en.wikipedia.org/w/index.php?title=Girl_with_a_Pearl_Earring&oldid=1385031444",
+        "quote": "is an oil painting by Dutch Golden Age painter Johannes Vermeer, dated c. 1665."
+      }
+    },
+    {
+      "id": "painters-04-c5",
+      "text": "The painting is a tronie, the Dutch 17th-century word for a head not meant to be a portrait.",
+      "citation": {
+        "article": "Girl with a Pearl Earring",
+        "oldid": 1385031444,
+        "url": "https://en.wikipedia.org/w/index.php?title=Girl_with_a_Pearl_Earring&oldid=1385031444",
+        "quote": "The painting is a tronie, the Dutch 17th-century description of a \"head\" that was not meant to be a portrait."
+      }
+    },
+    {
+      "id": "painters-04-c6",
+      "text": "The work has been in the Mauritshuis in The Hague since 1902.",
+      "citation": {
+        "article": "Girl with a Pearl Earring",
+        "oldid": 1385031444,
+        "url": "https://en.wikipedia.org/w/index.php?title=Girl_with_a_Pearl_Earring&oldid=1385031444",
+        "quote": "The work has been in the collection of the Mauritshuis in The Hague since 1902"
+      }
+    },
+    {
+      "id": "painters-04-c7",
+      "text": "Some believe the Mona Lisa was begun in 1503 or 1504 in Florence.",
+      "citation": {
+        "article": "Mona Lisa",
+        "oldid": 1384258052,
+        "url": "https://en.wikipedia.org/w/index.php?title=Mona_Lisa&oldid=1384258052",
+        "quote": "It is believed by some that the Mona Lisa was begun in 1503 or 1504 in Florence."
+      }
+    },
+    {
+      "id": "painters-04-c8",
+      "text": "Kahlo used a naïve folk art style inspired by her country's popular culture.",
+      "citation": {
+        "article": "Frida Kahlo",
+        "oldid": 1383366941,
+        "url": "https://en.wikipedia.org/w/index.php?title=Frida_Kahlo&oldid=1383366941",
+        "quote": "Inspired by the country's popular culture, she employed a naïve folk art style to explore questions of identity, postcolonialism, gender, class, and race in Mexican society"
+      }
+    },
+    {
+      "id": "painters-04-c11",
+      "text": "Frida Kahlo was a Mexican painter.",
+      "citation": {
+        "article": "Frida Kahlo",
+        "oldid": 1383366941,
+        "url": "https://en.wikipedia.org/w/index.php?title=Frida_Kahlo&oldid=1383366941",
+        "quote": "was a Mexican painter known for her many portraits, self-portraits, and works inspired by the nature and artifacts of Mexico."
+      }
+    }
+  ]
+}

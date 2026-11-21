@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "id": "painters-02",
+  "chapterId": "painters",
+  "order": 2,
+  "title": "Art movements in order",
+  "reviewed": false,
+  "interests": ["culture", "history"],
+  "host": {
+    "intro": "Five hundred years of art movements, and I've brought a ladder for the tall ones. I float, but the ladder makes me feel professional.",
+    "outro": "Every movement in its place! The gallery guard is thrilled. He can't see me, but I'm sure he's thrilled."
+  },
+  "teaser": { "question": "Which art movement got its name from a critic poking fun at a painting by Claude Monet?", "claimId": "painters-02-c6" },
+  "learn": [
+    {
+      "text": "The Renaissance was a European period and cultural movement at the end of the Middle Ages. It began in Florence. One proposed starting point is 1401, when Lorenzo Ghiberti and Filippo Brunelleschi competed to make the bronze doors of the Florence Baptistery. A key feature of Renaissance art was highly realistic linear perspective.",
+      "claimIds": ["painters-02-c1", "painters-02-c2", "painters-02-c11", "painters-02-c3"]
+    },
+    {
+      "text": "The Baroque style followed the Renaissance and flourished from the early 1600s until the 1750s, in painting, architecture, music, and other arts. Caravaggio was one of its influential painters.",
+      "claimIds": ["painters-02-c4", "painters-02-c5"]
+    },
+    {
+      "text": "Impressionism was a 19th-century movement known for visible brush strokes and an accurate depiction of changing light. Its name comes from Claude Monet's 1872 painting Impression, Sunrise, which the critic Louis Leroy mocked in a satirical review in 1874.",
+      "claimIds": ["painters-02-c6", "painters-02-c7", "painters-02-c8"],
+      "image": {
+        "file": "monet-impression-sunrise.jpg",
+        "alt": "Monet's Impression, Sunrise: a hazy harbour in blue-grey tones, small rowing boats in silhouette, and an orange sun reflected in the water in loose, visible brush strokes.",
+        "credit": {
+          "title": "Impression, Sunrise",
+          "artist": "Claude Monet",
+          "date": "1872",
+          "license": "Public domain",
+          "commonsUrl": "https://commons.wikimedia.org/wiki/File:Monet_-_Impression%2C_Sunrise.jpg"
+        }
+      }
+    },
+    {
+      "text": "Cubism was an early-20th-century movement that began in Paris, pioneered by Pablo Picasso and Georges Braque. In 1908 a critic wrote that Braque reduced everything to geometric schemas, to cubes.",
+      "claimIds": ["painters-02-c13", "painters-02-c9", "painters-02-c10"]
+    }
+  ],
+  "whyItMatters": {
+    "text": "Several movement names began as outside descriptions. Impressionism took its name from a critic's mocking review, which shows that a label meant as a put-down can stick for good.",
+    "claimIds": ["painters-02-c6"]
+  },
+  "useIt": {
+    "text": "Impressionism got its name from Monet's painting Impression, Sunrise, after a critic made fun of it in 1874.",
+    "claimIds": ["painters-02-c6"]
+  },
+  "recommend": {
+    "kind": "painting",
+    "title": "Impression, Sunrise",
+    "prompt": "A critic said Impression, Sunrise was a sketch at most. Look at it up close, then step back: at what distance does the scene come together for you?",
+    "claimIds": ["painters-02-c6", "painters-02-c12"]
+  },
+  "play": {
+    "type": "timeline",
+    "prompt": "Put these moments in art history in order, earliest first.",
+    "factIds": ["painters-02-f1", "painters-02-f2", "painters-02-f3", "painters-02-f4", "painters-02-f5"]
+  },
+  "facts": [
+    {
+      "id": "painters-02-f1",
+      "claimIds": ["painters-02-c2", "painters-02-c11"],
+      "recall": {
+        "question": "In which city did the Renaissance begin?",
+        "answer": "Florence",
+        "options": ["Florence", "Paris", "Rome", "Venice"]
+      },
+      "timeline": { "event": "Ghiberti and Brunelleschi compete for the Florence Baptistery doors", "year": 1401 }
+    },
+    {
+      "id": "painters-02-f2",
+      "claimIds": ["painters-02-c4", "painters-02-c5"],
+      "recall": {
+        "question": "Which painter was an influential painter of the Baroque era?",
+        "answer": "Caravaggio",
+        "options": ["Caravaggio", "Claude Monet", "Georges Braque", "Pablo Picasso"]
+      },
+      "timeline": { "event": "The Baroque style begins to flourish", "year": 1600, "yearLabel": "Early 1600s" }
+    },
+    {
+      "id": "painters-02-f3",
+      "claimIds": ["painters-02-c7"],
+      "recall": {
+        "question": "Who painted Impression, Sunrise in 1872?",
+        "answer": "Claude Monet",
+        "options": ["Claude Monet", "Caravaggio", "Georges Braque", "Vincent van Gogh"]
+      },
+      "timeline": { "event": "Claude Monet paints Impression, Sunrise", "year": 1872 }
+    },
+    {
+      "id": "painters-02-f4",
+      "claimIds": ["painters-02-c6"],
+      "recall": {
+        "question": "Which critic coined the name Impressionism in a satirical review in 1874?",
+        "answer": "Louis Leroy",
+        "options": ["Louis Leroy", "Louis Vauxcelles", "Filippo Brunelleschi", "Lorenzo Ghiberti"]
+      },
+      "timeline": { "event": "A critic's satirical review gives Impressionism its name", "year": 1874 }
+    },
+    {
+      "id": "painters-02-f5",
+      "claimIds": ["painters-02-c9", "painters-02-c10"],
+      "recall": {
+        "question": "Which two artists pioneered Cubism together?",
+        "answer": "Pablo Picasso and Georges Braque",
+        "options": ["Pablo Picasso and Georges Braque", "Claude Monet and Louis Leroy", "Ghiberti and Brunelleschi", "Caravaggio and Michelangelo"]
+      },
+      "timeline": { "event": "A critic says Braque reduces everything to cubes", "year": 1908 }
+    }
+  ],
+  "claims": [
+    {
+      "id": "painters-02-c1",
+      "text": "The Renaissance was a European period of history and cultural movement at the end of the Middle Ages.",
+      "citation": {
+        "article": "Renaissance",
+        "oldid": 1386940431,
+        "url": "https://en.wikipedia.org/w/index.php?title=Renaissance&oldid=1386940431",
+        "quote": "was a European period of history and cultural movement taking place at the end of the Middle Ages and the beginning of the Early modern era."
+      }
+    },
+    {
+      "id": "painters-02-c2",
+      "text": "The Renaissance began in Florence.",
+      "citation": {
+        "article": "Renaissance",
+        "oldid": 1386940431,
+        "url": "https://en.wikipedia.org/w/index.php?title=Renaissance&oldid=1386940431",
+        "quote": "The Renaissance began in Florence, one of the many states of Italy."
+      }
+    },
+    {
+      "id": "painters-02-c11",
+      "text": "One proposed starting point of the Renaissance is 1401, when Ghiberti and Brunelleschi competed for the Florence Baptistery doors.",
+      "citation": {
+        "article": "Renaissance",
+        "oldid": 1386940431,
+        "url": "https://en.wikipedia.org/w/index.php?title=Renaissance&oldid=1386940431",
+        "quote": "one proposed starting point is 1401, when the rival geniuses Lorenzo Ghiberti and Filippo Brunelleschi competed for the contract to build the bronze doors for the Baptistery of the Florence Cathedral"
+      }
+    },
+    {
+      "id": "painters-02-c3",
+      "text": "A distinguishing feature of Renaissance art was highly realistic linear perspective.",
+      "citation": {
+        "article": "Renaissance",
+        "oldid": 1386940431,
+        "url": "https://en.wikipedia.org/w/index.php?title=Renaissance&oldid=1386940431",
+        "quote": "One of the distinguishing features of Renaissance art was its development of highly realistic linear perspective."
+      }
+    },
+    {
+      "id": "painters-02-c4",
+      "text": "The Baroque is a Western style of the arts that flourished from the early 1600s until the 1750s, following Renaissance art.",
+      "citation": {
+        "article": "Baroque",
+        "oldid": 1386503244,
+        "url": "https://en.wikipedia.org/w/index.php?title=Baroque&oldid=1386503244",
+        "quote": "is a Western style of architecture, music, dance, painting, sculpture, poetry, and other arts that flourished from the early 1600s until the 1750s. It followed Renaissance art"
+      }
+    },
+    {
+      "id": "painters-02-c5",
+      "text": "Caravaggio was an influential painter of the Baroque era.",
+      "citation": {
+        "article": "Baroque",
+        "oldid": 1386503244,
+        "url": "https://en.wikipedia.org/w/index.php?title=Baroque&oldid=1386503244",
+        "quote": "Another influential painter of the Baroque era was Michelangelo Merisi da Caravaggio."
+      }
+    },
+    {
+      "id": "painters-02-c6",
+      "text": "The name Impressionism derives from Monet's Impression, Sunrise, which provoked the critic Louis Leroy to coin the term in a satirical 1874 review.",
+      "citation": {
+        "article": "Impressionism",
+        "oldid": 1385902559,
+        "url": "https://en.wikipedia.org/w/index.php?title=Impressionism&oldid=1385902559",
+        "quote": "The name of the style derives from the title of a Claude Monet work, Impression, Sunrise, which provoked the critic Louis Leroy to coin the term in a satirical 1874 review of the First Impressionist Exhibition"
+      }
+    },
+    {
+      "id": "painters-02-c7",
+      "text": "Impression, Sunrise is an 1872 oil painting by Claude Monet.",
+      "citation": {
+        "article": "Impressionism",
+        "oldid": 1385902559,
+        "url": "https://en.wikipedia.org/w/index.php?title=Impressionism&oldid=1385902559",
+        "quote": "Impression, Sunrise, an 1872 Claude Monet oil on canvas painting now housed at Musée Marmottan Monet in Paris."
+      }
+    },
+    {
+      "id": "painters-02-c8",
+      "text": "Impressionism was a 19th-century movement marked by visible brush strokes and an accurate depiction of changing light.",
+      "citation": {
+        "article": "Impressionism",
+        "oldid": 1385902559,
+        "url": "https://en.wikipedia.org/w/index.php?title=Impressionism&oldid=1385902559",
+        "quote": "Impressionism was a 19th-century art movement characterised by visible brush strokes, open composition, emphasis on accurate depiction of light in its changing qualities"
+      }
+    },
+    {
+      "id": "painters-02-c12",
+      "text": "Leroy's 1874 article satirically implied that the painting was, at most, a sketch.",
+      "citation": {
+        "article": "Impressionism",
+        "oldid": 1385902559,
+        "url": "https://en.wikipedia.org/w/index.php?title=Impressionism&oldid=1385902559",
+        "quote": "This painting became the source of the movement's name after Louis Leroy's 1874 article, \"The Exhibition of the Impressionists\", satirically implied that the painting was, at most, a sketch."
+      }
+    },
+    {
+      "id": "painters-02-c9",
+      "text": "Cubism was pioneered in partnership by Pablo Picasso and Georges Braque.",
+      "citation": {
+        "article": "Cubism",
+        "oldid": 1385530220,
+        "url": "https://en.wikipedia.org/w/index.php?title=Cubism&oldid=1385530220",
+        "quote": "The movement was pioneered in partnership by Pablo Picasso and Georges Braque"
+      }
+    },
+    {
+      "id": "painters-02-c13",
+      "text": "Cubism is an early-20th-century avant-garde art movement which began in Paris.",
+      "citation": {
+        "article": "Cubism",
+        "oldid": 1385530220,
+        "url": "https://en.wikipedia.org/w/index.php?title=Cubism&oldid=1385530220",
+        "quote": "Cubism is an early-20th-century avant-garde art movement which began in Paris."
+      }
+    },
+    {
+      "id": "painters-02-c10",
+      "text": "In 1908 the critic Louis Vauxcelles wrote that Braque reduced everything to geometric schemas, to cubes.",
+      "citation": {
+        "article": "Cubism",
+        "oldid": 1385530220,
+        "url": "https://en.wikipedia.org/w/index.php?title=Cubism&oldid=1385530220",
+        "quote": "In 1908, in his review of Georges Braque's exhibition at Kahnweiler's gallery, the critic Louis Vauxcelles called Braque a daring man who despises form, \"reducing everything, places and a figures and houses, to geometric schemas, to cubes\"."
+      }
+    }
+  ]
+}

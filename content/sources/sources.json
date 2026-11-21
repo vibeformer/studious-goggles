@@ -55,6 +55,13 @@
     "chars": 87178,
     "license": "CC BY-SA 4.0"
   },
+  "Baroque": {
+    "oldid": 1386503244,
+    "url": "https://en.wikipedia.org/w/index.php?title=Baroque&oldid=1386503244",
+    "fetchedAt": "2026-11-21T17:23:55.724Z",
+    "chars": 119765,
+    "license": "CC BY-SA 4.0"
+  },
   "Bicycle Thieves": {
     "oldid": 1386734324,
     "url": "https://en.wikipedia.org/w/index.php?title=Bicycle_Thieves&oldid=1386734324",
@@ -118,6 +125,13 @@
     "chars": 79864,
     "license": "CC BY-SA 4.0"
   },
+  "Claude Monet": {
+    "oldid": 1386788126,
+    "url": "https://en.wikipedia.org/w/index.php?title=Claude_Monet&oldid=1386788126",
+    "fetchedAt": "2026-11-21T17:26:21.181Z",
+    "chars": 69432,
+    "license": "CC BY-SA 4.0"
+  },
   "Cleopatra": {
     "oldid": 1386692018,
     "url": "https://en.wikipedia.org/w/index.php?title=Cleopatra&oldid=1386692018",
@@ -137,6 +151,13 @@
     "url": "https://en.wikipedia.org/w/index.php?title=Continent&oldid=1384970577",
     "fetchedAt": "2026-11-20T14:52:39.255Z",
     "chars": 41457,
+    "license": "CC BY-SA 4.0"
+  },
+  "Cubism": {
+    "oldid": 1385530220,
+    "url": "https://en.wikipedia.org/w/index.php?title=Cubism&oldid=1385530220",
+    "fetchedAt": "2026-11-21T17:25:24.965Z",
+    "chars": 87294,
     "license": "CC BY-SA 4.0"
   },
   "Don Quixote": {
@@ -174,6 +195,13 @@
     "chars": 22172,
     "license": "CC BY-SA 4.0"
   },
+  "Frida Kahlo": {
+    "oldid": 1383366941,
+    "url": "https://en.wikipedia.org/w/index.php?title=Frida_Kahlo&oldid=1383366941",
+    "fetchedAt": "2026-11-21T17:25:28.390Z",
+    "chars": 94742,
+    "license": "CC BY-SA 4.0"
+  },
   "Gabriel García Márquez": {
     "oldid": 1386349192,
     "url": "https://en.wikipedia.org/w/index.php?title=Gabriel_Garc%C3%ADa_M%C3%A1rquez&oldid=1386349192",
@@ -188,6 +216,13 @@
     "chars": 12022,
     "license": "CC BY-SA 4.0"
   },
+  "Girl with a Pearl Earring": {
+    "oldid": 1385031444,
+    "url": "https://en.wikipedia.org/w/index.php?title=Girl_with_a_Pearl_Earring&oldid=1385031444",
+    "fetchedAt": "2026-11-21T17:27:04.396Z",
+    "chars": 14032,
+    "license": "CC BY-SA 4.0"
+  },
   "Hamlet": {
     "oldid": 1386921103,
     "url": "https://en.wikipedia.org/w/index.php?title=Hamlet&oldid=1386921103",
@@ -200,6 +235,20 @@
     "url": "https://en.wikipedia.org/w/index.php?title=Hammurabi&oldid=1385863723",
     "fetchedAt": "2026-11-21T16:51:45.120Z",
     "chars": 76200,
+    "license": "CC BY-SA 4.0"
+  },
+  "Hokusai": {
+    "oldid": 1383583171,
+    "url": "https://en.wikipedia.org/w/index.php?title=Hokusai&oldid=1383583171",
+    "fetchedAt": "2026-11-21T17:26:47.212Z",
+    "chars": 29437,
+    "license": "CC BY-SA 4.0"
+  },
+  "Impressionism": {
+    "oldid": 1385902559,
+    "url": "https://en.wikipedia.org/w/index.php?title=Impressionism&oldid=1385902559",
+    "fetchedAt": "2026-11-21T17:24:43.495Z",
+    "chars": 68905,
     "license": "CC BY-SA 4.0"
   },
   "Inca Empire": {
@@ -272,6 +321,20 @@
     "chars": 66766,
     "license": "CC BY-SA 4.0"
   },
+  "Michelangelo": {
+    "oldid": 1386047915,
+    "url": "https://en.wikipedia.org/w/index.php?title=Michelangelo&oldid=1386047915",
+    "fetchedAt": "2026-11-21T17:27:55.433Z",
+    "chars": 56870,
+    "license": "CC BY-SA 4.0"
+  },
+  "Mona Lisa": {
+    "oldid": 1384258052,
+    "url": "https://en.wikipedia.org/w/index.php?title=Mona_Lisa&oldid=1384258052",
+    "fetchedAt": "2026-11-21T17:21:43.981Z",
+    "chars": 56433,
+    "license": "CC BY-SA 4.0"
+  },
   "Mongol Empire": {
     "oldid": 1384899925,
     "url": "https://en.wikipedia.org/w/index.php?title=Mongol_Empire&oldid=1384899925",
@@ -321,6 +384,13 @@
     "chars": 143132,
     "license": "CC BY-SA 4.0"
   },
+  "Pablo Picasso": {
+    "oldid": 1386432435,
+    "url": "https://en.wikipedia.org/w/index.php?title=Pablo_Picasso&oldid=1386432435",
+    "fetchedAt": "2026-11-21T17:26:24.792Z",
+    "chars": 77963,
+    "license": "CC BY-SA 4.0"
+  },
   "Pather Panchali": {
     "oldid": 1384399622,
     "url": "https://en.wikipedia.org/w/index.php?title=Pather_Panchali&oldid=1384399622",
@@ -354,6 +424,13 @@
     "url": "https://en.wikipedia.org/w/index.php?title=Rabindranath_Tagore&oldid=1383900540",
     "fetchedAt": "2026-11-21T17:12:38.914Z",
     "chars": 89753,
+    "license": "CC BY-SA 4.0"
+  },
+  "Renaissance": {
+    "oldid": 1386940431,
+    "url": "https://en.wikipedia.org/w/index.php?title=Renaissance&oldid=1386940431",
+    "fetchedAt": "2026-11-21T17:23:04.508Z",
+    "chars": 101577,
     "license": "CC BY-SA 4.0"
   },
   "Robinson projection": {
@@ -405,6 +482,13 @@
     "chars": 57120,
     "license": "CC BY-SA 4.0"
   },
+  "Sistine Chapel ceiling": {
+    "oldid": 1386869033,
+    "url": "https://en.wikipedia.org/w/index.php?title=Sistine_Chapel_ceiling&oldid=1386869033",
+    "fetchedAt": "2026-11-21T17:27:52.287Z",
+    "chars": 94058,
+    "license": "CC BY-SA 4.0"
+  },
   "Stanley Kubrick": {
     "oldid": 1385752321,
     "url": "https://en.wikipedia.org/w/index.php?title=Stanley_Kubrick&oldid=1385752321",
@@ -419,11 +503,25 @@
     "chars": 58353,
     "license": "CC BY-SA 4.0"
   },
+  "The Great Wave off Kanagawa": {
+    "oldid": 1386521305,
+    "url": "https://en.wikipedia.org/w/index.php?title=The_Great_Wave_off_Kanagawa&oldid=1386521305",
+    "fetchedAt": "2026-11-21T17:26:50.357Z",
+    "chars": 34744,
+    "license": "CC BY-SA 4.0"
+  },
   "The Jazz Singer": {
     "oldid": 1381206337,
     "url": "https://en.wikipedia.org/w/index.php?title=The_Jazz_Singer&oldid=1381206337",
     "fetchedAt": "2026-11-21T17:02:32.384Z",
     "chars": 50079,
+    "license": "CC BY-SA 4.0"
+  },
+  "The Starry Night": {
+    "oldid": 1386685067,
+    "url": "https://en.wikipedia.org/w/index.php?title=The_Starry_Night&oldid=1386685067",
+    "fetchedAt": "2026-11-21T17:22:15.723Z",
+    "chars": 40301,
     "license": "CC BY-SA 4.0"
   },
   "The Tale of Genji": {

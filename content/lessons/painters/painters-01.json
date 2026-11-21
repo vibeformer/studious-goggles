@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "id": "painters-01",
+  "chapterId": "painters",
+  "order": 1,
+  "title": "Paintings everyone mentions",
+  "reviewed": false,
+  "interests": ["culture"],
+  "host": {
+    "intro": "Volume five: the gallery! Please don't touch the paintings. I never do. I physically can't, which helps.",
+    "outro": "Two masterpieces down. I'd hang this lesson on the wall, but my nails go straight through the plaster."
+  },
+  "teaser": { "question": "Which famous painted portrait has no clearly visible eyebrows or eyelashes?", "claimId": "painters-01-c3" },
+  "learn": [
+    {
+      "text": "The Mona Lisa is a half-length portrait by the Italian artist Leonardo da Vinci. A record shows him painting a portrait of Lisa del Giocondo in 1503. The painting has normally hung in the Louvre in Paris since 1797, and in 1911 it was stolen from there. Look closely: she has no clearly visible eyebrows or eyelashes.",
+      "claimIds": ["painters-01-c1", "painters-01-c2", "painters-01-c4", "painters-01-c5", "painters-01-c3"],
+      "image": {
+        "file": "mona-lisa-by-leonardo-da-vinci-from-c2rmf-retouched.jpg",
+        "alt": "Leonardo da Vinci's Mona Lisa: a half-length portrait of a seated woman with folded hands and a faint smile, before a hazy landscape of winding paths and water.",
+        "credit": {
+          "title": "Mona Lisa",
+          "artist": "Leonardo da Vinci",
+          "date": "1503–1506",
+          "license": "Public domain",
+          "commonsUrl": "https://commons.wikimedia.org/wiki/File:Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg"
+        }
+      }
+    },
+    {
+      "text": "The Starry Night is an oil painting by the Dutch painter Vincent van Gogh from June 1889. It shows the view from his east-facing window at Saint-Rémy-de-Provence just before sunrise, with an imaginary village added. Since 1941 it has been at the Museum of Modern Art in New York City.",
+      "claimIds": ["painters-01-c6", "painters-01-c7"],
+      "image": {
+        "file": "van-gogh-starry-night-google-art-project.jpg",
+        "alt": "Van Gogh's The Starry Night: swirling blue night sky with a bright crescent moon and glowing stars above a small village, with a tall dark cypress in the foreground.",
+        "credit": {
+          "title": "The Starry Night",
+          "artist": "Vincent van Gogh",
+          "date": "1889",
+          "license": "Public domain",
+          "commonsUrl": "https://commons.wikimedia.org/wiki/File:Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg"
+        }
+      }
+    }
+  ],
+  "whyItMatters": {
+    "text": "Paintings can mix what the artist saw with what they imagined. Van Gogh painted a real view from his window but added a village that was not there.",
+    "claimIds": ["painters-01-c6"]
+  },
+  "useIt": {
+    "text": "The Mona Lisa was stolen from the Louvre in 1911, and it has no clearly visible eyebrows or eyelashes.",
+    "claimIds": ["painters-01-c3", "painters-01-c5"]
+  },
+  "recommend": {
+    "kind": "painting",
+    "title": "The Starry Night",
+    "prompt": "Van Gogh added an imaginary village to the view from his window. As you look at The Starry Night, which parts feel real to you, and which feel invented?",
+    "claimIds": ["painters-01-c6", "painters-01-c8"]
+  },
+  "play": {
+    "type": "recall",
+    "prompt": "Five questions about two famous paintings.",
+    "factIds": ["painters-01-f1", "painters-01-f2", "painters-01-f3", "painters-01-f4", "painters-01-f5"]
+  },
+  "facts": [
+    {
+      "id": "painters-01-f1",
+      "claimIds": ["painters-01-c1", "painters-01-c2", "painters-01-c3"],
+      "recall": {
+        "question": "Who painted the Mona Lisa?",
+        "answer": "Leonardo da Vinci",
+        "options": ["Leonardo da Vinci", "Michelangelo", "Vincent van Gogh", "Johannes Vermeer"]
+      },
+      "timeline": { "event": "Leonardo da Vinci is painting a portrait of Lisa del Giocondo", "year": 1503 }
+    },
+    {
+      "id": "painters-01-f2",
+      "claimIds": ["painters-01-c4"],
+      "recall": {
+        "question": "In which museum has the Mona Lisa normally been on display since 1797?",
+        "answer": "The Louvre",
+        "options": ["The Louvre", "The Uffizi", "The Prado", "The Museum of Modern Art"]
+      },
+      "timeline": { "event": "The Mona Lisa goes on display at the Louvre", "year": 1797 }
+    },
+    {
+      "id": "painters-01-f3",
+      "claimIds": ["painters-01-c5"],
+      "recall": {
+        "question": "In what year was the Mona Lisa stolen from the Louvre?",
+        "answer": "1911",
+        "options": ["1911", "1797", "1889", "1941"]
+      },
+      "timeline": { "event": "The Mona Lisa is stolen from the Louvre", "year": 1911 }
+    },
+    {
+      "id": "painters-01-f4",
+      "claimIds": ["painters-01-c6"],
+      "recall": {
+        "question": "Who painted The Starry Night in June 1889?",
+        "answer": "Vincent van Gogh",
+        "options": ["Vincent van Gogh", "Claude Monet", "Leonardo da Vinci", "Pablo Picasso"]
+      },
+      "timeline": { "event": "Vincent van Gogh paints The Starry Night", "year": 1889 }
+    },
+    {
+      "id": "painters-01-f5",
+      "claimIds": ["painters-01-c7"],
+      "recall": {
+        "question": "Which museum has held The Starry Night since 1941?",
+        "answer": "The Museum of Modern Art in New York",
+        "options": ["The Museum of Modern Art in New York", "The Louvre in Paris", "The Rijksmuseum in Amsterdam", "The National Gallery in London"]
+      },
+      "timeline": { "event": "The Starry Night joins the Museum of Modern Art", "year": 1941 }
+    }
+  ],
+  "claims": [
+    {
+      "id": "painters-01-c1",
+      "text": "The Mona Lisa is a half-length portrait painting by the Italian artist Leonardo da Vinci.",
+      "citation": {
+        "article": "Mona Lisa",
+        "oldid": 1384258052,
+        "url": "https://en.wikipedia.org/w/index.php?title=Mona_Lisa&oldid=1384258052",
+        "quote": "is a half-length portrait painting by the Italian artist Leonardo da Vinci."
+      }
+    },
+    {
+      "id": "painters-01-c2",
+      "text": "Leonardo da Vinci was painting the portrait of Lisa del Giocondo in 1503.",
+      "citation": {
+        "article": "Mona Lisa",
+        "oldid": 1384258052,
+        "url": "https://en.wikipedia.org/w/index.php?title=Mona_Lisa&oldid=1384258052",
+        "quote": "Leonardo da Vinci was painting, in 1503, the portrait of a Florentine lady by the name of Lisa del Giocondo."
+      }
+    },
+    {
+      "id": "painters-01-c3",
+      "text": "The Mona Lisa has no clearly visible eyebrows or eyelashes.",
+      "citation": {
+        "article": "Mona Lisa",
+        "oldid": 1384258052,
+        "url": "https://en.wikipedia.org/w/index.php?title=Mona_Lisa&oldid=1384258052",
+        "quote": "Mona Lisa has no clearly visible eyebrows or eyelashes, although Vasari describes the eyebrows in detail."
+      }
+    },
+    {
+      "id": "painters-01-c4",
+      "text": "The Mona Lisa has normally been on display at the Louvre in Paris since 1797.",
+      "citation": {
+        "article": "Mona Lisa",
+        "oldid": 1384258052,
+        "url": "https://en.wikipedia.org/w/index.php?title=Mona_Lisa&oldid=1384258052",
+        "quote": "It has normally been on display at the Louvre in Paris since 1797."
+      }
+    },
+    {
+      "id": "painters-01-c5",
+      "text": "On 21 August 1911 the painting was stolen from the Louvre.",
+      "citation": {
+        "article": "Mona Lisa",
+        "oldid": 1384258052,
+        "url": "https://en.wikipedia.org/w/index.php?title=Mona_Lisa&oldid=1384258052",
+        "quote": "On 21 August 1911, the painting was stolen from the Louvre."
+      }
+    },
+    {
+      "id": "painters-01-c6",
+      "text": "The Starry Night is an oil painting by the Dutch painter Vincent van Gogh, painted in June 1889, showing the view from his window at Saint-Rémy-de-Provence before sunrise with an imaginary village added.",
+      "citation": {
+        "article": "The Starry Night",
+        "oldid": 1386685067,
+        "url": "https://en.wikipedia.org/w/index.php?title=The_Starry_Night&oldid=1386685067",
+        "quote": "is an oil-on-canvas painting by the Dutch Post-Impressionist painter Vincent van Gogh. Painted in June 1889, it depicts the view from the east-facing window of his asylum room at Saint-Rémy-de-Provence, just before sunrise, with the addition of an imaginary village."
+      }
+    },
+    {
+      "id": "painters-01-c7",
+      "text": "The Starry Night has been in the collection of the Museum of Modern Art in New York City since 1941.",
+      "citation": {
+        "article": "The Starry Night",
+        "oldid": 1386685067,
+        "url": "https://en.wikipedia.org/w/index.php?title=The_Starry_Night&oldid=1386685067",
+        "quote": "It has been in the permanent collection of the Museum of Modern Art in New York City since 1941"
+      }
+    },
+    {
+      "id": "painters-01-c8",
+      "text": "The Starry Night was painted during the day in Van Gogh's ground-floor studio.",
+      "citation": {
+        "article": "The Starry Night",
+        "oldid": 1386685067,
+        "url": "https://en.wikipedia.org/w/index.php?title=The_Starry_Night&oldid=1386685067",
+        "quote": "Although The Starry Night was painted during the day in Van Gogh's ground-floor studio"
+      }
+    }
+  ]
+}
