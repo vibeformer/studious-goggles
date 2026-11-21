@@ -24,12 +24,12 @@ Each FEAT ticks its own tasks when they are done and verified.
 
 ## FEAT-003 PWA app
 
-- [ ] 15. Build storage and the app store.
-- [ ] 16. Build the app shell, styles, host, and router.
-- [ ] 17. Build the four games with DOM tests.
-- [ ] 18. Build the screens (home bookshelf, volume, level, session, credits).
-- [ ] 19. Build onboarding, settings, and the local/mock knock.
-- [ ] 20. Finish the PWA (service worker, manifest, icons, offline).
+- [x] 15. Build storage and the app store.
+- [x] 16. Build the app shell, styles, host, and router.
+- [x] 17. Build the four games with DOM tests.
+- [x] 18. Build the screens (home bookshelf, volume, level, session, credits).
+- [x] 19. Build onboarding, settings, and the local/mock knock.
+- [x] 20. Finish the PWA (service worker, manifest, icons, offline).
 
 ## FEAT-004 Content chapters 2–5 (+6 stretch)
 

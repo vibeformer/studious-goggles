@@ -38,6 +38,10 @@ export interface ChapterPack {
 }
 
 export const PACKS = import.meta.env.BASE_URL + 'packs/';
+/** Self-hosted public-domain artworks (public/art/commons/). */
+export const ART = import.meta.env.BASE_URL + 'art/commons/';
+
+export const imageUrl = (file: string): string => ART + file;
 
 async function getJson<T>(url: string): Promise<T> {
   const res = await fetch(url);

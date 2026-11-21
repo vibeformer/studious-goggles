@@ -20,7 +20,8 @@
     "content:fetch": "tsx scripts/content/fetch-sources.ts",
     "content:build": "tsx scripts/content/build-packs.ts",
     "content:image": "tsx scripts/content/fetch-image.ts",
-    "map:build": "tsx scripts/build-map.ts"
+    "map:build": "tsx scripts/build-map.ts",
+    "icons:build": "tsx scripts/build-icons.ts"
   },
   "dependencies": {
     "@block65/webcrypto-web-push": "^2.0.0",
@@ -38,6 +39,7 @@
     "@playwright/test": "1.65.1",
     "@preact/preset-vite": "^2.10.6",
     "@testing-library/preact": "^3.2.6",
+    "@testing-library/user-event": "^14.6.13",
     "@types/d3-geo": "^3.1.1",
     "@types/node": "^26.6.6",
     "@types/topojson-client": "^3.1.5",

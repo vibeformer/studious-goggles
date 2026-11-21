@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="t">
+  <title id="t">Mortimer Quill, the late encyclopedia salesman</title>
+  <rect width="512" height="512" rx="96" fill="#15121c"/>
+  <circle cx="256" cy="262" r="253.952" fill="#9fe3dc" fill-opacity="0.08"/>
+  <svg x="51.19999999999999" y="40.95999999999997" width="409.6" height="450.56000000000006" viewBox="0 0 200 220">
+  <ellipse cx="100" cy="208" rx="46" ry="7" fill="#9fe3dc" fill-opacity="0.18"/>
+  <path d="M60 100C60 64 78 46 100 46C122 46 140 64 140 100L140 166C140 176 133 181 127 175C121 169 115 183 107 185C99 187 97 173 89 177C81 181 77 197 66 192C56 187 63 174 60 164Z" fill="#eafaf7" stroke="#9fe3dc" stroke-width="3" class="host__body"/>
+  <path d="M74 52C74 22 126 22 126 52Z" fill="#2a1f33"/>
+  <rect x="74" y="43" width="52" height="7" fill="#e0b84f"/>
+  <ellipse cx="100" cy="53" rx="40" ry="6" fill="#2a1f33"/>
+  <ellipse cx="86" cy="86" rx="5" ry="7" fill="#15121c"/>
+  <ellipse cx="114" cy="86" rx="5" ry="7" fill="#15121c"/>
+  <circle cx="88" cy="83" r="1.6" fill="#ffffff"/>
+  <circle cx="116" cy="83" r="1.6" fill="#ffffff"/>
+  <circle cx="76" cy="101" r="6" fill="#f4a9a0" fill-opacity="0.55"/>
+  <circle cx="124" cy="101" r="6" fill="#f4a9a0" fill-opacity="0.55"/>
+  <path d="M85 101Q93 95 100 100Q107 95 115 101Q108 105 100 103Q92 105 85 101Z" fill="#6b4a2f"/>
+  <path d="M89 108Q100 118 111 108" fill="none" stroke="#15121c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M100 128L84 120L84 136ZM100 128L116 120L116 136Z" fill="#b8433f" stroke="#7a2a28" stroke-width="1.5" stroke-linejoin="round"/>
+  <circle cx="100" cy="128" r="4" fill="#e0b84f"/>
+  <path d="M138 126Q150 132 152 144" fill="none" stroke="#9fe3dc" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M138 126Q150 132 152 144" fill="none" stroke="#eafaf7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="152" cy="146" r="6.5" fill="#eafaf7" stroke="#9fe3dc" stroke-width="2.5"/>
+  <rect x="134" y="133" width="9" height="16" fill="#7a2f2a"/>
+  <rect x="144" y="130" width="9" height="19" fill="#2f4a6b"/>
+  <rect x="154" y="133" width="9" height="16" fill="#3f6b3a"/>
+  <rect x="164" y="135" width="8" height="14" fill="#7a5a2a"/>
+  <path d="M134 138h9M144 135h9M154 138h9M164 140h8" fill="none" stroke="#e0b84f" stroke-width="1.5"/>
+  <rect x="130" y="147" width="46" height="33" rx="5" fill="#3b2416" stroke="#e0b84f" stroke-width="2"/>
+  <rect x="149" y="159" width="8" height="6" rx="1" fill="#e0b84f"/>
+  <path d="M62 120Q44 108 46 88" fill="none" stroke="#9fe3dc" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" class="host__wave"/>
+  <path d="M62 120Q44 108 46 88" fill="none" stroke="#eafaf7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" class="host__wave"/>
+  <circle cx="46" cy="84" r="6.5" fill="#eafaf7" stroke="#9fe3dc" stroke-width="2.5" class="host__wave"/>
+
+  </svg>
+</svg>

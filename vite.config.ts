@@ -1,6 +1,8 @@
 import preact from '@preact/preset-vite';
 import { fileURLToPath } from 'node:url';
 import { defineConfig, loadEnv, type Plugin } from 'vite';
+import { VitePWA } from 'vite-plugin-pwa';
+import { imageGlobPatterns } from './scripts/precache-images.ts';
 import { brand } from './src/config/brand.ts';
 
 const escapeHtml = (s: string): string =>
@@ -22,6 +24,7 @@ function brandHtml(pushApiUrl: string | undefined): Plugin {
     hostName: brand.hostName,
     tagline: brand.tagline,
     courseName: brand.courseName,
+    themeColor: brand.themeColor,
   };
   const pushOrigin = originOf(pushApiUrl);
   const csp = [
@@ -54,11 +57,44 @@ function brandHtml(pushApiUrl: string | undefined): Plugin {
   };
 }
 
+/** The installable app: the manifest comes from brand.ts; the SW is src/sw.ts (precache + knocks). */
+function pwa(): Plugin[] {
+  return VitePWA({
+    strategies: 'injectManifest',
+    srcDir: 'src',
+    filename: 'sw.ts',
+    injectRegister: false,
+    // The icons are already precached by the glob below; listing them twice adds duplicate entries.
+    includeManifestIcons: false,
+    manifest: {
+      name: brand.productName,
+      short_name: brand.shortName,
+      description: brand.tagline,
+      start_url: 'app/',
+      scope: './',
+      display: 'standalone',
+      background_color: brand.themeColor,
+      theme_color: brand.themeColor,
+      icons: [
+        { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+        { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' },
+        { src: 'icons/maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+        { src: 'icons/icon.svg', sizes: 'any', type: 'image/svg+xml' },
+      ],
+    },
+    injectManifest: {
+      // The app shell, the content packs, the lazy map chunk, the icons, and the artworks of shipped chapters.
+      globPatterns: ['**/*.{js,css,html,svg,png,json,webmanifest}', ...imageGlobPatterns(fileURLToPath(new URL('./public/packs', import.meta.url)))],
+      maximumFileSizeToCacheInBytes: 5_000_000,
+    },
+  });
+}
+
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), 'VITE_');
   return {
     base: process.env.BASE_PATH ?? '/',
-    plugins: [preact(), brandHtml(env.VITE_PUSH_API_URL)],
+    plugins: [preact(), brandHtml(env.VITE_PUSH_API_URL), pwa()],
     build: {
       rollupOptions: {
         input: {

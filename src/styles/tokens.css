@@ -1,0 +1,32 @@
+/* Haunted-library design tokens. System fonts only; every text pair meets WCAG AA. */
+:root {
+  --bg: #15121c;
+  --surface: #221b2b;
+  --surface-2: #2c2338;
+  --text: #f2e8d5;
+  --muted: #c9bba3;
+  --gold: #e0b84f;
+  --gold-soft: #f0d58c;
+  --leather: #3b2416;
+  --leather-2: #4a2e1c;
+  --ghost: #9fe3dc;
+  --ok: #9fe3dc;
+  --miss: #f4b4a8;
+  --danger: #8f2d2a;
+  --ink: #15121c;
+  --focus: 3px solid var(--gold);
+
+  --font-heading: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+  --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+
+  --radius: 12px;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2.5rem;
+  --tap: 44px;
+  --measure: 42rem;
+
+  color-scheme: dark;
+}

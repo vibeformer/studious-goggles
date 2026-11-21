@@ -1,14 +1,10 @@
+import '../styles/tokens.css';
+import '../styles/app.css';
 import { render } from 'preact';
-import { brand } from '../config/brand';
+import { registerSW } from 'virtual:pwa-register';
+import { App } from './App';
 
-function Placeholder() {
-  return (
-    <main>
-      <h1>{brand.productName}</h1>
-      <p>{brand.tagline}</p>
-    </main>
-  );
-}
+registerSW({ immediate: true });
 
 const root = document.getElementById('app');
-if (root) render(<Placeholder />, root);
+if (root) render(<App />, root);

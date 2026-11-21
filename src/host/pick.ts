@@ -40,11 +40,13 @@ export interface Knock {
 /**
  * The notification text for a knock. 'knock' is the on-demand "Hear a knock now";
  * 'daily' picks the done-today line or the tier for how long the user has been away.
+ * With a teaser (the next level's question), the host line becomes the title and the question the body.
  */
 export function composeKnock(input: {
   daysAway: number;
   goalDoneToday: boolean;
   nextLevelTitle: string | null;
+  teaser?: string | null;
   seed: number;
   recent: readonly string[];
   kind: KnockKind;
@@ -52,9 +54,7 @@ export function composeKnock(input: {
   const category: LineCategory =
     input.kind === 'knock' ? 'knockNow' : input.goalDoneToday ? 'knock.doneToday' : `knock.${knockTier(input.daysAway)}`;
   const line = pickLine(category, input.seed, input.recent);
-  return {
-    title: `${brand.hostName} is at your door`,
-    body: fillLine(line.text, { level: input.nextLevelTitle }),
-    lineId: line.id,
-  };
+  const text = fillLine(line.text, { level: input.nextLevelTitle });
+  if (input.teaser) return { title: text, body: input.teaser, lineId: line.id };
+  return { title: `${brand.hostName} is at your door`, body: text, lineId: line.id };
 }

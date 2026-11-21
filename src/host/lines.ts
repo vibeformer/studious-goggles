@@ -27,6 +27,7 @@ export const LINE_CATEGORIES = [
   'knock.doneToday',
   'knockNow',
   'onboarding',
+  'list.nudge',
 ] as const;
 
 export type LineCategory = (typeof LINE_CATEGORIES)[number];
@@ -61,6 +62,7 @@ export const MIN_LINES: Record<LineCategory, number> = {
   'knock.doneToday': 6,
   knockNow: 6,
   onboarding: 6,
+  'list.nudge': 6,
 };
 
 const BANK: Record<LineCategory, readonly string[]> = {
@@ -290,6 +292,14 @@ const BANK: Record<LineCategory, readonly string[]> = {
     "I'll knock once a day, never during your quiet hours. Ghost's honour.",
     'Five minutes a day: learn something, play with it, and use it in conversation.',
     "That's everything. Let's open your first volume together.",
+  ],
+  'list.nudge': [
+    "Something on your list has waited a few days. It's very patient. It learned from me.",
+    "A title on your list is gathering dust. I'd dust it, but my duster goes straight through.",
+    'Psst. Your list is still holding a seat for something good. No rush. Ghosts are expert waiters.',
+    'I peeked at your list. One title is politely holding its place in the queue.',
+    "A title on your list asked me to say hello. It's in no hurry, and neither am I.",
+    "Whenever you have a free evening, your list has a suggestion ready. I'll keep it cool for you.",
   ],
 };
 
