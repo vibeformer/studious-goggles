@@ -3,8 +3,9 @@
  * knocks, "Knock now" with its fallbacks, and the delete-my-data flow.
  * A failed knock never breaks the app: server knock -> local service-worker knock -> in-app knock.
  */
+import { runtime } from '../config/runtime';
 import type { Profile } from '../storage/db';
-import { PushUnavailable, postToServiceWorker, type PushApi, type SwPoster } from './api';
+import { NoServiceWorker, PushUnavailable, postToServiceWorker, type PushApi, type Registration, type SwPoster } from './api';
 
 export const IOS_GUIDANCE =
   'On iPhone or iPad, daily knocks work after you add this app to your Home Screen (Share → Add to Home Screen) on iOS 16.4 or later. Then open it from the Home Screen and turn knocks on.';
@@ -54,12 +55,48 @@ export function knockSupport(env: PushEnv): KnockSupport {
 
 export type Permission = 'granted' | 'denied' | 'default';
 
+/** Returns the browser's push subscription (real mode only). */
+export type Subscriber = () => Promise<PushSubscriptionJSON>;
+
 export interface ClientDeps {
   env?: PushEnv;
   permission?: () => Permission;
   requestPermission?: () => Promise<Permission>;
   postLocal?: SwPoster;
   randomId?: () => string;
+  subscribe?: Subscriber;
+}
+
+/** Decodes base64url (the VAPID public key) for `applicationServerKey`. */
+export function base64UrlToBytes(s: string): Uint8Array<ArrayBuffer> {
+  const b64 = s.replace(/-/g, '+').replace(/_/g, '/').replace(/=+$/, '');
+  const bin = atob(b64 + '='.repeat((4 - (b64.length % 4)) % 4));
+  const out = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+  return out;
+}
+
+/**
+ * The push subscription for this app: the existing one, or a new one for the build's VAPID key.
+ * Needs notification permission already granted.
+ */
+export async function subscribePush(vapidKey: string | null = runtime.vapidPublicKey): Promise<PushSubscriptionJSON> {
+  if (!vapidKey) throw new Error('This build has no VAPID public key');
+  const sw = typeof navigator !== 'undefined' ? navigator.serviceWorker : undefined;
+  const found = await sw?.getRegistration();
+  if (!sw || !found) throw new NoServiceWorker();
+  // A first visit may still be installing the service worker; subscribing needs an active one.
+  const reg = found.active ? found : await sw.ready;
+  const sub =
+    (await reg.pushManager.getSubscription()) ??
+    (await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: base64UrlToBytes(vapidKey) }));
+  return sub.toJSON();
+}
+
+/** What the server needs: in real mode, with the push subscription; otherwise without one. */
+async function registrationFor(api: PushApi, id: string, profile: Profile, subscribe: Subscriber = () => subscribePush()): Promise<Registration> {
+  const subscription = api.mode === 'real' ? await subscribe() : null;
+  return { id, subscription, reminderTime: profile.reminderTime, timeZone: profile.timeZone, quietHours: profile.quiet };
 }
 
 const currentPermission = (): Permission => (typeof Notification !== 'undefined' ? Notification.permission : 'denied');
@@ -77,14 +114,15 @@ export type EnableResult =
 
 /** Call only from a user gesture: it may show the browser's permission prompt. */
 export async function enableKnocks(api: PushApi, profile: Profile, deps: ClientDeps = {}): Promise<EnableResult> {
-  const support = knockSupport(deps.env ?? detectEnv());
+  const env = deps.env ?? detectEnv();
+  const support = knockSupport(env);
   if (support !== 'ok') return { status: support };
+  if (api.mode === 'real' && !env.hasPushManager) return { status: 'unsupported' };
   const permission = await (deps.requestPermission ?? askPermission)();
   if (permission !== 'granted') return { status: 'denied' };
   const anonId = profile.anonId ?? (deps.randomId ?? (() => crypto.randomUUID()))();
   try {
-    // Real push subscriptions (pushManager.subscribe) arrive with the Worker in FEAT-005.
-    await api.register({ id: anonId, subscription: null, reminderTime: profile.reminderTime, timeZone: profile.timeZone, quietHours: profile.quiet });
+    await api.register(await registrationFor(api, anonId, profile, deps.subscribe));
     return { status: 'enabled', anonId };
   } catch (e) {
     if (e instanceof PushUnavailable) return { status: 'local-only' };
@@ -93,10 +131,10 @@ export async function enableKnocks(api: PushApi, profile: Profile, deps: ClientD
 }
 
 /** Re-sends the reminder settings (after a change of time, quiet hours, or time zone). */
-export async function updateKnocks(api: PushApi, profile: Profile): Promise<void> {
+export async function updateKnocks(api: PushApi, profile: Profile, deps: Pick<ClientDeps, 'subscribe'> = {}): Promise<void> {
   if (!profile.knocksEnabled || !profile.anonId) return;
   try {
-    await api.register({ id: profile.anonId, subscription: null, reminderTime: profile.reminderTime, timeZone: profile.timeZone, quietHours: profile.quiet });
+    await api.register(await registrationFor(api, profile.anonId, profile, deps.subscribe));
   } catch {
     // Local knocks still work; the next change or app start retries.
   }

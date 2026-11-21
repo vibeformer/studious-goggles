@@ -1,9 +1,10 @@
 /**
  * Service worker: precaches the app shell, packs, map chunk, icons, and lesson artworks for
- * offline use, and shows knocks. FEAT-005 adds the `push` listener for server knocks.
+ * offline use, and shows knocks: local and mock ones (messages) and server ones (push).
  */
 import { clientsClaim } from 'workbox-core';
 import { cleanupOutdatedCaches, matchPrecache, precacheAndRoute } from 'workbox-precaching';
+import { brand } from './config/brand';
 import type { ChapterPack, CoursePack } from './content/loader';
 import type { KnockKind } from './host/pick';
 import { showKnock, type KnockContent, type KnockMessage } from './sw-knock';
@@ -57,6 +58,22 @@ self.addEventListener('message', (event) => {
   const data = event.data as { type?: unknown; kind?: unknown } | null;
   if (data?.type !== 'mock-push' && data?.type !== 'local-knock') return;
   event.waitUntil(knock(data.kind === 'daily' ? 'daily' : 'knock'));
+});
+
+// Server knocks carry only {v:1, kind}; the line comes from local progress. Every push shows a notification.
+self.addEventListener('push', (event) => {
+  let kind: KnockKind = 'daily';
+  try {
+    const data = event.data?.json() as { v?: unknown; kind?: unknown } | null | undefined;
+    if (data?.kind === 'knock') kind = 'knock';
+  } catch {
+    // Not JSON: treat it as the daily knock.
+  }
+  event.waitUntil(
+    knock(kind).catch(() =>
+      self.registration.showNotification(brand.productName, { body: 'Knock knock. Your five-minute lesson is at the door.', tag: 'knock', icon: scoped('icons/icon-192.png'), data: { url: scoped('app/#/session') } }),
+    ),
+  );
 });
 
 self.addEventListener('notificationclick', (event) => {

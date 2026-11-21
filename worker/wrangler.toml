@@ -1,0 +1,32 @@
+# Daily-knock push Worker for the Workers Free plan with D1 Free.
+# Build check (no login): npm run worker:build. Deploying is a manual step for the owner.
+name = "knock-and-know-push"
+main = "src/index.ts"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+[triggers]
+# Every 15 minutes: 96 runs a day. Reminder times are on the quarter hour.
+crons = ["*/15 * * * *"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "knock-and-know"
+# Replace with the id printed by `npx wrangler d1 create knock-and-know`.
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
+migrations_dir = "migrations"
+
+[vars]
+# Exact origins allowed to call the API, comma separated. Add your static site origin
+# (for example https://<your-project>.pages.dev or https://<user>.github.io).
+ALLOWED_ORIGINS = "http://localhost:5173,http://localhost:4173"
+# The public key printed by `npm run vapid:generate` (base64url). The private key is a secret,
+# set only with `npx wrangler secret put VAPID_PRIVATE_KEY --config worker/wrangler.toml`
+# (or, for wrangler dev, in the gitignored worker/.dev.vars).
+VAPID_PUBLIC_KEY = ""
+# An https URL that identifies the sender to the push services (no email address needed).
+VAPID_SUBJECT = "https://<your-project>.pages.dev"
+# Pushes per cron run. The free plan allows 50 subrequests and 10 ms CPU per invocation.
+CRON_BATCH_SIZE = "20"
+# "real" sends Web Push; "mock" logs the pushes instead (for wrangler dev).
+PUSH_MODE = "real"

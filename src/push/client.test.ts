@@ -1,7 +1,7 @@
 import { describe, expect, it, vi } from 'vitest';
 import { defaultProfile, type Profile } from '../storage/db';
-import { MOCK_PUSH_KEY, MockPushApi, OffPushApi, type PushApi } from './api';
-import { deleteMyData, enableKnocks, iosNeedsInstall, knockNow, knockSupport, type PushEnv } from './client';
+import { HttpPushApi, MOCK_PUSH_KEY, MockPushApi, OffPushApi, PushHttpError, createPushApi, type FetchLike, type PushApi } from './api';
+import { base64UrlToBytes, deleteMyData, enableKnocks, iosNeedsInstall, knockNow, knockSupport, updateKnocks, type PushEnv } from './client';
 
 const UA = {
   iphone: 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.4 Mobile/15E148 Safari/604.1',
@@ -142,5 +142,131 @@ describe('deleteMyData', () => {
     expect(wipe).not.toHaveBeenCalled();
     await deleteMyData(api, profile({ anonId: 'id-1' }), wipe, { force: true });
     expect(wipe).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe('HttpPushApi (real mode)', () => {
+  const API = 'https://push.example.workers.dev/';
+  const ID = '3b241101-e2bb-4255-8caf-4136c566a962';
+  const SUB: PushSubscriptionJSON = {
+    endpoint: 'https://fcm.googleapis.com/fcm/send/abc',
+    expirationTime: null,
+    keys: { p256dh: 'BPublicKey', auth: 'authSecret' },
+  };
+
+  function recorder(status = 204) {
+    const calls: { url: string; init: RequestInit }[] = [];
+    const fetchImpl: FetchLike = async (url, init) => {
+      calls.push({ url, init });
+      return new Response(null, { status });
+    };
+    return { calls, fetchImpl };
+  }
+
+  it('register PUTs the subscription and schedule as JSON, without credentials', async () => {
+    const { calls, fetchImpl } = recorder(204);
+    await new HttpPushApi(API, fetchImpl).register({ id: ID, subscription: SUB, reminderTime: '08:30', timeZone: 'Europe/London', quietHours: { start: '21:00', end: '08:00' } });
+    expect(calls).toHaveLength(1);
+    const { url, init } = calls[0];
+    expect(url).toBe(`https://push.example.workers.dev/v1/subscriptions/${ID}`);
+    expect(init.method).toBe('PUT');
+    expect(init.headers).toEqual({ 'content-type': 'application/json' });
+    expect(init.credentials).toBe('omit');
+    expect(init.signal).toBeInstanceOf(AbortSignal);
+    // Only what the server stores: no expirationTime, no progress.
+    expect(JSON.parse(init.body as string)).toEqual({
+      endpoint: SUB.endpoint,
+      keys: SUB.keys,
+      reminderTime: '08:30',
+      timeZone: 'Europe/London',
+      quietHours: { start: '21:00', end: '08:00' },
+    });
+  });
+
+  it('register refuses without a push subscription, and throws on a server error', async () => {
+    const { calls, fetchImpl } = recorder(400);
+    const api = new HttpPushApi(API, fetchImpl);
+    await expect(api.register({ id: ID, subscription: null, reminderTime: '08:30', timeZone: 'UTC', quietHours: null })).rejects.toThrow('No push subscription');
+    expect(calls).toHaveLength(0);
+    await expect(api.register({ id: ID, subscription: SUB, reminderTime: '08:30', timeZone: 'UTC', quietHours: null })).rejects.toBeInstanceOf(PushHttpError);
+  });
+
+  it('remove DELETEs the record and treats 404 as already gone', async () => {
+    const ok = recorder(204);
+    await new HttpPushApi(API, ok.fetchImpl).remove(ID);
+    expect(ok.calls[0]).toMatchObject({ url: `https://push.example.workers.dev/v1/subscriptions/${ID}`, init: { method: 'DELETE', body: undefined } });
+    await expect(new HttpPushApi(API, recorder(404).fetchImpl).remove(ID)).resolves.toBeUndefined();
+    await expect(new HttpPushApi(API, recorder(503).fetchImpl).remove(ID)).rejects.toBeInstanceOf(PushHttpError);
+  });
+
+  it('knockNow POSTs to /knock and reports a sent knock on 202', async () => {
+    const { calls, fetchImpl } = recorder(202);
+    expect(await new HttpPushApi(API, fetchImpl).knockNow(ID)).toBe('sent');
+    expect(calls[0]).toMatchObject({ url: `https://push.example.workers.dev/v1/subscriptions/${ID}/knock`, init: { method: 'POST' } });
+  });
+
+  it.each([
+    ['rate limited (429)', async () => new Response(null, { status: 429 })],
+    ['subscription expired (410)', async () => new Response(null, { status: 410 })],
+    ['offline', async () => Promise.reject(new TypeError('Failed to fetch'))],
+  ])('a failed server knock (%s) falls back to a local knock', async (_name, impl) => {
+    const postLocal = vi.fn(async () => {});
+    const api = new HttpPushApi(API, impl as FetchLike);
+    expect(await knockNow(api, profile({ knocksEnabled: true, anonId: ID }), { permission: () => 'granted', postLocal })).toBe('local');
+    expect(postLocal).toHaveBeenCalledWith({ type: 'local-knock', kind: 'knock' });
+  });
+
+  it('aborts a request after the 10 s timeout, which also falls back to a local knock', async () => {
+    vi.useFakeTimers();
+    try {
+      const hang: FetchLike = (_url, init) =>
+        new Promise((_resolve, reject) => init.signal?.addEventListener('abort', () => reject(new DOMException('Aborted', 'AbortError'))));
+      const postLocal = vi.fn(async () => {});
+      const via = knockNow(new HttpPushApi(API, hang), profile({ knocksEnabled: true, anonId: ID }), { permission: () => 'granted', postLocal });
+      await vi.advanceTimersByTimeAsync(9_999);
+      expect(postLocal).not.toHaveBeenCalled();
+      await vi.advanceTimersByTimeAsync(1);
+      expect(await via).toBe('local');
+    } finally {
+      vi.useRealTimers();
+    }
+  });
+
+  it('enableKnocks subscribes to push and registers the subscription', async () => {
+    const { calls, fetchImpl } = recorder(204);
+    const subscribe = vi.fn(async () => SUB);
+    const r = await enableKnocks(new HttpPushApi(API, fetchImpl), profile(), { env: env({}), requestPermission: async () => 'granted', randomId: () => ID, subscribe });
+    expect(r).toEqual({ status: 'enabled', anonId: ID });
+    expect(subscribe).toHaveBeenCalledTimes(1);
+    expect(JSON.parse(calls[0].init.body as string)).toMatchObject({ endpoint: SUB.endpoint, timeZone: 'Europe/London' });
+  });
+
+  it('enableKnocks reports an error when subscribing fails, and unsupported without PushManager', async () => {
+    const api = new HttpPushApi(API, recorder(204).fetchImpl);
+    const failing = async () => {
+      throw new Error('push service unavailable');
+    };
+    expect(await enableKnocks(api, profile(), { env: env({}), requestPermission: async () => 'granted', subscribe: failing })).toEqual({ status: 'error', message: 'push service unavailable' });
+    const requestPermission = vi.fn(async () => 'granted' as const);
+    expect(await enableKnocks(api, profile(), { env: env({ hasPushManager: false }), requestPermission })).toEqual({ status: 'unsupported' });
+    expect(requestPermission).not.toHaveBeenCalled();
+  });
+
+  it('updateKnocks re-registers with the current subscription (for example after a time zone change)', async () => {
+    const { calls, fetchImpl } = recorder(204);
+    await updateKnocks(new HttpPushApi(API, fetchImpl), profile({ knocksEnabled: true, anonId: ID, timeZone: 'Asia/Tokyo' }), { subscribe: async () => SUB });
+    expect(calls[0].init.method).toBe('PUT');
+    expect(JSON.parse(calls[0].init.body as string)).toMatchObject({ endpoint: SUB.endpoint, timeZone: 'Asia/Tokyo' });
+  });
+
+  it('createPushApi picks the Worker in real mode', () => {
+    expect(createPushApi('real', API).mode).toBe('real');
+    expect(createPushApi('real', null).mode).toBe('off');
+    expect(createPushApi('off').mode).toBe('off');
+  });
+
+  it('decodes the base64url VAPID key for applicationServerKey', () => {
+    const bytes = Uint8Array.from({ length: 65 }, (_, i) => (i * 37) % 256);
+    expect(base64UrlToBytes(Buffer.from(bytes).toString('base64url'))).toEqual(bytes);
   });
 });

@@ -22,6 +22,7 @@
     "tests/**/*.ts",
     "e2e/**/*.ts",
     "worker/test/**/*.ts",
+    "worker/scripts/**/*.ts",
     "src/**/*.test.ts",
     "src/**/*.test.tsx",
     "*.config.ts"

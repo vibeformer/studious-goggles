@@ -124,7 +124,7 @@ export function StoreProvider(props: {
   loadContent?: () => Promise<AppContent>;
 }) {
   const clock = props.clock ?? systemClock;
-  const [api] = useState<PushApi>(() => props.api ?? createPushApi(runtime.pushMode));
+  const [api] = useState<PushApi>(() => props.api ?? createPushApi(runtime.pushMode, runtime.pushApiUrl));
   const loadContent = props.loadContent ?? fetchContent;
   const [status, setStatus] = useState<Store['status']>('loading');
   const [error, setError] = useState<string | null>(null);

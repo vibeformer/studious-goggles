@@ -21,7 +21,11 @@
     "content:build": "tsx scripts/content/build-packs.ts",
     "content:image": "tsx scripts/content/fetch-image.ts",
     "map:build": "tsx scripts/build-map.ts",
-    "icons:build": "tsx scripts/build-icons.ts"
+    "icons:build": "tsx scripts/build-icons.ts",
+    "worker:build": "wrangler deploy --dry-run --cwd worker --outdir dist",
+    "worker:dev": "wrangler dev --config worker/wrangler.toml",
+    "vapid:generate": "tsx worker/scripts/generate-vapid.ts",
+    "check": "npm run lint && npm run typecheck && npm test && npm run factcheck && npm run build && npm run worker:build"
   },
   "dependencies": {
     "@block65/webcrypto-web-push": "^2.0.0",

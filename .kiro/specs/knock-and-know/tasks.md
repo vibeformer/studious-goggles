@@ -40,9 +40,9 @@ Each FEAT ticks its own tasks when they are done and verified.
 
 ## FEAT-005 Daily knock via Web Push
 
-- [ ] 25. Build the Worker.
-- [ ] 26. Write the Worker tests.
-- [ ] 27. Build the client real-push path.
+- [x] 25. Build the Worker.
+- [x] 26. Write the Worker tests.
+- [x] 27. Build the client real-push path.
 
 ## FEAT-006 Pricing, landing, E2E, docs
 

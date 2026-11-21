@@ -3,6 +3,7 @@ import { PRICING_URL, navigate, routes } from '../../app/router';
 import { useStore } from '../../app/store';
 import type { Interest } from '../../content/schema';
 import { deleteMyData, detectEnv, disableKnocks, enableKnocks, knockSupport, updateKnocks, IOS_GUIDANCE } from '../../push/client';
+import { effectiveReminderMinute, formatHHMM } from '../../shared/time';
 import type { Profile } from '../../storage/db';
 import { speechSupported } from '../host/speech';
 import { Button } from '../components/Button';
@@ -13,6 +14,12 @@ import { LiveRegion } from '../components/LiveRegion';
 import { StepHeading } from '../components/StepHeading';
 import { TimeSelect } from '../components/TimeSelect';
 import { enableMessage } from './Onboarding';
+
+/** "Daily knock at 08:30, Europe/London, quiet 21:00–08:00." (the time the knock really comes, after quiet hours). */
+export function knockSchedule(p: Pick<Profile, 'reminderTime' | 'timeZone' | 'quiet'>): string {
+  const at = formatHHMM(effectiveReminderMinute(p.reminderTime, p.quiet));
+  return `Daily knock at ${at}, ${p.timeZone}${p.quiet ? `, quiet ${p.quiet.start}–${p.quiet.end}` : ''}.`;
+}
 
 export function SettingsScreen() {
   const store = useStore();
@@ -106,7 +113,7 @@ export function SettingsScreen() {
 
       <section class="card" aria-labelledby="knocks-title">
         <h2 id="knocks-title">Daily knocks</h2>
-        <p>{profile.knocksEnabled ? 'Daily knocks are on.' : 'Daily knocks are off.'}</p>
+        <p data-testid="knock-schedule">{profile.knocksEnabled ? knockSchedule(profile) : 'Daily knocks are off.'}</p>
         {support === 'ios-install' && !profile.knocksEnabled ? (
           <p class="note">{IOS_GUIDANCE}</p>
         ) : profile.knocksEnabled ? (
