@@ -17,7 +17,8 @@ Each day is one loop:
 A streak with freezes rewards showing up. Progress stays on the device. The first course, World Foundations, ships five volumes:
 maps, kings and queens, classic films, writers and poets, and painters, plus a "My list" of classics to watch and read.
 
-It costs $0 to run: a static site, plus one Cloudflare Worker and one D1 database on the free plans. There are no accounts, no
+It costs $0 to run: a static site on GitHub Pages, plus (optionally, for the scheduled daily knock) one Cloudflare Worker
+and one D1 database on the free plans. There are no accounts, no
 analytics, and no runtime AI.
 
 The names (product, host, course, tagline) live only in `src/config/brand.ts`. HTML pages use `{{productName}}`-style tokens.
@@ -107,9 +108,38 @@ write packs while there are errors.
 - [ ] No third-party marks, film stills, posters, covers, lyrics, or spoilers.
 - [ ] The tone is kind: no shaming, and the host's jokes are about himself.
 
-## Push setup and Cloudflare deploy
+## Deploy
 
-Nothing in this repository deploys automatically. These are the steps for the owner of the Cloudflare account.
+Nothing deploys from automation except the GitHub Pages workflow below, which runs when you push to `main`.
+
+### GitHub Pages (the static site)
+
+`.github/workflows/pages.yml` runs `npm ci` and `npm run build` with `BASE_PATH=/<repo>/` on Node 22, then publishes `dist/` with
+`actions/deploy-pages`. The build needs no network beyond npm: the content packs are built from the committed lessons and
+Wikipedia cache, and the map data and icons are committed. It does not run the tests or Playwright.
+
+1. Push the repository to GitHub.
+2. In the repository, Settings, Pages, set **Source** to **GitHub Actions**.
+3. Push to `main` (or run the workflow by hand from the Actions tab). The site is at `https://<user>.github.io/<repo>/`, and the
+   app at `https://<user>.github.io/<repo>/app/`.
+
+Without the Worker (no `VITE_PUSH_API_URL` and `VITE_VAPID_PUBLIC_KEY` repository variables), the build runs in push mode `off`:
+
+- The scheduled daily knock is not available. Settings shows "Daily knocks are off.", and pressing "Turn on daily knocks" says the
+  build has no knock server yet, so knocks come when you press "Hear a knock now".
+- "Knock now" and "Hear a knock now" still show a real notification from the service worker once notifications are allowed (or an
+  in-app knock if they are not).
+
+Limits of GitHub Pages:
+
+- It cannot set HTTP headers, so `public/_headers` is ignored there. The Content Security Policy comes only from the meta tag the
+  build injects, and `frame-ancestors` (clickjacking protection) cannot be set in a meta tag, so it is not enforced.
+- GitHub Pages is not meant for a paid SaaS. A paid launch should move the site to another static host, for example Cloudflare
+  Pages (`npx wrangler pages deploy dist --project-name <name>`, built without `BASE_PATH`), where `_headers` applies.
+
+### Optional: the push Worker for the scheduled daily knock
+
+These steps are for the owner of a Cloudflare account (Workers Free and D1 Free).
 
 1. `npx wrangler login`
 2. `npx wrangler d1 create knock-and-know`, then paste the database id into `worker/wrangler.toml` in place of
@@ -118,16 +148,15 @@ Nothing in this repository deploys automatically. These are the steps for the ow
 4. `npm run vapid:generate` prints a key pair to the terminal (it never writes a file). Put the public key in `worker/wrangler.toml`
    `[vars] VAPID_PUBLIC_KEY`, then run `npx wrangler secret put VAPID_PRIVATE_KEY --config worker/wrangler.toml` and paste the
    private key. Never commit the private key.
-5. In `worker/wrangler.toml` `[vars]`, set `VAPID_SUBJECT` to your site's https URL and add the site origin to `ALLOWED_ORIGINS`
-   (exact, comma separated, no trailing slash).
+5. In `worker/wrangler.toml` `[vars]`, set `VAPID_SUBJECT` to your site's https URL (for example `https://<user>.github.io/<repo>/`)
+   and add the site origin to `ALLOWED_ORIGINS` (exact, comma separated, no path and no trailing slash, for example
+   `https://<user>.github.io`).
 6. `npx wrangler deploy --config worker/wrangler.toml`. It prints `https://knock-and-know-push.<subdomain>.workers.dev`.
-7. Build the site against it:
-   `VITE_PUSH_API_URL=https://knock-and-know-push.<subdomain>.workers.dev VITE_VAPID_PUBLIC_KEY=<public key> npm run build`.
-   The build adds that origin to the CSP `connect-src`.
-8. Deploy the static site: `npx wrangler pages deploy dist --project-name <name>`.
+7. In the GitHub repository, Settings, Secrets and variables, Actions, **Variables**, add `VITE_PUSH_API_URL` (the Worker URL) and
+   `VITE_VAPID_PUBLIC_KEY` (the public key). Both are public values. Re-run the Pages workflow. The build switches to push mode
+   `real` and adds the Worker origin to the CSP `connect-src`.
 
-**GitHub Pages alternative:** build with `BASE_PATH=/<repo>/ npm run build` (plus the two `VITE_` variables) and publish `dist/`,
-for example with the `actions/deploy-pages` workflow. Add `https://<user>.github.io` to `ALLOWED_ORIGINS`.
+To build by hand instead: `BASE_PATH=/<repo>/ VITE_PUSH_API_URL=<worker url> VITE_VAPID_PUBLIC_KEY=<public key> npm run build`.
 
 **Local Worker:** `npx wrangler d1 migrations apply knock-and-know --local --config worker/wrangler.toml`, put
 `VAPID_PRIVATE_KEY` (and `PUSH_MODE=mock` to log pushes instead of sending them) in the gitignored `worker/.dev.vars`, then
@@ -158,12 +187,13 @@ Limits checked on 2026-12-02 against the cited pages.
 
 | Service | Free limit | What happens when exceeded | Our budget |
 | --- | --- | --- | --- |
-| Cloudflare Pages (static hosting) | 500 builds/month, 1 build at a time, 20,000 files, 25 MiB per file ([Pages limits](https://developers.cloudflare.com/pages/platform/limits/)). We use no Pages Functions, so no requests count against Workers. | Builds over the monthly quota are refused until the next month; the deployed site keeps serving. | About 30 files and 1.6 MB in total, none over 1 MiB; a few builds a day at most. |
+| GitHub Pages (static hosting, used for the hackathon) | 1 GB site, soft 100 GB/month bandwidth, soft 10 builds/hour ([GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)) | GitHub may stop serving the site or ask you to reduce usage. GitHub Pages is not meant for commercial SaaS, so a paid launch should move to Cloudflare Pages. | The site is about 1.6 MB; one build per push to `main`. |
+| GitHub Actions (the Pages build) | Free for standard GitHub-hosted runners in public repositories ([Actions billing](https://docs.github.com/en/billing/managing-billing-for-your-products/managing-billing-for-github-actions/about-billing-for-github-actions)) | Not applicable for a public repository. | One short build per push. |
+| Cloudflare Pages (static hosting for a paid launch) | 500 builds/month, 1 build at a time, 20,000 files, 25 MiB per file ([Pages limits](https://developers.cloudflare.com/pages/platform/limits/)). We use no Pages Functions, so no requests count against Workers. | Builds over the monthly quota are refused until the next month; the deployed site keeps serving. | About 30 files and 1.6 MB in total, none over 1 MiB; a few builds a day at most. |
 | Cloudflare Workers Free | 100,000 requests/day, 10 ms CPU per invocation, 50 subrequests per invocation ([Workers limits](https://developers.cloudflare.com/workers/platform/limits/)) | Over the daily requests: error 1027 (or the Worker is bypassed) until midnight UTC. Over CPU: that invocation is stopped. | 96 cron runs/day plus API calls (a subscription update and an occasional "Knock now" per user). Each run sends at most `CRON_BATCH_SIZE` = 5 pushes, about 1 ms CPU each measured locally, so about 5 ms; 5 push fetches plus 3 D1 queries is far under 50 subrequests. |
 | Cron Triggers | 5 per account on the free plan; a cron invocation may run for 15 minutes of wall time ([Workers limits](https://developers.cloudflare.com/workers/platform/limits/)) | A sixth trigger cannot be added. | 1 trigger, every 15 minutes. |
 | Cloudflare D1 Free | 5 million rows read/day, 100,000 rows written/day, 5 GB storage, 500 MB per database, 10 databases, 50 queries per invocation (a `batch()` counts as one) ([D1 pricing](https://developers.cloudflare.com/d1/platform/pricing/), [D1 limits](https://developers.cloudflare.com/d1/platform/limits/)) | Queries return errors until the daily reset at 00:00 UTC; at the storage limit, new writes fail. | Per daily knock: about 1 row read and 2 rows written (the row and its `next_send_at` index). Rows are about 500 bytes, so 500 MB holds about a million subscriptions. |
 | Browser push services (FCM, Mozilla, Apple, Windows) | No charge to the sender. | Not applicable; a 404 or 410 response deletes the subscription. | At most one daily push per user, plus "Knock now" (limited to one a minute). |
-| GitHub Pages (alternative host) | 1 GB site, soft 100 GB/month bandwidth, soft 10 builds/hour ([GitHub Pages limits](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)) | GitHub may stop serving the site or ask you to reduce usage. GitHub Pages is not meant for commercial SaaS, so a paid launch should use Cloudflare Pages. | The site is about 1.6 MB. |
 
 **Push capacity.** The cron runs 96 times a day and claims at most 5 due rows per run, so it delivers about 480 daily knocks a day.
 Above that, knocks arrive later than the chosen time rather than being lost. Each run first moves every claimed row's

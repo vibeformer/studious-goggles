@@ -1,0 +1,51 @@
+# Builds the static site and publishes it to GitHub Pages at https://<user>.github.io/<repo>/.
+# The build is offline apart from npm: the content packs are built from the committed lessons and
+# Wikipedia cache, and the map data and icons are committed. No tests or Playwright run here.
+# Optional repository variables (Settings > Secrets and variables > Actions > Variables) turn on the
+# scheduled daily knock: VITE_PUSH_API_URL (the Worker URL) and VITE_VAPID_PUBLIC_KEY. Left empty,
+# the app builds in push mode 'off': "Knock now" still shows a local notification.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+        env:
+          BASE_PATH: /${{ github.event.repository.name }}/
+          VITE_PUSH_API_URL: ${{ vars.VITE_PUSH_API_URL }}
+          VITE_VAPID_PUBLIC_KEY: ${{ vars.VITE_VAPID_PUBLIC_KEY }}
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
