@@ -11,5 +11,7 @@ export default defineConfig({
       'tests/**/*.test.ts',
     ],
     environment: 'node',
+    // The jsdom + IndexedDB screen tests can pass 5 s when every file runs in parallel.
+    testTimeout: 15_000,
   },
 });

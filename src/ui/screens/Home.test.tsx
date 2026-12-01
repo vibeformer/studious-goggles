@@ -88,12 +88,18 @@ describe('My list', () => {
 
     // A fresh store reads My list back from IndexedDB.
     renderScreen(<HomeScreen />, { content, clock });
-    const list = await screen.findByTestId('my-list');
+    // Re-query the section each time: Home can re-render it while the store finishes loading,
+    // and a node captured earlier may be detached by then.
+    const markSeen = await screen.findByRole('button', { name: 'Mark as seen: Water Lilies' });
+    const list = screen.getByTestId('my-list');
     expect(within(list).getByRole('heading', { name: 'My list' })).toBeTruthy();
     expect(list.textContent).toContain('Water Lilies');
-    await kb.press(within(list).getByRole('button', { name: 'Mark as seen: Water Lilies' }));
-    expect(await within(list).findByRole('button', { name: 'Mark as not seen: Water Lilies' }, { timeout: 5000 })).toBeTruthy();
-    expect(list.textContent).toContain('✓ seen');
+    await kb.press(markSeen);
+    await waitFor(
+      () => expect(screen.getByRole('button', { name: 'Mark as not seen: Water Lilies' })).toBeTruthy(),
+      { timeout: 5000 },
+    );
+    expect(screen.getByTestId('my-list').textContent).toContain('✓ seen');
     const [item] = await getList();
     expect(item.doneAt).toBe(clock.now());
 
