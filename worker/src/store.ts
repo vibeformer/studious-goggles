@@ -62,12 +62,14 @@ export class D1SubscriptionStore {
     return results;
   }
 
-  /** Applies a cron run's writes in one batch: the new send times and the expired subscriptions. */
-  async applyCron(advance: readonly { id: string; next_send_at: number }[], remove: readonly string[]): Promise<void> {
-    const statements = [
-      ...advance.map((a) => this.db.prepare('UPDATE subscriptions SET next_send_at = ? WHERE id = ?').bind(a.next_send_at, a.id)),
-      ...remove.map((id) => this.db.prepare('DELETE FROM subscriptions WHERE id = ?').bind(id)),
-    ];
-    if (statements.length > 0) await this.db.batch(statements);
+  /** Claims a cron run's rows in one batch by moving each to its next send time (before any push is sent). */
+  async advance(rows: readonly { id: string; next_send_at: number }[]): Promise<void> {
+    if (rows.length === 0) return;
+    await this.db.batch(rows.map((a) => this.db.prepare('UPDATE subscriptions SET next_send_at = ? WHERE id = ?').bind(a.next_send_at, a.id)));
+  }
+  /** Deletes the subscriptions the push services reported gone, in one batch. */
+  async removeAll(ids: readonly string[]): Promise<void> {
+    if (ids.length === 0) return;
+    await this.db.batch(ids.map((id) => this.db.prepare('DELETE FROM subscriptions WHERE id = ?').bind(id)));
   }
 }

@@ -25,7 +25,7 @@ const MAX_BATCH = 45;
 
 function batchSize(env: Env): number {
   const n = Number.parseInt(env.CRON_BATCH_SIZE, 10);
-  return Number.isFinite(n) && n > 0 ? Math.min(n, MAX_BATCH) : 20;
+  return Number.isFinite(n) && n > 0 ? Math.min(n, MAX_BATCH) : 5;
 }
 
 function vapidConfigured(env: Env): boolean {

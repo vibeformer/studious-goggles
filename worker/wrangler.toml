@@ -26,7 +26,8 @@ ALLOWED_ORIGINS = "http://localhost:5173,http://localhost:4173"
 VAPID_PUBLIC_KEY = ""
 # An https URL that identifies the sender to the push services (no email address needed).
 VAPID_SUBJECT = "https://<your-project>.pages.dev"
-# Pushes per cron run. The free plan allows 50 subrequests and 10 ms CPU per invocation.
-CRON_BATCH_SIZE = "20"
+# Pushes per cron run. The free plan allows 50 subrequests and 10 ms CPU per invocation;
+# each push costs about 1 ms of CPU, so 5 stays well inside the limit (96 runs x 5 = 480 knocks/day).
+CRON_BATCH_SIZE = "5"
 # "real" sends Web Push; "mock" logs the pushes instead (for wrangler dev).
 PUSH_MODE = "real"

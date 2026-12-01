@@ -71,15 +71,31 @@ describe('runDue', () => {
     expect(nextOf('dst')).toBe(Date.UTC(2026, 2, 29, 7, 30));
   });
 
-  it('applies all writes in a single batch, and none when nothing is due', async () => {
+  it('claims every row in one batch before the first push, and deletes gone rows in a second batch', async () => {
     await seed(4, () => DUE);
     const batch = vi.spyOn(db, 'batch');
     const sender = new MockPushSender((s) => (s.endpoint === endpoint(4) ? 410 : 201));
+    const send = vi.spyOn(sender, 'send');
     await runDue(store, sender, NOW, 20);
-    expect(batch).toHaveBeenCalledTimes(1);
+    expect(batch).toHaveBeenCalledTimes(2);
     expect(batch.mock.calls[0][0]).toHaveLength(4);
+    expect(batch.mock.calls[1][0]).toHaveLength(1);
+    expect(batch.mock.invocationCallOrder[0]).toBeLessThan(send.mock.invocationCallOrder[0]);
     batch.mockClear();
     expect(await runDue(store, sender, NOW, 20)).toEqual({ sent: 0, failed: 0, removed: 0 });
     expect(batch).not.toHaveBeenCalled();
+  });
+  it('never resends after a run is cut short mid-batch', async () => {
+    await seed(3, () => DUE);
+    // The second push hangs forever, like a run the platform kills before it finishes.
+    const killed = new MockPushSender();
+    let sends = 0;
+    vi.spyOn(killed, 'send').mockImplementation(() => (++sends === 2 ? new Promise(() => {}) : Promise.resolve({ status: 201 })));
+    void runDue(store, killed, NOW, 20);
+    await vi.waitFor(() => expect(sends).toBe(2));
+    const next = new MockPushSender();
+    expect(await runDue(store, next, NOW, 20)).toEqual({ sent: 0, failed: 0, removed: 0 });
+    expect(next.calls).toEqual([]);
+    for (const id of ['id-01', 'id-02', 'id-03']) expect(nextOf(id)).toBe(Date.UTC(2026, 10, 21, 8, 30));
   });
 });
