@@ -46,7 +46,7 @@ Each FEAT ticks its own tasks when they are done and verified.
 
 ## FEAT-006 Pricing, landing, E2E, docs
 
-- [ ] 28. Build `pricing.html`.
-- [ ] 29. Build `index.html` as the landing page.
-- [ ] 30. Build the Playwright E2E suite.
-- [ ] 31. Write the documentation and do the final checks.
+- [x] 28. Build `pricing.html`.
+- [x] 29. Build `index.html` as the landing page.
+- [x] 30. Build the Playwright E2E suite.
+- [x] 31. Write the documentation and do the final checks.
