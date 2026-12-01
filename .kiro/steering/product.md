@@ -2,13 +2,13 @@
 inclusion: always
 ---
 
-# Product: Knock & Know
+# Product: Vibeformer
 
-The working names live only in `src/config/brand.ts`: product **Knock & Know**, host **Mortimer Quill, the late encyclopedia salesman**, course **World Foundations**. Never hard-code them elsewhere; HTML uses `{{productName}}`, `{{hostName}}`, `{{tagline}}`, and `{{courseName}}` tokens.
+The working names live only in `src/config/brand.ts`: product **Vibeformer**, host **Mortimer Quill, the late encyclopedia salesman**, course **World Foundations**. Never hard-code them elsewhere; HTML uses `{{productName}}`, `{{hostName}}`, `{{tagline}}`, and `{{courseName}}` tokens.
 
 ## The idea
 
-The printed encyclopedia used to come to the door with a salesman. Knock & Know resurrects both: a friendly ghost salesman knocks once a day (a Web Push notification) and brings a five-minute lesson about how the world works. Search engines and chatbots wait to be asked; Knock & Know comes to you every day.
+The printed encyclopedia used to come to the door with a salesman. Vibeformer resurrects both: a friendly ghost salesman knocks once a day (a Web Push notification) and brings a five-minute lesson about how the world works. Search engines and chatbots wait to be asked; Vibeformer comes to you every day.
 
 Audience: adults who want to understand the news, conversations, and the world around them, and who will not sit down with reference books.
 

@@ -1,4 +1,4 @@
-# Design: Knock & Know
+# Design: Vibeformer
 
 ## Architecture
 

@@ -1,6 +1,6 @@
-# Requirements: Knock & Know
+# Requirements: Vibeformer
 
-Knock & Know is a mobile-first, offline PWA that resurrects the printed encyclopedia and the door-to-door salesman as a five-minute daily learning game. A ghost salesman host knocks once a day and brings one short, sourced lesson from the **World Foundations** course. Names come from `src/config/brand.ts`.
+Vibeformer is a mobile-first, offline PWA that resurrects the printed encyclopedia and the door-to-door salesman as a five-minute daily learning game. A ghost salesman host knocks once a day and brings one short, sourced lesson from the **World Foundations** course. Names come from `src/config/brand.ts`.
 
 Acceptance criteria use EARS form: "WHEN/WHILE/IF ... THE SYSTEM SHALL ...".
 

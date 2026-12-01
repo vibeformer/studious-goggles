@@ -1,7 +1,7 @@
 /** The single source of every product, host, and course name. Rename here only. */
 export const brand = {
-  productName: 'Knock & Know',
-  shortName: 'Knock&Know',
+  productName: 'Vibeformer',
+  shortName: 'Vibeformer',
   tagline: 'The encyclopedia that comes to your door.',
   hostName: 'Mortimer Quill',
   hostTitle: 'the late encyclopedia salesman',

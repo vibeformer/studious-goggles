@@ -107,7 +107,7 @@ export interface WikiClientOptions {
 }
 
 export function userAgent(contact?: string): string {
-  return `KnockAndKnowLessonBot/0.1 (Kiroween 2026 hackathon; low-volume cached fetches${contact ? `; ${contact}` : ''})`;
+  return `VibeformerLessonBot/0.1 (Kiroween 2026 hackathon; low-volume cached fetches${contact ? `; ${contact}` : ''})`;
 }
 
 /** A serial MediaWiki API client: one request at a time, at least minGapMs apart, maxlag=5. */

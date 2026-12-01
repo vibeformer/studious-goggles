@@ -1,10 +1,10 @@
-# Knock & Know
+# Vibeformer
 
 **The encyclopedia that comes to your door.**
 
-Printed encyclopedias used to arrive with a door-to-door salesman. Knock & Know brings both back from the dead: Mortimer Quill, the
+Printed encyclopedias used to arrive with a door-to-door salesman. Vibeformer brings both back from the dead: Mortimer Quill, the
 late encyclopedia salesman, is a friendly ghost who knocks once a day (a Web Push notification) with a five-minute lesson about how
-the world works. Search engines and chatbots wait to be asked; Knock & Know comes to you every day.
+the world works. Search engines and chatbots wait to be asked; Vibeformer comes to you every day.
 
 Each day is one loop:
 
@@ -142,23 +142,23 @@ Limits of GitHub Pages:
 These steps are for the owner of a Cloudflare account (Workers Free and D1 Free).
 
 1. `npx wrangler login`
-2. `npx wrangler d1 create knock-and-know`, then paste the database id into `worker/wrangler.toml` in place of
+2. `npx wrangler d1 create vibeformer`, then paste the database id into `worker/wrangler.toml` in place of
    `REPLACE_WITH_YOUR_D1_DATABASE_ID`.
-3. `npx wrangler d1 migrations apply knock-and-know --remote --config worker/wrangler.toml`
+3. `npx wrangler d1 migrations apply vibeformer --remote --config worker/wrangler.toml`
 4. `npm run vapid:generate` prints a key pair to the terminal (it never writes a file). Put the public key in `worker/wrangler.toml`
    `[vars] VAPID_PUBLIC_KEY`, then run `npx wrangler secret put VAPID_PRIVATE_KEY --config worker/wrangler.toml` and paste the
    private key. Never commit the private key.
 5. In `worker/wrangler.toml` `[vars]`, set `VAPID_SUBJECT` to your site's https URL (for example `https://<user>.github.io/<repo>/`)
    and add the site origin to `ALLOWED_ORIGINS` (exact, comma separated, no path and no trailing slash, for example
    `https://<user>.github.io`).
-6. `npx wrangler deploy --config worker/wrangler.toml`. It prints `https://knock-and-know-push.<subdomain>.workers.dev`.
+6. `npx wrangler deploy --config worker/wrangler.toml`. It prints `https://vibeformer-push.<subdomain>.workers.dev`.
 7. In the GitHub repository, Settings, Secrets and variables, Actions, **Variables**, add `VITE_PUSH_API_URL` (the Worker URL) and
    `VITE_VAPID_PUBLIC_KEY` (the public key). Both are public values. Re-run the Pages workflow. The build switches to push mode
    `real` and adds the Worker origin to the CSP `connect-src`.
 
 To build by hand instead: `BASE_PATH=/<repo>/ VITE_PUSH_API_URL=<worker url> VITE_VAPID_PUBLIC_KEY=<public key> npm run build`.
 
-**Local Worker:** `npx wrangler d1 migrations apply knock-and-know --local --config worker/wrangler.toml`, put
+**Local Worker:** `npx wrangler d1 migrations apply vibeformer --local --config worker/wrangler.toml`, put
 `VAPID_PRIVATE_KEY` (and `PUSH_MODE=mock` to log pushes instead of sending them) in the gitignored `worker/.dev.vars`, then
 `npm run worker:dev`.
 
@@ -211,7 +211,7 @@ caps it at 45) or run the cron more often.
 
 Details and the full source list are in `CONTENT-LICENSE.md`.
 
-**Trademark note.** "Knock & Know", "Mortimer Quill", and "World Foundations" are working names. Before a public launch, run a
+**Trademark note.** "Vibeformer", "Mortimer Quill", and "World Foundations" are working names. Before a public launch, run a
 trademark search (for example the USPTO, EUIPO, and UK IPO databases) in the education and software classes, and rename in
 `src/config/brand.ts` if needed.
 
@@ -231,7 +231,7 @@ The target is WCAG 2.2 AA.
 
 ## How we used Kiro
 
-- **Specs.** `.kiro/specs/knock-and-know/` holds the requirements (EARS-style acceptance criteria for the host, the daily loop,
+- **Specs.** `.kiro/specs/vibeformer/` holds the requirements (EARS-style acceptance criteria for the host, the daily loop,
   games, review, streaks, push, pricing, and the landing page), the design (stack, schema, fact-check rules, engines, push), and the
   task list that each feature ticked off.
 - **Steering.** `.kiro/steering/` keeps the rules in front of every session: the product and tone, the host's voice, neutral

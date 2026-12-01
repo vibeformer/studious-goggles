@@ -58,7 +58,7 @@ describe('fetchCommonsImage', () => {
       fetchedAt: '2026-11-20T00:00:00.000Z',
     });
     const headers = fetchMock.mock.calls[0][1]?.headers as Record<string, string>;
-    expect(headers['User-Agent']).toMatch(/^KnockAndKnowLessonBot\/0\.1 /);
+    expect(headers['User-Agent']).toMatch(/^VibeformerLessonBot\/0\.1 /);
     expect(new URL(String(fetchMock.mock.calls[0][0])).hostname).toBe('commons.wikimedia.org');
   });
 

@@ -1,6 +1,6 @@
 # Daily-knock push Worker for the Workers Free plan with D1 Free.
 # Build check (no login): npm run worker:build. Deploying is a manual step for the owner.
-name = "knock-and-know-push"
+name = "vibeformer-push"
 main = "src/index.ts"
 compatibility_date = "2026-11-01"
 workers_dev = true
@@ -11,8 +11,8 @@ crons = ["*/15 * * * *"]
 
 [[d1_databases]]
 binding = "DB"
-database_name = "knock-and-know"
-# Replace with the id printed by `npx wrangler d1 create knock-and-know`.
+database_name = "vibeformer"
+# Replace with the id printed by `npx wrangler d1 create vibeformer`.
 database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
 migrations_dir = "migrations"
 

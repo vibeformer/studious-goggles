@@ -61,7 +61,7 @@ describe('WikiClient', () => {
     });
     const headers = init?.headers as Record<string, string>;
     expect(headers['User-Agent']).toBe(
-      'KnockAndKnowLessonBot/0.1 (Kiroween 2026 hackathon; low-volume cached fetches; author@example.org)',
+      'VibeformerLessonBot/0.1 (Kiroween 2026 hackathon; low-volume cached fetches; author@example.org)',
     );
   });
 
@@ -79,7 +79,7 @@ describe('WikiClient', () => {
       maxlag: '5',
     });
     const headers = fetchMock.mock.calls[0][1]?.headers as Record<string, string>;
-    expect(headers['User-Agent']).toBe('KnockAndKnowLessonBot/0.1 (Kiroween 2026 hackathon; low-volume cached fetches)');
+    expect(headers['User-Agent']).toBe('VibeformerLessonBot/0.1 (Kiroween 2026 hackathon; low-volume cached fetches)');
   });
 
   it('sends requests one at a time with at least a 1000 ms gap', async () => {
