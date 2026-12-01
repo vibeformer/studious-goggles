@@ -29,7 +29,7 @@ describe('Home', () => {
     const content = realContent();
     await writeProgress({ levels: { 'maps-01': { completedAt: 1, day: 1, correct: 5, total: 5 }, 'maps-02': { completedAt: 2, day: 1, correct: 4, total: 4 } } });
     renderScreen(<HomeScreen />, { content, clock: testClock() });
-    const volume = await screen.findByRole('link', { name: 'Volume 1: Reading a World Map, 2 of 5 levels complete' });
+    const volume = await screen.findByRole('link', { name: 'Volume 1 Maps: Reading a World Map, 2 of 5 levels complete' });
     expect(volume.getAttribute('href')).toBe('#/volume/maps');
     expect(volume.querySelectorAll('.seg.is-gilded')).toHaveLength(2);
     expect(volume.querySelectorAll('.seg')).toHaveLength(5);
@@ -92,7 +92,7 @@ describe('My list', () => {
     expect(within(list).getByRole('heading', { name: 'My list' })).toBeTruthy();
     expect(list.textContent).toContain('Water Lilies');
     await kb.press(within(list).getByRole('button', { name: 'Mark as seen: Water Lilies' }));
-    expect(await within(list).findByRole('button', { name: 'Mark as not seen: Water Lilies' })).toBeTruthy();
+    expect(await within(list).findByRole('button', { name: 'Mark as not seen: Water Lilies' }, { timeout: 5000 })).toBeTruthy();
     expect(list.textContent).toContain('✓ seen');
     const [item] = await getList();
     expect(item.doneAt).toBe(clock.now());

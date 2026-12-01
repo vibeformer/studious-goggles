@@ -99,11 +99,12 @@ export function HomeScreen() {
                   class="volume"
                   href={routes.volume(ch.id)}
                   data-testid={`volume-${ch.id}`}
-                  aria-label={`Volume ${ch.order}: ${ch.title}, ${done} of ${ch.levels.length} levels complete`}
+                  // The name starts with the visible spine text (number and short title) so voice control users can say it.
+                  aria-label={`Volume ${ch.order} ${ch.spineTitle}: ${ch.title}, ${done} of ${ch.levels.length} levels complete`}
                 >
                   <span class="volume__num" aria-hidden="true">
                     {ch.order}
-                  </span>
+                  </span>{' '}
                   <span class="volume__title" aria-hidden="true">
                     {ch.spineTitle}
                   </span>

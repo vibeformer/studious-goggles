@@ -33,7 +33,7 @@ describe('showKnock', () => {
     const msg = await showKnock('daily', d);
     const maps01 = content.lessons.get('maps-01')!;
     expect(msg.body).toBe(maps01.teaser!.question);
-    expect(lineTexts('knock.day1', maps01.title)).toContain(msg.title);
+    expect(lineTexts('knock.day1', maps01.title).map((t) => `${brand.hostName}: ${t}`)).toContain(msg.title);
     expect(showNotification).toHaveBeenCalledWith(msg.title, {
       body: maps01.teaser!.question,
       tag: 'knock',

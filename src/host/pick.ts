@@ -55,6 +55,6 @@ export function composeKnock(input: {
     input.kind === 'knock' ? 'knockNow' : input.goalDoneToday ? 'knock.doneToday' : `knock.${knockTier(input.daysAway)}`;
   const line = pickLine(category, input.seed, input.recent);
   const text = fillLine(line.text, { level: input.nextLevelTitle });
-  if (input.teaser) return { title: text, body: input.teaser, lineId: line.id };
+  if (input.teaser) return { title: `${brand.hostName}: ${text}`, body: input.teaser, lineId: line.id };
   return { title: `${brand.hostName} is at your door`, body: text, lineId: line.id };
 }
