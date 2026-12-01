@@ -254,9 +254,13 @@ describe('HttpPushApi (real mode)', () => {
 
   it('updateKnocks re-registers with the current subscription (for example after a time zone change)', async () => {
     const { calls, fetchImpl } = recorder(204);
-    await updateKnocks(new HttpPushApi(API, fetchImpl), profile({ knocksEnabled: true, anonId: ID, timeZone: 'Asia/Tokyo' }), { subscribe: async () => SUB });
+    expect(await updateKnocks(new HttpPushApi(API, fetchImpl), profile({ knocksEnabled: true, anonId: ID, timeZone: 'Asia/Tokyo' }), { subscribe: async () => SUB })).toBe(true);
     expect(calls[0].init.method).toBe('PUT');
     expect(JSON.parse(calls[0].init.body as string)).toMatchObject({ endpoint: SUB.endpoint, timeZone: 'Asia/Tokyo' });
+  });
+  it('updateKnocks reports when the knock server could not be updated', async () => {
+    const { fetchImpl } = recorder(500);
+    expect(await updateKnocks(new HttpPushApi(API, fetchImpl), profile({ knocksEnabled: true, anonId: ID }), { subscribe: async () => SUB })).toBe(false);
   });
 
   it('createPushApi picks the Worker in real mode', () => {

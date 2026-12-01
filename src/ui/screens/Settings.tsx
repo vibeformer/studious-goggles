@@ -40,8 +40,8 @@ export function SettingsScreen() {
   const save = async (e: Event) => {
     e.preventDefault();
     const p = await store.saveProfile({ interests: draft.interests, reminderTime: draft.reminderTime, quiet: draft.quiet });
-    await updateKnocks(store.api, p);
-    setSaved('Settings saved.');
+    const synced = await updateKnocks(store.api, p);
+    setSaved(synced ? 'Settings saved.' : 'Settings saved on this device. The knock server could not be reached, so it will try again next time you open the app.');
   };
 
   const setFlag = async (patch: Partial<Profile>) => {

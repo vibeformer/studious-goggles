@@ -130,13 +130,18 @@ export async function enableKnocks(api: PushApi, profile: Profile, deps: ClientD
   }
 }
 
-/** Re-sends the reminder settings (after a change of time, quiet hours, or time zone). */
-export async function updateKnocks(api: PushApi, profile: Profile, deps: Pick<ClientDeps, 'subscribe'> = {}): Promise<void> {
-  if (!profile.knocksEnabled || !profile.anonId) return;
+/**
+ * Re-sends the reminder settings (after a change of time, quiet hours, or time zone).
+ * Returns false when the knock server could not be updated; true otherwise (including when knocks are off).
+ */
+export async function updateKnocks(api: PushApi, profile: Profile, deps: Pick<ClientDeps, 'subscribe'> = {}): Promise<boolean> {
+  if (!profile.knocksEnabled || !profile.anonId) return true;
   try {
     await api.register(await registrationFor(api, profile.anonId, profile, deps.subscribe));
+    return true;
   } catch {
     // Local knocks still work; the next change or app start retries.
+    return false;
   }
 }
 

@@ -72,6 +72,8 @@ describe('Settings: delete my data', () => {
     renderScreen(<SettingsScreen />, { content: realContent(), clock: testClock(), api });
     const kb = keyboard();
     expect(await screen.findByRole('button', { name: 'Knock now' })).toBeTruthy();
+    // The screen heading takes focus after mount; wait for it so it cannot steal focus from the press.
+    await waitFor(() => expect(document.activeElement).toBe(screen.getByRole('heading', { level: 1, name: 'Settings' })));
     await kb.press(screen.getByRole('button', { name: 'Delete my data' }));
     const dialog = screen.getByRole('dialog', { name: 'Delete everything?' });
     expect(dialog).toBeTruthy();
@@ -94,8 +96,11 @@ describe('Settings: delete my data', () => {
     };
     renderScreen(<SettingsScreen />, { content: realContent(), clock: testClock(), api });
     const kb = keyboard();
-    await kb.press(await screen.findByRole('button', { name: 'Delete my data' }));
-    await kb.press(screen.getByRole('button', { name: 'Delete everything' }));
+    expect(await screen.findByRole('button', { name: 'Knock now' })).toBeTruthy();
+    // The screen heading takes focus after mount; wait for it so it cannot steal focus from the press.
+    await waitFor(() => expect(document.activeElement).toBe(screen.getByRole('heading', { level: 1, name: 'Settings' })));
+    await kb.press(screen.getByRole('button', { name: 'Delete my data' }));
+    await kb.press(await screen.findByRole('button', { name: 'Delete everything' }));
     expect(await screen.findByRole('alert')).toBeTruthy();
     expect(await getProfile()).toBeDefined();
     await kb.press(screen.getByRole('button', { name: 'Delete on this device anyway' }));
