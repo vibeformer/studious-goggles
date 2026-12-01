@@ -3,13 +3,116 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="{{themeColor}}" />
+    <meta name="description" content="{{productName}} plans: Free, or Premium at $5 a month (early-member price) or $40 a year." />
+    <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/styles/landing.css" />
     <title>Pricing · {{productName}}</title>
   </head>
   <body>
-    <main>
-      <h1>{{productName}} pricing</h1>
-      <p>The {{courseName}} course. Pricing details are coming soon.</p>
-      <p><a href="index.html">Home</a> · <a href="app/">Open the app</a></p>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap site-head">
+      <a class="site-head__brand" href="./">{{productName}}</a>
+      <nav aria-label="Site">
+        <ul>
+          <li><a href="./">Home</a></li>
+          <li><a href="pricing.html" aria-current="page">Pricing</a></li>
+          <li><a href="app/">Open the app</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main" class="wrap">
+      <h1>Plans for {{productName}}</h1>
+      <p class="banner" role="note"><strong>Preview build: every feature is unlocked for free.</strong> The limits below describe the plans; this build does not enforce them.</p>
+      <div class="plans">
+        <section class="plan" aria-labelledby="plan-free">
+          <h2 id="plan-free">Free</h2>
+          <p class="plan__price">$0</p>
+          <p class="plan__note">Try the daily habit.</p>
+          <ul class="ticks">
+            <li>The first chapter of {{courseName}}</li>
+            <li>A limited number of daily levels</li>
+            <li>Sample games of every type</li>
+            <li>Daily knocks from {{hostName}}</li>
+          </ul>
+        </section>
+        <section class="plan plan--premium" aria-labelledby="plan-premium">
+          <h2 id="plan-premium">Premium</h2>
+          <p class="plan__price">$5 / month</p>
+          <p class="plan__note">Early-member price, or $40 a year.</p>
+          <ul class="ticks">
+            <li>All chapters, with new volumes as they are written</li>
+            <li>A personal path from your interests</li>
+            <li>Full review mode</li>
+            <li>Interest packs</li>
+            <li>Progress history</li>
+          </ul>
+          <button type="button" class="btn btn--primary" disabled aria-describedby="checkout-why">Checkout coming soon</button>
+          <p id="checkout-why" class="checkout__why">
+            Payments are not switched on yet. Real subscriptions need accounts, a payment provider, and tax handling, and this preview has
+            none of those. Until then, everything is free.
+          </p>
+        </section>
+      </div>
+      <div class="table-wrap">
+        <table class="compare">
+          <caption>
+            Compare the plans
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">Feature</th>
+              <th scope="col">Free</th>
+              <th scope="col">Premium ($5/month or $40/year)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Chapters</th>
+              <td>The first chapter</td>
+              <td>All chapters</td>
+            </tr>
+            <tr>
+              <th scope="row">Daily levels</th>
+              <td>Limited</td>
+              <td>Unlimited</td>
+            </tr>
+            <tr>
+              <th scope="row">Games</th>
+              <td>Samples of all four</td>
+              <td>All four, in every chapter</td>
+            </tr>
+            <tr>
+              <th scope="row">Review mode</th>
+              <td>Basic</td>
+              <td>Full spaced review</td>
+            </tr>
+            <tr>
+              <th scope="row">Personal path and interest packs</th>
+              <td>No</td>
+              <td>Yes</td>
+            </tr>
+            <tr>
+              <th scope="row">Progress history</th>
+              <td>No</td>
+              <td>Yes</td>
+            </tr>
+            <tr>
+              <th scope="row">Ads and tracking</th>
+              <td>None</td>
+              <td>None</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>The $5 a month price is an early-member price and may change for new members later.</p>
+      <p><a class="btn btn--primary" href="app/#/start">Open the app</a></p>
     </main>
+    <footer class="site-foot">
+      <div class="wrap">
+        <p>Code: MIT licence. Lesson text adapted from Wikipedia under CC BY-SA 4.0. Map data made with Natural Earth (public domain).</p>
+        <p><a href="./">Home</a> · <a href="app/#/credits">Credits</a></p>
+      </div>
+    </footer>
   </body>
 </html>

@@ -1,4 +1,5 @@
 import preact from '@preact/preset-vite';
+import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { defineConfig, loadEnv, type Plugin } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
@@ -17,15 +18,31 @@ function originOf(url: string | undefined): string | null {
   }
 }
 
+/** The landing page's shelf: one list item per shipped (non-stretch) volume in content/course.json. */
+function shelfHtml(): string {
+  const course = JSON.parse(readFileSync(new URL('./content/course.json', import.meta.url), 'utf8')) as {
+    chapters: { order: number; title: string; spineTitle: string; stretch: boolean; levels: unknown[] }[];
+  };
+  return course.chapters
+    .filter((c) => !c.stretch)
+    .map(
+      (c) =>
+        `<li class="spine"><span class="spine__num">Vol. ${c.order}</span> <span class="spine__title">${escapeHtml(c.title)}</span> <span class="spine__levels">${c.levels.length} levels</span></li>`,
+    )
+    .join('\n          ');
+}
+
 /** Replaces {{brand}} tokens in every HTML page and, in builds only, adds the CSP and referrer meta tags. */
 function brandHtml(pushApiUrl: string | undefined): Plugin {
   const tokens: Record<string, string> = {
     productName: brand.productName,
     hostName: brand.hostName,
+    hostTitle: brand.hostTitle,
     tagline: brand.tagline,
     courseName: brand.courseName,
     themeColor: brand.themeColor,
   };
+  const raw: Record<string, () => string> = { shelf: shelfHtml };
   const pushOrigin = originOf(pushApiUrl);
   const csp = [
     "default-src 'self'",
@@ -43,7 +60,7 @@ function brandHtml(pushApiUrl: string | undefined): Plugin {
     name: 'brand-html',
     transformIndexHtml(html, ctx) {
       const out = html.replace(/\{\{(\w+)\}\}/g, (match, key: string) =>
-        key in tokens ? escapeHtml(tokens[key]) : match,
+        key in tokens ? escapeHtml(tokens[key]) : key in raw ? raw[key]() : match,
       );
       if (ctx.server) return out;
       // Right after <meta charset>, so the policy governs every later tag.

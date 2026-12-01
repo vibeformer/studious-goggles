@@ -3,13 +3,171 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{{productName}}</title>
+    <meta name="theme-color" content="{{themeColor}}" />
+    <meta name="description" content="{{productName}}: {{tagline}} A five-minute lesson about how the world works, delivered to your door once a day." />
+    <link rel="icon" href="/icons/icon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/src/styles/landing.css" />
+    <title>{{productName}}: {{tagline}}</title>
   </head>
   <body>
-    <main>
-      <h1>{{productName}}</h1>
-      <p>{{tagline}}</p>
-      <p><a href="app/">Open the app</a> · <a href="pricing.html">Pricing</a></p>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="wrap site-head">
+      <a class="site-head__brand" href="./">{{productName}}</a>
+      <nav aria-label="Site">
+        <ul>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#shelf">The shelf</a></li>
+          <li><a href="#privacy">Privacy</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="wrap hero" aria-labelledby="hero-title">
+        <div>
+          <h1 id="hero-title">{{tagline}}</h1>
+          <p class="hero__lead">
+            Once a day, {{hostName}}, {{hostTitle}}, knocks with a five-minute lesson about how the world works. Learn a little, play a
+            quick game, and take away one thing you can say at dinner.
+          </p>
+          <p>Feel more informed. Ask better questions. Join the conversation.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="app/#/start">Open the app</a>
+            <a class="btn btn--quiet" href="#how">See how it works</a>
+          </div>
+        </div>
+        <img class="hero__art" src="/art/host.svg" width="200" height="220" alt="{{hostName}}, a cheerful ghost in a top hat carrying an encyclopedia briefcase" />
+      </section>
+
+      <section class="section" aria-labelledby="story-title">
+        <div class="wrap">
+          <h2 id="story-title">The encyclopedia used to come to the door</h2>
+          <p class="section__intro">
+            For most of the last century, knowledge arrived with a knock. A salesman in a good coat carried a sample volume up the path,
+            opened it on the kitchen table, and promised the whole world in twenty-odd leather books. The printed sets went quiet, and the
+            salesmen went with them.
+          </p>
+          <p class="section__intro">
+            {{productName}} brings both back from the dead. The encyclopedia is now a daily five-minute game, and the salesman is a friendly
+            ghost who still believes in knocking.
+          </p>
+          <p class="quote">Search engines and chatbots wait to be asked; {{productName}} comes to you every day.</p>
+        </div>
+      </section>
+
+      <section class="section" id="how" aria-labelledby="how-title">
+        <div class="wrap">
+          <h2 id="how-title">How it works: five minutes a day</h2>
+          <ol class="steps">
+            <li>
+              <span class="steps__num" aria-hidden="true">1</span>
+              <h3>Learn</h3>
+              <p>A short explanation, adapted from Wikipedia and cited to the exact revision it came from.</p>
+            </li>
+            <li>
+              <span class="steps__num" aria-hidden="true">2</span>
+              <h3>Play</h3>
+              <p>One of four quick games: find it on a map, put it in order, connect the pairs, or recall the answer.</p>
+            </li>
+            <li>
+              <span class="steps__num" aria-hidden="true">3</span>
+              <h3>Why it matters</h3>
+              <p>One short, sourced paragraph about why this piece of the world is worth knowing.</p>
+            </li>
+            <li>
+              <span class="steps__num" aria-hidden="true">4</span>
+              <h3>Use it</h3>
+              <p>One plain sentence you could say in conversation, with a Copy button.</p>
+            </li>
+          </ol>
+          <p class="section__intro">
+            Then the facts come back. Spaced review brings them round again a day, three days, and a week later, in a different game each
+            time. A streak rewards showing up, and a freeze covers a day you miss.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="shelf" aria-labelledby="shelf-title">
+        <div class="wrap">
+          <h2 id="shelf-title">What's on the shelf</h2>
+          <p class="section__intro">
+            The first course, {{courseName}}, ships with these volumes. Each has five playable levels and every fact links to its source.
+          </p>
+          <ul class="shelf" aria-label="{{courseName}} volumes">
+          {{shelf}}
+          </ul>
+          <p class="section__intro">
+            The culture volumes end with a <strong>My list</strong> of classic films, books, plays, and paintings worth your evening, each with
+            one spoiler-free question to keep in mind. Add a title, find it on your bookshelf later, and tick it off when you're done.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="host-title">
+        <div class="wrap split">
+          <img src="/art/host.svg" width="200" height="220" alt="{{hostName}} tipping his top hat" />
+          <div>
+            <h2 id="host-title">Meet the salesman</h2>
+            <p>
+              {{hostName}} sold encyclopedias door to door for forty years and saw no reason to stop just because he died. He is warm,
+              theatrical, and mostly made of cobwebs and sales patter: "Step right up. No obligation. Gently used, lovingly haunted."
+            </p>
+            <p>
+              If you're away for a while his knocks get more dramatic, never more demanding. The jokes are always about him, his briefcase,
+              and the state of your doormat.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="privacy" aria-labelledby="privacy-title">
+        <div class="wrap">
+          <h2 id="privacy-title">Privacy, the old-fashioned way</h2>
+          <ul class="ticks">
+            <li>No accounts, no email, no analytics, no ads, and no tracking scripts.</li>
+            <li>Your progress, streak, and list stay on your device.</li>
+            <li>
+              Daily knocks store only an anonymous id, the browser's push address, your reminder time, time zone, and quiet hours. The knock
+              itself carries no lesson or progress data.
+            </li>
+            <li>One "Delete my data" button removes everything, on the device and on the knock server.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="pricing-title">
+        <div class="wrap">
+          <h2 id="pricing-title">Pricing</h2>
+          <div class="cards">
+            <div class="card">
+              <h3>Free</h3>
+              <p>The first chapter, a few daily levels, and sample games.</p>
+            </div>
+            <div class="card">
+              <h3>Premium: $5 a month</h3>
+              <p>Early-member price. Every chapter, a personal path, review mode, interest packs, and progress history.</p>
+            </div>
+            <div class="card">
+              <h3>Annual: $40 a year</h3>
+              <p>Everything in Premium for a lower yearly price.</p>
+            </div>
+          </div>
+          <p class="hero__actions">
+            <a class="btn btn--quiet" href="pricing.html">Compare the plans</a>
+            <a class="btn btn--primary" href="app/#/start">Open the app</a>
+          </p>
+        </div>
+      </section>
     </main>
+    <footer class="site-foot">
+      <div class="wrap">
+        <p>Code: MIT licence. Lesson text adapted from Wikipedia under CC BY-SA 4.0, with a link to the exact revision on every lesson.</p>
+        <p>
+          Map data made with Natural Earth (public domain), via world-atlas (ISC). Paintings are public-domain works from Wikimedia Commons,
+          credited in each lesson. The host and all other art are original.
+        </p>
+        <p><a href="pricing.html">Pricing</a> · <a href="app/#/credits">Credits</a> · <a href="app/">Open the app</a></p>
+      </div>
+    </footer>
   </body>
 </html>
